@@ -11,7 +11,20 @@
     phone: '212752050264',              // WhatsApp / tel number, digits only, no +
     phoneDisplay: '+212 7 52 05 02 64', // How it's shown on the page
     instagram: 'remehdy',               // Instagram handle without @
-    defaultBilling: 'monthly'           // 'monthly' or 'once'
+    defaultBilling: 'monthly',          // 'monthly' or 'once'
+    // Contact form: leave '' to send requests through WhatsApp (works with no setup).
+    // To receive them by email, paste a form endpoint here, e.g. 'https://formspree.io/f/xxxxxxx'.
+    formEndpoint: ''
+  };
+
+  // Portfolio demo links. Paste each demo's full URL between the quotes.
+  // Leave '' and the card shows "Demo coming soon" instead of a link.
+  var DEMOS = {
+    restaurant: '',  // e.g. 'https://dar-zitoun.pages.dev'
+    salon:      '',
+    dental:     '',
+    riad:       '',
+    boutique:   ''
   };
 
   // Prices in MAD. once = one-time price, onceMonthly = monthly fee after paying once,
@@ -86,6 +99,22 @@
       'work.alt1': 'Restaurant website preview',
       'work.alt2': 'Beauty salon website preview',
       'work.alt3': 'Dental clinic website preview',
+      'work.soon': 'Demo coming soon',
+      'work.w4t': 'Riad & guest house',
+      'work.w4d': 'Rooms & gallery · Direct WhatsApp booking',
+      'work.w5t': 'Fashion boutique',
+      'work.w5d': 'Online catalogue · Order on WhatsApp',
+      'work.demo4': 'View the riad demo',
+      'work.demo5': 'View the fashion boutique demo',
+      'work.alt4': 'Riad website preview',
+      'work.alt5': 'Fashion boutique website preview',
+      'work.prev': 'Previous project',
+      'work.next': 'Next project',
+      'reel.label': 'Showreel',
+      'reel.pause': 'Pause the showreel',
+      'reel.play': 'Play the showreel',
+      'cursor.drag': 'Drag',
+      'marquee': 'Websites|WhatsApp chatbots|Google Maps|Instagram|Rabat|Salé|Témara|Casablanca',
 
       'pk.eyebrow': 'Packages',
       'pk.title': 'Clear prices. No surprises.',
@@ -141,9 +170,38 @@
 
       'contact.eyebrow': 'Contact',
       'contact.title': 'Let’s open your shop online.',
-      'contact.sub': 'Send us a message on WhatsApp. We reply the same day.',
+      'contact.sub': 'Tell us about your business. We reply the same day.',
       'contact.cta': 'Chat on WhatsApp',
       'contact.based': 'Based in Rabat · Serving all of Morocco',
+      'contact.or': 'or chat with us directly',
+      'form.name': 'Your name',
+      'form.phone': 'WhatsApp number',
+      'form.biz': 'Business name',
+      'form.type': 'Type of business',
+      'form.typeAny': 'Choose…',
+      'form.t.restaurant': 'Restaurant / café',
+      'form.t.salon': 'Beauty salon / barber',
+      'form.t.clinic': 'Clinic / doctor',
+      'form.t.shop': 'Shop / boutique',
+      'form.t.other': 'Other',
+      'form.needs': 'What do you need?',
+      'form.n.website': 'Website',
+      'form.n.chatbot': 'WhatsApp chatbot',
+      'form.n.maps': 'Google Maps',
+      'form.n.instagram': 'Instagram',
+      'form.pkg': 'Package',
+      'form.pkgUnsure': 'Not sure yet',
+      'form.msg': 'Anything else? (optional)',
+      'form.send': 'Send my request',
+      'form.noteWa': 'Opens WhatsApp with your request ready to send.',
+      'form.noteMail': 'We’ll get back to you the same day.',
+      'form.errName': 'Please tell us your name.',
+      'form.errPhone': 'Please enter a valid phone number.',
+      'form.doneTitle': 'Thank you!',
+      'form.doneWa': 'WhatsApp opened with your request. Just press send, and we’ll reply the same day.',
+      'form.doneMail': 'Your request has been sent. We’ll contact you on WhatsApp the same day.',
+      'form.retry': 'WhatsApp didn’t open? Tap here',
+      'form.waIntro': 'Hello Remehdy! New request from your website:',
 
       'footer.tagline': 'The remedy for empty shops.',
       'footer.rights': 'All rights reserved.',
@@ -213,6 +271,22 @@
       'work.alt1': 'Aperçu du site d’un restaurant',
       'work.alt2': 'Aperçu du site d’un salon de beauté',
       'work.alt3': 'Aperçu du site d’un cabinet dentaire',
+      'work.soon': 'Démo bientôt disponible',
+      'work.w4t': 'Riad & maison d’hôtes',
+      'work.w4d': 'Chambres & galerie · Réservation directe par WhatsApp',
+      'work.w5t': 'Boutique de mode',
+      'work.w5d': 'Catalogue en ligne · Commande par WhatsApp',
+      'work.demo4': 'Voir la démo du riad',
+      'work.demo5': 'Voir la démo de la boutique de mode',
+      'work.alt4': 'Aperçu du site d’un riad',
+      'work.alt5': 'Aperçu du site d’une boutique de mode',
+      'work.prev': 'Projet précédent',
+      'work.next': 'Projet suivant',
+      'reel.label': 'Bande démo',
+      'reel.pause': 'Mettre la bande démo en pause',
+      'reel.play': 'Lire la bande démo',
+      'cursor.drag': 'Glisser',
+      'marquee': 'Sites web|Chatbots WhatsApp|Google Maps|Instagram|Rabat|Salé|Témara|Casablanca',
 
       'pk.eyebrow': 'Offres',
       'pk.title': 'Des prix clairs. Aucune surprise.',
@@ -268,9 +342,38 @@
 
       'contact.eyebrow': 'Contact',
       'contact.title': 'Ouvrons votre boutique en ligne.',
-      'contact.sub': 'Écrivez-nous sur WhatsApp, nous répondons dans la journée.',
+      'contact.sub': 'Parlez-nous de votre commerce. Nous répondons dans la journée.',
       'contact.cta': 'Discuter sur WhatsApp',
       'contact.based': 'Basés à Rabat · Partout au Maroc',
+      'contact.or': 'ou écrivez-nous directement',
+      'form.name': 'Votre nom',
+      'form.phone': 'Numéro WhatsApp',
+      'form.biz': 'Nom du commerce',
+      'form.type': 'Type de commerce',
+      'form.typeAny': 'Choisir…',
+      'form.t.restaurant': 'Restaurant / café',
+      'form.t.salon': 'Salon de beauté / barbier',
+      'form.t.clinic': 'Cabinet / clinique',
+      'form.t.shop': 'Boutique / magasin',
+      'form.t.other': 'Autre',
+      'form.needs': 'De quoi avez-vous besoin ?',
+      'form.n.website': 'Site web',
+      'form.n.chatbot': 'Chatbot WhatsApp',
+      'form.n.maps': 'Google Maps',
+      'form.n.instagram': 'Instagram',
+      'form.pkg': 'Formule',
+      'form.pkgUnsure': 'Je ne sais pas encore',
+      'form.msg': 'Autre chose ? (facultatif)',
+      'form.send': 'Envoyer ma demande',
+      'form.noteWa': 'Ouvre WhatsApp avec votre demande prête à envoyer.',
+      'form.noteMail': 'Nous vous répondons dans la journée.',
+      'form.errName': 'Merci d’indiquer votre nom.',
+      'form.errPhone': 'Merci d’indiquer un numéro valide.',
+      'form.doneTitle': 'Merci !',
+      'form.doneWa': 'WhatsApp s’est ouvert avec votre demande. Il ne reste qu’à appuyer sur envoyer : nous répondons dans la journée.',
+      'form.doneMail': 'Votre demande est envoyée. Nous vous contactons sur WhatsApp dans la journée.',
+      'form.retry': 'WhatsApp ne s’est pas ouvert ? Appuyez ici',
+      'form.waIntro': 'Bonjour Remehdy ! Nouvelle demande depuis votre site :',
 
       'footer.tagline': 'Le remède aux boutiques vides.',
       'footer.rights': 'Tous droits réservés.',
@@ -340,6 +443,22 @@
       'work.alt1': 'معاينة موقع مطعم',
       'work.alt2': 'معاينة موقع صالون تجميل',
       'work.alt3': 'معاينة موقع عيادة أسنان',
+      'work.soon': 'النموذج قريباً',
+      'work.w4t': 'رياض ودار ضيافة',
+      'work.w4d': 'الغرف والصور · حجز مباشر عبر واتساب',
+      'work.w5t': 'بوتيك أزياء',
+      'work.w5d': 'كتالوج على الإنترنت · الطلب عبر واتساب',
+      'work.demo4': 'شاهد نموذج موقع الرياض',
+      'work.demo5': 'شاهد نموذج موقع بوتيك الأزياء',
+      'work.alt4': 'معاينة موقع رياض',
+      'work.alt5': 'معاينة موقع بوتيك أزياء',
+      'work.prev': 'المشروع السابق',
+      'work.next': 'المشروع التالي',
+      'reel.label': 'عرض الأعمال',
+      'reel.pause': 'إيقاف العرض مؤقتاً',
+      'reel.play': 'تشغيل العرض',
+      'cursor.drag': 'اسحب',
+      'marquee': 'مواقع إلكترونية|روبوتات واتساب|خرائط جوجل|إنستغرام|الرباط|سلا|تمارة|الدار البيضاء',
 
       'pk.eyebrow': 'الباقات',
       'pk.title': 'أسعار واضحة، بلا مفاجآت.',
@@ -396,9 +515,38 @@
 
       'contact.eyebrow': 'تواصل معنا',
       'contact.title': 'لنفتح محلّك على الإنترنت.',
-      'contact.sub': 'راسلنا على واتساب، نردّ عليك في اليوم نفسه.',
+      'contact.sub': 'حدّثنا عن نشاطك التجاري، ونردّ عليك في اليوم نفسه.',
       'contact.cta': 'تحدّث معنا على واتساب',
       'contact.based': 'مقرّنا في الرباط · نخدم كل المغرب',
+      'contact.or': 'أو تحدّث معنا مباشرة',
+      'form.name': 'اسمك',
+      'form.phone': 'رقم الواتساب',
+      'form.biz': 'اسم المحلّ',
+      'form.type': 'نوع النشاط',
+      'form.typeAny': 'اختر…',
+      'form.t.restaurant': 'مطعم / مقهى',
+      'form.t.salon': 'صالون تجميل / حلاقة',
+      'form.t.clinic': 'عيادة / طبيب',
+      'form.t.shop': 'متجر / بوتيك',
+      'form.t.other': 'نشاط آخر',
+      'form.needs': 'ماذا تحتاج؟',
+      'form.n.website': 'موقع إلكتروني',
+      'form.n.chatbot': 'روبوت واتساب',
+      'form.n.maps': 'خرائط جوجل',
+      'form.n.instagram': 'إنستغرام',
+      'form.pkg': 'الباقة',
+      'form.pkgUnsure': 'لم أقرّر بعد',
+      'form.msg': 'شيء آخر؟ (اختياري)',
+      'form.send': 'أرسل طلبي',
+      'form.noteWa': 'يفتح واتساب وطلبك جاهز للإرسال.',
+      'form.noteMail': 'نردّ عليك في اليوم نفسه.',
+      'form.errName': 'من فضلك اكتب اسمك.',
+      'form.errPhone': 'من فضلك أدخل رقماً صحيحاً.',
+      'form.doneTitle': 'شكراً لك!',
+      'form.doneWa': 'فُتح واتساب وطلبك جاهز. اضغط على إرسال فقط، وسنردّ عليك في اليوم نفسه.',
+      'form.doneMail': 'تم إرسال طلبك. سنتواصل معك على واتساب في اليوم نفسه.',
+      'form.retry': 'لم يُفتح واتساب؟ اضغط هنا',
+      'form.waIntro': 'مرحباً Remehdy! طلب جديد من موقعك:',
 
       'footer.tagline': 'العلاج لكل محلّ فارغ.',
       'footer.rights': 'جميع الحقوق محفوظة.',
@@ -417,7 +565,7 @@
     set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
   var $all = function (sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); };
-  var currentLang = LANGS.indexOf(root.lang) > -1 ? root.lang : 'en';
+  var currentLang = LANGS.indexOf(root.lang) > -1 ? root.lang : 'fr';
 
   function t(key) {
     var dict = I18N[currentLang];
@@ -455,6 +603,22 @@
     });
     $all('[data-ig]').forEach(function (a) { a.href = 'https://instagram.com/' + CONFIG.instagram; });
   }
+
+  /* ---------- Portfolio: screenshots + demo links ---------- */
+  $all('.project[data-demo]').forEach(function (project) {
+    var url = (DEMOS[project.getAttribute('data-demo')] || '').trim();
+    var link = project.querySelector('[data-demo-link]');
+    var soon = project.querySelector('[data-demo-soon]');
+    if (link) { if (url) link.href = url; else link.hidden = true; }
+    if (soon) soon.hidden = !!url;
+
+    var img = project.querySelector('.shot-img');
+    if (!img) return;
+    function ok() { img.classList.add('is-loaded'); }
+    function fail() { img.remove(); } // file missing: keep the gold placeholder
+    if (img.complete) { if (img.naturalWidth) ok(); else fail(); }
+    else { img.addEventListener('load', ok); img.addEventListener('error', fail); }
+  });
 
   /* ---------- Packages: pricing, billing toggle, founding offer ---------- */
   var pkSection = document.getElementById('packages');
@@ -508,7 +672,7 @@
 
   /* ---------- Language ---------- */
   function applyLang(lang, persist) {
-    if (LANGS.indexOf(lang) < 0) lang = 'en';
+    if (LANGS.indexOf(lang) < 0) lang = 'fr';
     currentLang = lang;
     root.lang = lang;
     root.dir = lang === 'ar' ? 'rtl' : 'ltr';
@@ -539,6 +703,7 @@
     renderFounding();
     updateWhatsApp();
     splitHeadings();
+    renderLuxe();
     if (persist) store.set('remehdy-lang', lang);
   }
 
@@ -695,6 +860,8 @@
     progress.style.setProperty('--p', max > 0 ? Math.min(1, window.scrollY / max).toFixed(4) : 0);
     if (motionOK && heroBg && window.scrollY < hero.offsetHeight) {
       heroBg.style.transform = 'translate3d(0,' + (window.scrollY * 0.25).toFixed(1) + 'px,0)';
+      var hp = document.querySelector('[data-hero-photos]');
+      if (hp) hp.style.transform = 'translate3d(0,' + (window.scrollY * 0.35).toFixed(1) + 'px,0)';
     }
     motionTick = false;
   }
@@ -714,23 +881,664 @@
     });
   }
 
-  // 3D tilt on portfolio images
-  if (motionOK && finePointer) {
-    $all('.project').forEach(function (project) {
-      var shot = project.querySelector('.shot');
-      if (!shot) return;
-      project.addEventListener('pointermove', function (e) {
-        var r = shot.getBoundingClientRect();
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function restartClass(el, cls) { el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
+
+  /* ---------- Intro curtain ---------- */
+  if (root.classList.contains('intro-on')) {
+    var introDone = function () { root.classList.add('intro-done'); };
+    var introEl = document.querySelector('.intro');
+    if (introEl) introEl.addEventListener('animationend', function (e) { if (e.animationName === 'intro-out') introDone(); });
+    setTimeout(introDone, 3200); // safety net
+  }
+
+  /* ---------- Showreel: photos played like a film ---------- */
+  var reel = document.querySelector('[data-reel]');
+  var reelIdx = 0;
+  var reelSlides = [], reelBars = [];
+
+  function renderReel() {
+    if (!reel) return;
+    var cur = reelSlides[reelIdx] || reelSlides[0];
+    if (cur) reel.querySelector('[data-reel-title]').textContent = t(cur.getAttribute('data-title'));
+    reel.querySelector('.reel-toggle').setAttribute('aria-label', t(reel.classList.contains('is-paused') ? 'reel.play' : 'reel.pause'));
+  }
+
+  if (reel) {
+    reelSlides = Array.prototype.slice.call(reel.querySelectorAll('.reel-slide'));
+    reelBars = Array.prototype.slice.call(reel.querySelectorAll('.reel-bars span'));
+    var reelCap = reel.querySelector('.reel-cap');
+    var reelNum = reel.querySelector('.reel-num');
+    var reelFrame = reel.querySelector('.reel-frame');
+    var reelToggle = reel.querySelector('.reel-toggle');
+    var wipe = document.createElement('span');
+    wipe.className = 'reel-wipe';
+    wipe.setAttribute('aria-hidden', 'true');
+    reelFrame.appendChild(wipe);
+
+    // Load the other frames once the page is idle
+    window.addEventListener('load', function () {
+      reelSlides.forEach(function (s) { var img = s.querySelector('img'); if (img) img.loading = 'eager'; });
+    });
+
+    var goReel = function (n) {
+      var prev = reelIdx;
+      reelIdx = (n + reelSlides.length) % reelSlides.length;
+      reelSlides.forEach(function (s, i) {
+        s.classList.remove('is-leaving');
+        if (i === prev && prev !== reelIdx) { s.classList.remove('is-active'); s.classList.add('is-leaving'); }
+        else if (i !== reelIdx) s.classList.remove('is-active');
+      });
+      reelSlides[reelIdx].classList.add('is-active');
+      reelBars.forEach(function (b, i) {
+        b.classList.remove('is-on');
+        b.classList.toggle('is-done', i < reelIdx);
+      });
+      if (motionOK) restartClass(reelBars[reelIdx], 'is-on');
+      updateReelNum();
+      renderReel();
+      restartClass(reelCap, 'is-changing');
+      restartClass(wipe, 'is-go');
+    };
+
+    // Skip any photo that hasn't been uploaded yet (drops its slide and one progress bar)
+    var updateReelNum = function () { reelNum.textContent = pad(reelIdx + 1) + ' / ' + pad(reelSlides.length); };
+    reelSlides.forEach(function (s) {
+      var img = s.querySelector('img');
+      var drop = function () {
+        var i = reelSlides.indexOf(s);
+        if (i < 0 || reelSlides.length < 2) return;
+        var wasActive = i === reelIdx;
+        reelSlides.splice(i, 1); s.remove();
+        var bar = reelBars.pop(); if (bar) bar.remove();
+        if (i < reelIdx) reelIdx--;
+        if (reelIdx >= reelSlides.length) reelIdx = 0;
+        if (wasActive) { goReel(reelIdx); return; }
+        reelBars.forEach(function (b, k) { b.classList.toggle('is-done', k < reelIdx); });
+        if (motionOK && !reelBars[reelIdx].classList.contains('is-on')) restartClass(reelBars[reelIdx], 'is-on');
+        updateReelNum();
+      };
+      if (img.complete && !img.naturalWidth && img.getAttribute('loading') !== 'lazy') drop();
+      img.addEventListener('error', drop);
+    });
+
+    if (motionOK) {      reelBars[0].classList.add('is-on');
+      // Each progress bar's fill animation drives the next cut, so pausing is pure CSS
+      reel.querySelector('.reel-bars').addEventListener('animationend', function (e) {
+        if (e.animationName === 'fill') goReel(reelIdx + 1);
+      });
+    }
+
+    var setPaused = function (paused) {
+      reel.classList.toggle('is-paused', paused);
+      reelToggle.setAttribute('aria-pressed', String(paused));
+      renderReel();
+    };
+    reelToggle.addEventListener('click', function () { setPaused(!reel.classList.contains('is-paused')); });
+
+    // Pause while off screen
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { reel.classList.toggle('is-offscreen', !e.isIntersecting); });
+      }).observe(reel);
+    }
+
+    // Gentle 3D tilt toward the mouse
+    if (motionOK && finePointer) {
+      reel.addEventListener('pointermove', function (e) {
+        var r = reelFrame.getBoundingClientRect();
         var x = (e.clientX - r.left) / r.width - 0.5;
         var y = (e.clientY - r.top) / r.height - 0.5;
-        shot.classList.add('is-tilting');
-        shot.style.transform = 'perspective(900px) rotateX(' + (y * -7).toFixed(2) + 'deg) rotateY(' + (x * 9).toFixed(2) + 'deg) translateY(-4px)';
+        reelFrame.style.transform = 'perspective(1100px) rotateX(' + (y * -6).toFixed(2) + 'deg) rotateY(' + (x * 8).toFixed(2) + 'deg)';
       });
-      project.addEventListener('pointerleave', function () {
-        shot.classList.remove('is-tilting');
-        shot.style.transform = '';
+      reel.addEventListener('pointerleave', function () { reelFrame.style.transform = ''; });
+    }
+  }
+
+  /* ---------- Marquee ---------- */
+  function renderMarquee() {
+    var html = t('marquee').split('|').map(function (s) {
+      var span = document.createElement('span');
+      span.textContent = s;
+      return span.outerHTML + '<svg aria-hidden="true"><use href="#i-star"/></svg>';
+    }).join('');
+    $all('[data-marquee]').forEach(function (el) { el.innerHTML = html + html; });
+  }
+
+  /* ---------- Full-screen photo loop behind the hero ---------- */
+  // Uses assets/work/loop-1.jpg … loop-N.jpg (N = LOOP_MAX). No photos = plain background.
+  var LOOP_MAX = 0;       // how many loop-N.jpg photos you added (0 = no background photos)
+  var LOOP_SECONDS = 7;   // how long each photo stays on screen
+  function probe(src) {
+    return new Promise(function (resolve) {
+      var im = new Image();
+      im.onload = function () { resolve(src); };
+      im.onerror = function () { resolve(null); };
+      im.src = src;
+    });
+  }
+  // List of photos for the hero background (checked once)
+  var loopPhotos = (window.Promise ? new Promise(function (done) {
+    var own = [];
+    for (var i = 1; i <= LOOP_MAX; i++) own.push(probe('assets/work/loop-' + i + '.jpg'));
+    Promise.all(own).then(function (found) {
+      done(found.filter(Boolean)); // no photos yet = plain midnight background with particles
+    });
+  }) : { then: function () {} });
+
+  var heroPhotos = document.querySelector('[data-hero-photos]');
+  if (heroPhotos) {
+    var buildPhotos = function (srcs) {
+      if (!srcs.length) return;
+      heroPhotos.innerHTML = srcs.map(function (src, i) {
+        return '<div class="hp-slide hp-k' + (i % 4) + '"><img src="' + src + '" alt="" decoding="async"></div>';
+      }).join('');
+      var slides = Array.prototype.slice.call(heroPhotos.children);
+      var idx = 0, timer = null, onScreen = true;
+      slides[0].classList.add('is-on');
+      heroPhotos.classList.add('is-ready');
+      if (!motionOK || slides.length < 2) return;
+      var next = function () {
+        var prev = slides[idx];
+        idx = (idx + 1) % slides.length;
+        prev.classList.add('is-off');
+        prev.classList.remove('is-on');
+        slides[idx].classList.remove('is-off');
+        void slides[idx].offsetWidth;          // restart its slow zoom
+        slides[idx].classList.add('is-on');
+        setTimeout(function () { prev.classList.remove('is-off'); }, 2200);
+      };
+      var play = function () { if (!timer && onScreen) timer = setInterval(next, LOOP_SECONDS * 1000); };
+      var pause = function () { clearInterval(timer); timer = null; };
+      play();
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (es) {
+          onScreen = es[0].isIntersecting;
+          if (onScreen) play(); else pause();
+        }).observe(heroPhotos);
+      }
+    };
+    loopPhotos.then(buildPhotos);
+  }
+
+  /* ---------- Portfolio carousel ---------- */
+  var carousel = document.querySelector('[data-carousel]');
+  var updateCarousel = function () {};
+
+  if (carousel) {
+    var track = carousel.querySelector('.carousel-track');
+    var cSlides = Array.prototype.slice.call(track.querySelectorAll('.slide'));
+    var cNow = carousel.querySelector('[data-carousel-now]');
+    var cBar = carousel.querySelector('[data-carousel-bar]');
+    var cPrev = carousel.querySelector('[data-carousel-prev]');
+    var cNext = carousel.querySelector('[data-carousel-next]');
+    var cActive = -1;
+    var cTotal = carousel.querySelector('[data-carousel-total]');
+    if (cTotal) cTotal.textContent = pad(cSlides.length);
+
+    track.querySelectorAll('img, a').forEach(function (el) { el.setAttribute('draggable', 'false'); });
+
+    updateCarousel = function () {
+      var tr = track.getBoundingClientRect();
+      var mid = tr.left + tr.width / 2;
+      var best = 0, bestD = Infinity;
+      cSlides.forEach(function (s, i) {
+        var r = s.getBoundingClientRect();
+        var d = (r.left + r.width / 2 - mid) / r.width;
+        var ad = Math.min(1, Math.abs(d));
+        s.style.setProperty('--p', ad.toFixed(3));
+        s.style.setProperty('--dx', Math.max(-1, Math.min(1, d)).toFixed(3));
+        if (Math.abs(d) < bestD) { bestD = Math.abs(d); best = i; }
+      });
+      if (best !== cActive) {
+        cActive = best;
+        cSlides.forEach(function (s, i) { s.classList.toggle('is-active', i === best); });
+        cNow.textContent = pad(best + 1);
+        cBar.style.setProperty('--prog', ((best + 1) / cSlides.length).toFixed(3));
+        cPrev.disabled = best === 0;
+        cNext.disabled = best === cSlides.length - 1;
+      }
+    };
+
+    var goSlide = function (i) {
+      i = Math.max(0, Math.min(cSlides.length - 1, i));
+      var tr = track.getBoundingClientRect();
+      var r = cSlides[i].getBoundingClientRect();
+      track.scrollBy({ left: (r.left + r.width / 2) - (tr.left + tr.width / 2), behavior: motionOK ? 'smooth' : 'auto' });
+    };
+
+    var cTick = false;
+    track.addEventListener('scroll', function () {
+      if (!cTick) { cTick = true; requestAnimationFrame(function () { updateCarousel(); cTick = false; }); }
+    }, { passive: true });
+    window.addEventListener('resize', updateCarousel);
+    cPrev.addEventListener('click', function () { goSlide(cActive - 1); });
+    cNext.addEventListener('click', function () { goSlide(cActive + 1); });
+
+    // Clicking a side card brings it to the centre instead of following its link
+    cSlides.forEach(function (s, i) {
+      s.addEventListener('click', function (e) {
+        if (i !== cActive) { e.preventDefault(); goSlide(i); }
       });
     });
+
+    // Mouse drag (touch already scrolls natively)
+    var drag = null, justDragged = false;
+    track.addEventListener('pointerdown', function (e) {
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      drag = { x: e.clientX, left: track.scrollLeft, moved: false, id: e.pointerId };
+    });
+    track.addEventListener('pointermove', function (e) {
+      if (!drag) return;
+      var dx = e.clientX - drag.x;
+      if (!drag.moved && Math.abs(dx) > 5) {
+        drag.moved = true;
+        track.classList.add('is-dragging');
+        try { track.setPointerCapture(drag.id); } catch (err) {}
+      }
+      if (drag.moved) track.scrollLeft = drag.left - dx;
+    });
+    var endDrag = function () {
+      if (!drag) return;
+      if (drag.moved) {
+        justDragged = true;
+        setTimeout(function () { justDragged = false; }, 50);
+        track.classList.remove('is-dragging');
+        goSlide(cActive);
+      }
+      drag = null;
+    };
+    track.addEventListener('pointerup', endDrag);
+    track.addEventListener('pointercancel', endDrag);
+    track.addEventListener('click', function (e) {
+      if (justDragged) { e.preventDefault(); e.stopPropagation(); }
+    }, true);
+
+    // Start centred on the first project
+    requestAnimationFrame(function () { track.scrollLeft = 0; goSlide(0); updateCarousel(); });
+  }
+
+  /* ---------- Custom cursor + magnetic buttons (mouse only) ---------- */
+  var cursorLabel = null;
+  if (motionOK && finePointer) {
+    var cursor = document.createElement('div');
+    cursor.className = 'cursor';
+    cursor.setAttribute('aria-hidden', 'true');
+    cursor.innerHTML = '<div class="cursor-ring"><span class="cursor-label"></span></div>';
+    var cursorDot = document.createElement('div');
+    cursorDot.className = 'cursor-dot';
+    cursorDot.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(cursor);
+    document.body.appendChild(cursorDot);
+    cursorLabel = cursor.querySelector('.cursor-label');
+
+    var mx = -100, my = -100, rx = -100, ry = -100;
+    window.addEventListener('pointermove', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      mx = e.clientX; my = e.clientY;
+      cursorDot.style.transform = 'translate3d(' + mx + 'px,' + my + 'px,0)';
+      root.classList.add('cursor-on');
+    }, { passive: true });
+    document.addEventListener('mouseleave', function () { root.classList.remove('cursor-on'); });
+    (function loop() {
+      rx += (mx - rx) * 0.18; ry += (my - ry) * 0.18;
+      cursor.style.transform = 'translate3d(' + rx.toFixed(1) + 'px,' + ry.toFixed(1) + 'px,0)';
+      requestAnimationFrame(loop);
+    })();
+    document.addEventListener('pointerover', function (e) {
+      var el = e.target;
+      var overTrack = !!(el.closest && el.closest('.carousel-track'));
+      cursor.classList.toggle('is-drag', overTrack);
+      cursor.classList.toggle('is-hover', !overTrack && !!(el.closest && el.closest('a, button, [role="button"], input, select, textarea, label')));
+    });
+
+    $all('.btn-primary, .btn-lg, .carousel-btn, .reel-toggle, .theme-toggle').forEach(function (el) {
+      var base = getComputedStyle(el).transitionProperty === 'all' ? '' : getComputedStyle(el).transition;
+      el.style.transition = (base ? base + ', ' : '') + 'translate .35s cubic-bezier(.2,.7,.2,1)';
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        var x = (e.clientX - (r.left + r.width / 2)) * 0.28;
+        var y = (e.clientY - (r.top + r.height / 2)) * 0.4;
+        el.style.translate = x.toFixed(1) + 'px ' + y.toFixed(1) + 'px';
+      });
+      el.addEventListener('pointerleave', function () { el.style.translate = ''; });
+    });
+  }
+
+  /* ---------- Gold particles ---------- */
+  // Pre-rendered glowing dot, reused for every particle (much cheaper than shadowBlur)
+  function makeSprite(color) {
+    var c = document.createElement('canvas');
+    c.width = c.height = 64;
+    var g = c.getContext('2d');
+    var grd = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+    grd.addColorStop(0, 'rgba(255,248,225,1)');
+    grd.addColorStop(0.18, color.replace('A', '1'));
+    grd.addColorStop(0.45, color.replace('A', '.35'));
+    grd.addColorStop(1, color.replace('A', '0'));
+    g.fillStyle = grd;
+    g.fillRect(0, 0, 64, 64);
+    return c;
+  }
+  var SPRITES = {
+    dark: [makeSprite('rgba(201,162,75,A)'), makeSprite('rgba(241,221,163,A)')],
+    light: [makeSprite('rgba(168,129,47,A)'), makeSprite('rgba(201,162,75,A)')]
+  };
+  function isDark() { return root.getAttribute('data-theme') === 'dark'; }
+
+  function ParticleField(host, opts) {
+    var canvas = document.createElement('canvas');
+    canvas.className = 'fx-canvas';
+    canvas.setAttribute('aria-hidden', 'true');
+    host.insertBefore(canvas, host.querySelector('.hero-bg') || host.firstChild); // above the aurora, below the content
+    var ctx = canvas.getContext('2d');
+    var w = 0, h = 0, dpr = 1, parts = [], running = false, visible = false;
+    var mouse = { x: -9999, y: -9999, active: false };
+    var star = null, nextStar = performance.now() + 2500;
+
+    function spawn(p, fresh) {
+      var big = Math.random() < 0.12;
+      p.x = Math.random() * w;
+      p.y = fresh ? Math.random() * h : h + 20;
+      p.r = big ? 6 + Math.random() * 10 : 1.2 + Math.random() * 3.2;
+      p.a = big ? 0.12 + Math.random() * 0.12 : 0.35 + Math.random() * 0.55;
+      p.vy = -(0.12 + Math.random() * 0.45) * (big ? 0.5 : 1);
+      p.vx = (Math.random() - 0.5) * 0.15;
+      p.ph = Math.random() * Math.PI * 2;
+      p.sp = 0.6 + Math.random() * 1.6;
+      p.s = Math.random() < 0.3 ? 1 : 0;
+      p.ox = 0; p.oy = 0;
+      return p;
+    }
+    function resize() {
+      var r = host.getBoundingClientRect();
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = r.width; h = r.height;
+      canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.round(Math.min(opts.max, (w * h) / opts.density));
+      while (parts.length < n) parts.push(spawn({}, true));
+      parts.length = n;
+    }
+    function frame(now) {
+      if (!running) return;
+      ctx.clearRect(0, 0, w, h);
+      var dark = opts.forceDark || isDark();
+      var sprites = dark ? SPRITES.dark : SPRITES.light;
+      ctx.globalCompositeOperation = dark ? 'lighter' : 'source-over';
+      var t = now / 1000;
+      var near = [];
+      for (var i = 0; i < parts.length; i++) {
+        var p = parts[i];
+        p.y += p.vy;
+        p.x += p.vx + Math.sin(t * 0.6 + p.ph) * 0.18;
+        // Mouse: gently push particles away
+        if (mouse.active) {
+          var dx = p.x - mouse.x, dy = p.y - mouse.y, d2 = dx * dx + dy * dy;
+          if (d2 < 16000) {
+            var f = (1 - d2 / 16000) * 2.2, d = Math.sqrt(d2) || 1;
+            p.ox += (dx / d) * f; p.oy += (dy / d) * f;
+            if (p.r < 5) near.push(p);
+          }
+        }
+        p.ox *= 0.92; p.oy *= 0.92;
+        if (p.y < -30 || p.x < -30 || p.x > w + 30) spawn(p, false);
+        var tw = 0.55 + 0.45 * Math.sin(t * p.sp + p.ph);
+        var x = p.x + p.ox, y = p.y + p.oy, s = p.r * 2 * (p.r > 5 ? 1 : 2.2);
+        ctx.globalAlpha = p.a * tw;
+        ctx.drawImage(sprites[p.s], x - s / 2, y - s / 2, s, s);
+      }
+      // Constellation lines from the cursor to nearby dust
+      if (near.length) {
+        ctx.globalCompositeOperation = 'source-over';
+        ctx.lineWidth = 0.6;
+        for (var j = 0; j < near.length && j < 9; j++) {
+          var q = near[j], qx = q.x + q.ox, qy = q.y + q.oy;
+          var dist = Math.hypot(qx - mouse.x, qy - mouse.y);
+          ctx.globalAlpha = Math.max(0, 0.5 - dist / 260);
+          ctx.strokeStyle = dark ? '#E9CD87' : '#A8812F';
+          ctx.beginPath(); ctx.moveTo(mouse.x, mouse.y); ctx.lineTo(qx, qy); ctx.stroke();
+        }
+      }
+      // Occasional shooting star
+      if (opts.stars) {
+        if (!star && now > nextStar) {
+          star = { x: Math.random() * w * 0.7 + w * 0.15, y: Math.random() * h * 0.35, life: 0, dir: Math.random() < 0.5 ? -1 : 1 };
+        }
+        if (star) {
+          star.life += 1;
+          var k = star.life / 55, len = 140;
+          var sx = star.x + star.dir * k * 420, sy = star.y + k * 220;
+          var grad = ctx.createLinearGradient(sx, sy, sx - star.dir * len, sy - len * 0.52);
+          grad.addColorStop(0, dark ? 'rgba(255,244,214,.95)' : 'rgba(168,129,47,.8)');
+          grad.addColorStop(1, 'rgba(201,162,75,0)');
+          ctx.globalCompositeOperation = 'source-over';
+          ctx.globalAlpha = Math.sin(Math.min(1, k) * Math.PI);
+          ctx.strokeStyle = grad; ctx.lineWidth = 1.6;
+          ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(sx - star.dir * len, sy - len * 0.52); ctx.stroke();
+          if (star.life > 55) { star = null; nextStar = now + 4000 + Math.random() * 6000; }
+        }
+      }
+      ctx.globalAlpha = 1;
+      requestAnimationFrame(frame);
+    }
+    // (Browsers already pause requestAnimationFrame in background tabs.)
+    function start() { if (!running && visible) { running = true; requestAnimationFrame(frame); } }
+    function stop() { running = false; }
+
+    resize();
+    window.addEventListener('resize', resize);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        visible = es[0].isIntersecting; if (visible) start(); else stop();
+      }).observe(host);
+    } else { visible = true; start(); }
+    if (finePointer) {
+      host.addEventListener('pointermove', function (e) {
+        var r = host.getBoundingClientRect();
+        mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; mouse.active = true;
+      });
+      host.addEventListener('pointerleave', function () { mouse.active = false; });
+    }
+  }
+
+  if (motionOK && window.HTMLCanvasElement) {
+    $all('[data-particles]').forEach(function (host) {
+      var isHero = host.getAttribute('data-particles') === 'hero';
+      var small = window.innerWidth < 720;
+      new ParticleField(host, {
+        max: isHero ? (small ? 45 : 110) : (small ? 25 : 60),
+        density: isHero ? 9000 : 12000,
+        stars: isHero,
+        forceDark: host.classList.contains('hero--dark')
+      });
+    });
+  }
+
+  /* ---------- Sparkle bursts + cursor sparks (one shared overlay) ---------- */
+  var fx = null;
+  if (motionOK && window.HTMLCanvasElement) {
+    fx = (function () {
+      var c = document.createElement('canvas');
+      c.className = 'fx-overlay';
+      c.setAttribute('aria-hidden', 'true');
+      document.body.appendChild(c);
+      var g = c.getContext('2d'), sparks = [], running = false, dpr = 1;
+      function size() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        c.width = Math.round(innerWidth * dpr); c.height = Math.round(innerHeight * dpr);
+        g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      size();
+      window.addEventListener('resize', size);
+      function loop() {
+        g.clearRect(0, 0, innerWidth, innerHeight);
+        var sprites = isDark() ? SPRITES.dark : SPRITES.light;
+        g.globalCompositeOperation = isDark() ? 'lighter' : 'source-over';
+        for (var i = sparks.length - 1; i >= 0; i--) {
+          var s = sparks[i];
+          s.life -= s.decay;
+          if (s.life <= 0) { sparks.splice(i, 1); continue; }
+          s.vx *= 0.94; s.vy = s.vy * 0.94 + s.grav;
+          s.x += s.vx; s.y += s.vy;
+          var size = s.r * (0.4 + s.life * 0.6) * 2.4;
+          g.globalAlpha = s.life;
+          g.drawImage(sprites[s.k], s.x - size / 2, s.y - size / 2, size, size);
+        }
+        g.globalAlpha = 1;
+        if (sparks.length) requestAnimationFrame(loop); else { running = false; g.clearRect(0, 0, innerWidth, innerHeight); }
+      }
+      function add(s) { sparks.push(s); if (!running) { running = true; requestAnimationFrame(loop); } }
+      return {
+        burst: function (x, y, n) {
+          for (var i = 0; i < n; i++) {
+            var ang = Math.random() * Math.PI * 2, sp = 2 + Math.random() * 6;
+            add({ x: x, y: y, vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp - 1.5, grav: 0.12, r: 2 + Math.random() * 4, life: 1, decay: 0.014 + Math.random() * 0.02, k: Math.random() < 0.5 ? 0 : 1 });
+          }
+        },
+        trail: function (x, y) {
+          add({ x: x + (Math.random() - 0.5) * 6, y: y + (Math.random() - 0.5) * 6, vx: (Math.random() - 0.5) * 0.6, vy: 0.3 + Math.random() * 0.6, grav: 0.02, r: 1.2 + Math.random() * 2, life: 1, decay: 0.03 + Math.random() * 0.03, k: 1 });
+        }
+      };
+    })();
+
+    // Gold burst when pressing a main button
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest && e.target.closest('.btn-primary, .btn-lg, .btn-xl, .pkg .btn, .billing button, .fab');
+      if (!b) return;
+      var x = e.clientX, y = e.clientY;
+      if (!x && !y) { var r = b.getBoundingClientRect(); x = r.left + r.width / 2; y = r.top + r.height / 2; }
+      fx.burst(x, y, 26);
+    });
+
+    // A faint trail of gold dust behind the mouse
+    if (finePointer) {
+      var lastX = 0, lastY = 0;
+      window.addEventListener('pointermove', function (e) {
+        if (e.pointerType !== 'mouse') return;
+        var d = Math.hypot(e.clientX - lastX, e.clientY - lastY);
+        if (d > 14) { fx.trail(e.clientX, e.clientY); lastX = e.clientX; lastY = e.clientY; }
+      }, { passive: true });
+    }
+  }
+
+  /* ---------- Contact form ---------- */
+  var cform = document.getElementById('contact-form');
+  if (cform) {
+    var formDone = document.getElementById('form-done');
+    var useEndpoint = !!(CONFIG.formEndpoint || '').trim();
+    var note = cform.querySelector('[data-form-note]');
+    if (useEndpoint) {
+      note.setAttribute('data-i18n', 'form.noteMail');
+      formDone.querySelector('[data-form-done-text]').setAttribute('data-i18n', 'form.doneMail');
+      formDone.querySelector('[data-form-retry]').hidden = true;
+    }
+
+    var setError = function (input, key) {
+      var err = document.getElementById(input.getAttribute('aria-describedby'));
+      if (key) {
+        input.setAttribute('aria-invalid', 'true');
+        err.setAttribute('data-i18n', key);   // keeps the message translated if the language changes
+        err.textContent = t(key);
+      } else {
+        input.removeAttribute('aria-invalid');
+        err.removeAttribute('data-i18n');
+        err.textContent = '';
+      }
+    };
+    var validate = function () {
+      var name = cform.elements.name, phone = cform.elements.phone, first = null;
+      if (name.value.trim().length < 2) { setError(name, 'form.errName'); first = first || name; } else setError(name);
+      var digits = phone.value.replace(/\D/g, '');
+      if (digits.length < 9 || digits.length > 15) { setError(phone, 'form.errPhone'); first = first || phone; } else setError(phone);
+      return first;
+    };
+    // Clear an error as soon as the visitor fixes it
+    ['name', 'phone'].forEach(function (n) {
+      cform.elements[n].addEventListener('input', function () {
+        if (cform.elements[n].getAttribute('aria-invalid')) validate();
+      });
+    });
+
+    var buildMessage = function () {
+      var el = cform.elements;
+      var optText = function (sel) { return sel.value ? sel.options[sel.selectedIndex].textContent.trim() : ''; };
+      var needs = $all('#contact-form input[name="needs"]:checked').map(function (c) {
+        return c.nextElementSibling.textContent.trim();
+      });
+      var lines = [t('form.waIntro'), ''];
+      var add = function (labelKey, value) {
+        if (value) lines.push('• ' + t(labelKey).replace(/\s*[?؟]\s*$/, '') + ': ' + value);
+      };
+      add('form.name', el.name.value.trim());
+      add('form.phone', el.phone.value.trim());
+      add('form.biz', el.business.value.trim());
+      add('form.type', optText(el.type));
+      add('form.needs', needs.join(', '));
+      add('form.pkg', optText(el['package']) || t('form.pkgUnsure'));
+      if (el.message.value.trim()) { lines.push(''); lines.push(el.message.value.trim()); }
+      return lines.join('\n');
+    };
+
+    var showDone = function () {
+      cform.hidden = true;
+      formDone.hidden = false;
+      formDone.focus({ preventScroll: true });
+      formDone.scrollIntoView({ behavior: motionOK ? 'smooth' : 'auto', block: 'center' });
+      if (fx) {
+        var r = formDone.getBoundingClientRect();
+        setTimeout(function () { fx.burst(r.left + r.width / 2, r.top + 60, 40); }, 350);
+      }
+    };
+
+    cform.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var bad = validate();
+      if (bad) {
+        bad.focus();
+        if (motionOK) restartClass(cform, 'is-shaking');
+        return;
+      }
+      if (cform.elements.website_url.value) return; // bot
+
+      var msg = buildMessage();
+      var url = waUrl(msg);
+      formDone.querySelector('[data-form-retry]').href = url;
+
+      if (!useEndpoint) {
+        window.open(url, '_blank', 'noopener');
+        showDone();
+        return;
+      }
+
+      // Email mode: send to the form service, fall back to WhatsApp if it fails
+      var btn = cform.querySelector('.cform-submit');
+      btn.setAttribute('aria-busy', 'true');
+      var data = new FormData(cform);
+      data.set('needs', $all('#contact-form input[name="needs"]:checked').map(function (c) { return c.value; }).join(', '));
+      data.append('summary', msg);
+      data.append('language', currentLang);
+      fetch(CONFIG.formEndpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
+        .then(function (res) { if (!res.ok) throw new Error(res.status); showDone(); })
+        .catch(function () {
+          var txt = formDone.querySelector('[data-form-done-text]');
+          txt.setAttribute('data-i18n', 'form.doneWa');
+          txt.textContent = t('form.doneWa');
+          formDone.querySelector('[data-form-retry]').hidden = false;
+          window.open(url, '_blank', 'noopener');
+          showDone();
+        })
+        .then(function () { btn.removeAttribute('aria-busy'); });
+    });
+  }
+
+  // Language-dependent bits of the motion layer
+  function renderLuxe() {
+    renderReel();
+    renderMarquee();
+    if (cursorLabel) cursorLabel.textContent = t('cursor.drag');
+    cActive = -1;
+    if (carousel) requestAnimationFrame(function () { goSlide(0); updateCarousel(); });
   }
 
   // Prices count up when switching to "Pay once"
