@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Remehdy — Websites &amp; WhatsApp Chatbots for Moroccan Businesses · Rabat</title>
+  <meta name="description" content="Remehdy is a digital growth studio in Rabat. We build elegant websites and WhatsApp chatbots that bring local businesses the customers already searching for them.">
+  <meta name="theme-color" content="#F6F1E7" id="meta-theme">
+  <meta name="color-scheme" content="light dark">
+
+  <!-- [DOMAIN] Replace https://remehdy.com with the real domain everywhere in this file, robots.txt and sitemap.xml -->
+  <link rel="canonical" href="https://remehdy.com/">
+  <link rel="alternate" hreflang="en" href="https://remehdy.com/?lang=en">
+  <link rel="alternate" hreflang="fr" href="https://remehdy.com/?lang=fr">
+  <link rel="alternate" hreflang="ar" href="https://remehdy.com/?lang=ar">
+  <link rel="alternate" hreflang="x-default" href="https://remehdy.com/">
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Remehdy">
+  <meta property="og:url" content="https://remehdy.com/">
+  <meta property="og:title" content="Remehdy — The remedy for empty shops.">
+  <meta property="og:description" content="Websites and WhatsApp chatbots for local businesses in Morocco. Based in Rabat.">
+  <meta property="og:image" content="https://remehdy.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Remehdy logo: a Moroccan arched doorway with an R inside.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fr_MA">
+  <meta property="og:locale:alternate" content="ar_MA">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Icons -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Apply saved theme + language before first paint (no flash) -->
+  <script>
+    (function () {
+      var d = document.documentElement, s = {};
+      try { s.t = localStorage.getItem('remehdy-theme'); s.l = localStorage.getItem('remehdy-lang'); } catch (e) {}
+      var q = (location.search.match(/[?&]lang=(en|fr|ar)\b/) || [])[1];
+      var lang = q || s.l || 'en';
+      var theme = s.t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      d.setAttribute('data-theme', theme);
+      d.lang = lang; d.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      d.className += ' js';
+      if (lang === 'ar') {
+        var l = document.createElement('link'); l.rel = 'stylesheet'; l.id = 'font-ar';
+        l.href = 'https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600&display=swap';
+        document.head.appendChild(l);
+      }
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap">
+
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/main.js" defer></script>
+</head>
+<body>
+  <!-- Reusable icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="mark" viewBox="0 0 64 64">
+        <path d="M19 57V30c-3-4-2-12 13-20 15 8 16 16 13 20v27" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M23.5 57V31.5c-2-3-1-9 8.5-15 9.5 6 10.5 12 8.5 15V57" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".45" stroke-linejoin="round"/>
+        <text x="32" y="48" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="22" font-weight="600" fill="currentColor">R</text>
+      </symbol>
+      <symbol id="i-wa" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 17.9c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8.1 8.1 0 1 1 12 20.1Zm4.5-6c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/>
+      </symbol>
+      <symbol id="i-ig" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M5 12h14m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12.5 4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-star" viewBox="0 0 24 24">
+        <path d="M12 2.5 14.8 6l4.4-.6-.6 4.4L22 12l-3.4 2.2.6 4.4-4.4-.6L12 21.5 9.2 18l-4.4.6.6-4.4L2 12l3.4-2.2L4.8 5.4l4.4.6Z" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Remehdy — home">
+        <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+        <span class="wordmark" dir="ltr">Re<span>mehdy</span></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Main">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#work" data-i18n="nav.work">Work</a>
+        <a href="#packages" data-i18n="nav.packages">Packages</a>
+        <a href="#process" data-i18n="nav.process">Process</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="lang-switch lang-switch--header" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+          <button type="button" data-lang="ar" aria-pressed="false" lang="ar">عربي</button>
+        </div>
+        <button type="button" class="icon-btn theme-toggle" aria-label="Switch to night mode" data-i18n-attr="aria-label:theme.toNight">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm header-cta" href="https://wa.me/212752050264" data-wa="general" target="_blank" rel="noopener" data-i18n="nav.cta">Get your website</a>
+        <button type="button" class="icon-btn burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-i18n-attr="aria-label:nav.open">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <nav class="container" aria-label="Mobile">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#work" data-i18n="nav.work">Work</a>
+        <a href="#packages" data-i18n="nav.packages">Packages</a>
+        <a href="#process" data-i18n="nav.process">Process</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <div class="lang-switch lang-switch--menu" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+          <button type="button" data-lang="ar" aria-pressed="false" lang="ar">عربي</button>
+        </div>
+        <a class="btn btn-primary" href="https://wa.me/212752050264" data-wa="general" target="_blank" rel="noopener">
+          <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="nav.cta">Get your website</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <svg class="hero-arches" viewBox="0 0 600 700" preserveAspectRatio="xMidYMax meet">
+          <path pathLength="1" d="M120 700V330c-40-60-30-170 180-290 210 120 220 230 180 290v370"/>
+          <path pathLength="1" d="M160 700V340c-30-50-20-140 140-245 160 105 170 195 140 245v360"/>
+          <path pathLength="1" d="M200 700V350c-20-40-10-110 100-200 110 90 120 160 100 200v350"/>
+        </svg>
+      </div>
+      <div class="container hero-inner">
+        <svg class="hero-mark reveal" aria-hidden="true"><use href="#mark"/></svg>
+        <p class="eyebrow reveal" data-i18n="hero.eyebrow">Digital growth studio · Rabat</p>
+        <h1 id="hero-title" class="reveal" data-i18n-html="hero.title">Your shop is open.<br><em>Online, it’s closed.</em></h1>
+        <p class="lead reveal" data-i18n="hero.sub">We build websites and WhatsApp chatbots that bring you the customers who are already searching for you.</p>
+        <div class="hero-ctas reveal">
+          <a class="btn btn-primary btn-lg" href="https://wa.me/212752050264" data-wa="general" target="_blank" rel="noopener">
+            <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="hero.cta1">Get your website</span>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#work">
+            <span data-i18n="hero.cta2">See our work</span><svg class="ic ic-dir" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="ornament" aria-hidden="true"><span></span><svg><use href="#i-star"/></svg><span></span></div>
+    </section>
+
+    <!-- ============ PROBLEM ============ -->
+    <section class="section" id="problem" aria-labelledby="problem-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="problem.eyebrow">The problem</p>
+          <h2 id="problem-title" data-i18n="problem.title">Without a website, you lose customers every single day.</h2>
+        </header>
+        <ol class="problems">
+          <li class="problem reveal">
+            <span class="problem-num" aria-hidden="true">01</span>
+            <h3 data-i18n="problem.p1t">They can’t find you.</h3>
+            <p data-i18n="problem.p1d">People search Google Maps and Instagram first. If you’re not there, you simply don’t exist.</p>
+          </li>
+          <li class="problem reveal" style="--d:1">
+            <span class="problem-num" aria-hidden="true">02</span>
+            <h3 data-i18n="problem.p2t">They can’t see your prices.</h3>
+            <p data-i18n="problem.p2d">No menu, no price list, no opening hours. Most people won’t call to ask. They just keep scrolling.</p>
+          </li>
+          <li class="problem reveal" style="--d:2">
+            <span class="problem-num" aria-hidden="true">03</span>
+            <h3 data-i18n="problem.p3t">They go next door.</h3>
+            <p data-i18n="problem.p3d">Your competitor with a clean website gets the booking that should have been yours.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section section--alt" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="services.eyebrow">What we do</p>
+          <h2 id="services-title" data-i18n="services.title">Three tools. One shop that never closes.</h2>
+        </header>
+        <div class="grid-3">
+          <article class="card service reveal">
+            <div class="arch-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 9h18" stroke="currentColor" stroke-width="1.5"/><circle cx="6" cy="6.8" r=".8" fill="currentColor"/><circle cx="8.5" cy="6.8" r=".8" fill="currentColor"/></svg>
+            </div>
+            <h3 data-i18n="services.s1t">Website</h3>
+            <p data-i18n="services.s1d">A fast, elegant site in French, Arabic and English, designed to turn visitors into calls and visits.</p>
+          </article>
+          <article class="card service reveal" style="--d:1">
+            <div class="arch-badge" aria-hidden="true"><svg><use href="#i-wa"/></svg></div>
+            <h3 data-i18n="services.s2t">WhatsApp chatbot</h3>
+            <p data-i18n="services.s2d">Answers questions, shares your prices and takes bookings around the clock, even while you sleep.</p>
+          </article>
+          <article class="card service reveal" style="--d:2">
+            <div class="arch-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <h3 data-i18n="services.s3t">Google Maps &amp; Instagram</h3>
+            <p data-i18n="services.s3d">A verified Maps listing and a polished Instagram profile, so customers find you and trust you.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PORTFOLIO ============ -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="work.eyebrow">Our work</p>
+          <h2 id="work-title" data-i18n="work.title">Made for Moroccan businesses.</h2>
+        </header>
+        <div class="grid-3">
+          <!-- To use a real screenshot, replace the .shot-placeholder div with:
+               <img src="/assets/work-restaurant.webp" alt="…" width="800" height="1000" loading="lazy" decoding="async"> -->
+          <article class="project reveal">
+            <div class="shot">
+              <div class="shot-placeholder tint-1" role="img" aria-label="Restaurant website preview" data-i18n-attr="aria-label:work.alt1">
+                <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 6v14a4 4 0 0 0 8 0V6M20 6v36M32 42V6c-4 2-6 8-6 14h6" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="work.w1t">Restaurant</h3>
+              <p data-i18n="work.w1d">Digital menu · WhatsApp table booking</p>
+              <!-- [DEMO_URL] -->
+              <a class="link-arrow" href="#" data-i18n-attr="aria-label:work.demo1"><span data-i18n="work.demo">View demo</span><svg class="ic ic-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="project reveal" style="--d:1">
+            <div class="shot">
+              <div class="shot-placeholder tint-2" role="img" aria-label="Beauty salon website preview" data-i18n-attr="aria-label:work.alt2">
+                <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="14" cy="34" r="5" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="34" cy="34" r="5" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M17.5 30.5 34 8M30.5 30.5 14 8" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="work.w2t">Beauty salon</h3>
+              <p data-i18n="work.w2d">Services &amp; prices · Appointment booking</p>
+              <!-- [DEMO_URL] -->
+              <a class="link-arrow" href="#" data-i18n-attr="aria-label:work.demo2"><span data-i18n="work.demo">View demo</span><svg class="ic ic-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+          <article class="project reveal" style="--d:2">
+            <div class="shot">
+              <div class="shot-placeholder tint-3" role="img" aria-label="Dental clinic website preview" data-i18n-attr="aria-label:work.alt3">
+                <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 11c-3-3-12-4-13 4-.8 6 2.5 8 3.5 14 .7 4 1.2 11 4 11s2.3-9 5.5-9 2.7 9 5.5 9 3.3-7 4-11c1-6 4.3-8 3.5-14-1-8-10-7-13-4Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="work.w3t">Dental clinic</h3>
+              <p data-i18n="work.w3d">Treatments &amp; team · Online appointments</p>
+              <!-- [DEMO_URL] -->
+              <a class="link-arrow" href="#" data-i18n-attr="aria-label:work.demo3"><span data-i18n="work.demo">View demo</span><svg class="ic ic-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PACKAGES ============ -->
+    <!-- Prices live in PRICING at the top of /assets/main.js; the numbers below are the no-JS fallback. -->
+    <section class="section section--alt" id="packages" data-billing="monthly" aria-labelledby="packages-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="pk.eyebrow">Packages</p>
+          <h2 id="packages-title" data-i18n="pk.title">Clear prices. No surprises.</h2>
+          <p class="section-sub" data-i18n="pk.sub">Start from 0 MAD, or pay once and keep the monthly fee low. Your call.</p>
+        </header>
+
+        <div class="pk-controls reveal">
+          <p class="founding" data-founding>
+            <svg class="founding-ic" aria-hidden="true"><use href="#i-star"/></svg>
+            <span data-founding-text><strong>Founding offer:</strong> the first 5 clients get 50% off the one-time price. <strong>5 spots left.</strong></span>
+          </p>
+          <div class="billing" role="group" aria-label="Payment option" data-i18n-attr="aria-label:pk.billingLabel">
+            <button type="button" data-billing="once" aria-pressed="false" data-i18n="pk.payOnce">Pay once</button>
+            <button type="button" data-billing="monthly" aria-pressed="true" data-i18n="pk.payMonthly">Pay monthly</button>
+          </div>
+        </div>
+
+        <div class="grid-3 packages">
+          <article class="card pkg reveal">
+            <h3 data-i18n="pk1.name">Essential</h3>
+            <p class="pkg-desc" data-i18n="pk1.desc">To get found.</p>
+            <div class="price-wrap">
+              <div class="price-view price-view--monthly">
+                <p class="price"><span class="price-amount">0</span> <span class="price-cur" data-i18n="pk.currency">MAD</span> <span class="price-note" data-i18n="pk.toStart">to start</span></p>
+                <p class="price-sub" data-price-line="monthly" data-plan="essential">then 249 MAD/month for 12 months</p>
+              </div>
+              <div class="price-view price-view--once">
+                <p class="price"><span class="price-amount" data-price-once="essential">1,500</span> <span class="price-cur" data-i18n="pk.currency">MAD</span> <span class="price-note" data-i18n="pk.oneTime">one-time</span></p>
+                <p class="price-sub" data-price-line="once" data-plan="essential">+ 99 MAD/month</p>
+              </div>
+            </div>
+            <ul class="features">
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pk1.f1">One-page website</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pk1.f2">WhatsApp button</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pk1.f3">Google Maps listing</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pk1.f4">Hosting &amp; support</span></li>
+            </ul>
+            <a class="btn btn-ghost" href="https://wa.me/212752050264" data-wa="pkg" data-pkg="pk1.name" target="_blank" rel="noopener" data-i18n="pk1.cta">Choose Essential</a>
+          </article>
+
+          <article class="card pkg pkg--featured reveal" style="--d:1">
+            <p class="pkg-badge" data-i18n="pk.popular">Most popular</p>
+            <h3 data-i18n="pk2.name">Pro</h3>
+            <p class="pkg-desc" data-i18n="pk2.desc">To grow with confidence.</p>
+            <div class="price-wrap">
+              <div class="price-view price-view--monthly">
+                <p class="price"><span class="price-amount">0</span> <span class="price-cur" data-i18n="pk.currency">MAD</span> <span class="price-note" data-i18n="pk.toStart">to start</span></p>
+                <p class="price-sub" data-price-line="monthly" data-plan="pro">then 399 MAD/month for 12 months</p>
+              </div>
+              <div class="price-view price-view--once">
+                <p class="price"><span class="price-amount" data-price-once="pro">3,000</span> <span class="price-cur" data-i18n="pk.currency">MAD</span> <span class="price-note" data-i18n="pk.oneTime">one-time</span></p>
+                <p class="price-sub" data-price-line="once" data-plan="pro">+ 149 MAD/month</p>
+              </div>
+            </div>
+            <ul class="features">
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pk2.f1">Multi-page website</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pk2.f2">3 languages: French, Arabic, English</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pk2.f3">Photo gallery</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pk2.f4">Menu or price list</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pk2.f5">Instagram setup</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pk2.f6">Hosting &amp; support</span></li>
+            </ul>
+            <a class="btn btn-primary" href="https://wa.me/212752050264" data-wa="pkg" data-pkg="pk2.name" target="_blank" rel="noopener" data-i18n="pk2.cta">Choose Pro</a>
+          </article>
+
+          <article class="card pkg reveal" style="--d:2">
+            <h3 data-i18n="pk3.name">Pro + Chatbot</h3>
+            <p class="pkg-desc" data-i18n="pk3.desc">For owners with no time to spare.</p>
+            <div class="price-wrap">
+              <div class="price-view price-view--monthly">
+                <p class="price"><span class="price-amount">0</span> <span class="price-cur" data-i18n="pk.currency">MAD</span> <span class="price-note" data-i18n="pk.toStart">to start</span></p>
+                <p class="price-sub" data-price-line="monthly" data-plan="chatbot">then 649 MAD/month for 12 months</p>
+              </div>
+              <div class="price-view price-view--once">
+                <p class="price"><span class="price-amount" data-price-once="chatbot">4,500</span> <span class="price-cur" data-i18n="pk.currency">MAD</span> <span class="price-note" data-i18n="pk.oneTime">one-time</span></p>
+                <p class="price-sub" data-price-line="once" data-plan="chatbot">+ 299 MAD/month</p>
+              </div>
+            </div>
+            <ul class="features">
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pk3.f1">Everything in Pro</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pk3.f2">A WhatsApp chatbot that answers your customers 24/7</span></li>
+            </ul>
+            <a class="btn btn-ghost" href="https://wa.me/212752050264" data-wa="pkg" data-pkg="pk3.name" target="_blank" rel="noopener" data-i18n="pk3.cta">Choose Pro + Chatbot</a>
+          </article>
+        </div>
+
+        <ul class="trust reveal">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            <span data-i18n="trust.t1">See your homepage before you pay anything.</span>
+          </li>
+          <li class="trust-once">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 3.5v17" stroke="currentColor" stroke-width="1.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor" opacity=".25"/></svg>
+            <span data-i18n="trust.t2">50% at start, 50% at launch. No surprises.</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5.5-5.5 4 4L21 7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7h6v6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="trust.t3">One extra customer a week pays for your website.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <!-- ============ PROCESS ============ -->
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow" data-i18n="process.eyebrow">How it works</p>
+          <h2 id="process-title" data-i18n="process.title">From first message to online, in days.</h2>
+        </header>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num" aria-hidden="true">01</span>
+            <h3 data-i18n="process.s1t">We talk</h3>
+            <p data-i18n="process.s1d">A short WhatsApp chat about your business and what you need.</p>
+          </li>
+          <li class="step reveal" style="--d:1">
+            <span class="step-num" aria-hidden="true">02</span>
+            <h3 data-i18n="process.s2t">We design</h3>
+            <p data-i18n="process.s2d">We build your site and send you a private preview.</p>
+          </li>
+          <li class="step reveal" style="--d:2">
+            <span class="step-num" aria-hidden="true">03</span>
+            <h3 data-i18n="process.s3t">You approve</h3>
+            <p data-i18n="process.s3d">Ask for changes until it feels exactly right.</p>
+          </li>
+          <li class="step reveal" style="--d:3">
+            <span class="step-num" aria-hidden="true">04</span>
+            <h3 data-i18n="process.s4t">You’re online</h3>
+            <p data-i18n="process.s4d">We launch, and customers start finding you.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card reveal">
+          <svg class="contact-mark" aria-hidden="true"><use href="#mark"/></svg>
+          <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+          <h2 id="contact-title" data-i18n="contact.title">Let’s open your shop online.</h2>
+          <p class="lead" data-i18n="contact.sub">Send us a message on WhatsApp. We reply the same day.</p>
+          <a class="btn btn-primary btn-xl" href="https://wa.me/212752050264" data-wa="general" target="_blank" rel="noopener">
+            <svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="contact.cta">Chat on WhatsApp</span>
+          </a>
+          <p class="contact-phone"><a href="tel:+212752050264" dir="ltr" data-tel>+212 7 52 05 02 64</a></p>
+          <div class="contact-meta">
+            <a class="link-ig" href="https://instagram.com/remehdy" target="_blank" rel="noopener" data-ig>
+              <svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg><span dir="ltr">@remehdy</span>
+            </a>
+            <span class="dot" aria-hidden="true"></span>
+            <p data-i18n="contact.based">Based in Rabat · Serving all of Morocco</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top" aria-label="Remehdy — back to top">
+        <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+        <span class="wordmark" dir="ltr">Re<span>mehdy</span></span>
+      </a>
+      <p class="footer-tagline" data-i18n="footer.tagline">The remedy for empty shops.</p>
+      <p class="footer-phone"><a href="tel:+212752050264" dir="ltr" data-tel>+212 7 52 05 02 64</a></p>
+      <p class="footer-copy">© <span data-year>2026</span> Remehdy. <span data-i18n="footer.rights">All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp (phones) -->
+  <a class="fab" href="https://wa.me/212752050264" data-wa="general" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" data-i18n-attr="aria-label:a11y.fab">
+    <svg aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+</body>
+</html>
