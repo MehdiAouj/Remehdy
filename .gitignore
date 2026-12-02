@@ -1,0 +1,6 @@
+# Local tooling — not part of the site
+claude-skills/
+.claude/
+
+# Social media working files — kept off the public repo
+instagram/
