@@ -21,11 +21,11 @@
   // Portfolio demo links. Paste each demo's full URL between the quotes.
   // Leave '' and the card shows "Demo coming soon" instead of a link.
   var DEMOS = {
-    restaurant: '',  // e.g. 'https://dar-zitoun.pages.dev'
-    salon:      '',
-    dental:     '',
-    riad:       '',
-    boutique:   ''
+    restaurant: 'demos/dar-zitoun/',  // relative paths work on GitHub Pages; full URLs too
+    salon:      'demos/nour-beauty/',
+    dental:     'demos/al-bassama/',
+    riad:       'demos/riad-nakhla/',
+    boutique:   'demos/maison-lina/'
   };
 
   // Prices in MAD. once = one-time price, onceMonthly = monthly fee after paying once,
