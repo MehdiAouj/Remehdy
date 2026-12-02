@@ -870,6 +870,58 @@
   }, { passive: true });
   onScrollMotion();
 
+  /* ---------- Cinematic scroll layer ----------
+     Writes scroll progress into CSS variables; styles.css turns them into
+     motion. Only transform/opacity/clip-path change, so it stays on the GPU. */
+  if (motionOK) {
+    var clamp01 = function (v) { return v < 0 ? 0 : v > 1 ? 1 : v; };
+    var problemH2 = document.querySelector('#problem .section-head h2');
+    var servicesEl = document.getElementById('services');
+    var problemNums = $all('.problem-num');
+    var cineTick = false;
+    var cinema = function () {
+      cineTick = false;
+      var vh = window.innerHeight;
+      // Hero: 0 at the top, 1 once the hero has scrolled away
+      if (hero && window.scrollY < hero.offsetHeight + 100) {
+        hero.style.setProperty('--hx', clamp01(window.scrollY / hero.offsetHeight).toFixed(3));
+      }
+      // Problem headline: words light up between 85% and 40% of the screen
+      if (problemH2) {
+        var words = problemH2.querySelectorAll('.w');
+        problemH2.classList.toggle('is-lighting', words.length > 0);
+        var r = problemH2.getBoundingClientRect();
+        var lit = Math.round(clamp01((vh * 0.85 - r.top) / (vh * 0.45)) * words.length);
+        for (var i = 0; i < words.length; i++) words[i].classList.toggle('is-lit', i < lit);
+      }
+      // Services: arch (1) to full width (0) while its top travels up 70% of the screen
+      if (servicesEl) {
+        var sr = servicesEl.getBoundingClientRect();
+        if (sr.top < vh * 1.2 && sr.bottom > 0) {
+          servicesEl.style.setProperty('--sx', (1 - clamp01((vh - sr.top) / (vh * 0.7))).toFixed(3));
+        }
+      }
+      // Numerals: gentle parallax around the middle of the screen
+      if (finePointer) {
+        problemNums.forEach(function (n) {
+          var nr = n.getBoundingClientRect();
+          if (nr.bottom < -150 || nr.top > vh + 150) return;
+          // Capped at ±14px so a numeral never drifts onto its heading
+          var drift = ((nr.top + nr.height / 2) - vh / 2) * -0.06;
+          n.style.setProperty('--py', Math.max(-14, Math.min(14, drift)).toFixed(1));
+        });
+      }
+    };
+    var queueCinema = function () { if (!cineTick) { cineTick = true; requestAnimationFrame(cinema); } };
+    window.addEventListener('scroll', queueCinema, { passive: true });
+    window.addEventListener('resize', queueCinema);
+    // Headings are re-split when the language changes: relight right away
+    if (problemH2 && 'MutationObserver' in window) {
+      new MutationObserver(queueCinema).observe(problemH2, { childList: true });
+    }
+    cinema();
+  }
+
   // Gold glow that follows the cursor on cards
   if (finePointer) {
     $all('.card').forEach(function (card) {
