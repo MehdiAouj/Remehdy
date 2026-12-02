@@ -9,23 +9,25 @@
   --gold: #C9A24B;
   --ivory: #F6F1E7;
 
-  /* Day (default) */
-  --bg: #F6F1E7;
-  --bg-alt: #EFE8DA;
-  --surface: #FBF8F2;
+  /* Day (default) — a warm parchment rather than bright ivory, so cards
+     lift off the page and fine text holds up on bright screens. */
+  --bg: #F1EADD;
+  --bg-alt: #E8DFCD;
+  --surface: #FAF6EE;
   --text: #14132A;
-  --muted: #55536A;
-  --gold-text: #7F6018;          /* 4.9:1 on ivory — gold for small text */
-  --gold-large: #A8812F;         /* 3.2:1 on ivory — gold for large display text (AA large) */
-  --focus: #7F6018;              /* focus ring: 5.2:1 on ivory (WCAG 1.4.11 needs 3:1) */
-  --line: rgba(201, 162, 75, .45);
-  --line-soft: rgba(20, 19, 42, .08);
-  --shadow: 0 1px 2px rgba(20,19,42,.04), 0 12px 32px -12px rgba(20,19,42,.14);
-  --header-bg: rgba(246, 241, 231, .82);
+  --muted: #46445A;              /* 7.1:1 on bg-alt, 7.9:1 on bg */
+  --gold-text: #735514;          /* 5.2:1 on bg-alt — gold for small text */
+  --gold-large: #94702A;         /* 3.4:1 on bg-alt — gold for large display text (AA large) */
+  --focus: #735514;              /* focus ring: 5.2:1+ (WCAG 1.4.11 needs 3:1) */
+  --line: rgba(160, 124, 50, .5);
+  --line-soft: rgba(20, 19, 42, .11);
+  --shadow: 0 1px 2px rgba(20,19,42,.05), 0 12px 32px -12px rgba(20,19,42,.18);
+  --header-bg: rgba(241, 234, 221, .86);
   --feat-bg: #14132A;
   --feat-text: #F6F1E7;
   --feat-muted: #C3BFD2;
   --pattern-opacity: .07;
+  --pattern-ink: #14132A;        /* decorative patterns: midnight on parchment, gold at night */
 
   --font-head: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -53,8 +55,11 @@
   --feat-text: #F6F1E7;
   --feat-muted: #C3BFD2;
   --pattern-opacity: .09;
+  --pattern-ink: #C9A24B;
+  --lattice-mix: 17%;
   color-scheme: dark;
 }
+[dir="rtl"] .card { --lattice-to: bottom right; }
 
 /* No-JS fallback: follow the system */
 @media (prefers-color-scheme: dark) {
@@ -62,7 +67,7 @@
     --bg: #14132A; --bg-alt: #181730; --surface: #1C1B37; --text: #F6F1E7;
     --muted: #B8B3C8; --gold-text: #D4B265; --line: rgba(201,162,75,.38);
     --line-soft: rgba(246,241,231,.08); --header-bg: rgba(20,19,42,.78);
-    --feat-bg: #232144; --focus: #C9A24B; color-scheme: dark;
+    --feat-bg: #232144; --focus: #C9A24B; --pattern-ink: #C9A24B; color-scheme: dark;
   }
 }
 
@@ -324,9 +329,20 @@ html[lang="ar"] .section-head h2 { font-size: clamp(1.6rem, 4.2vw, 2.4rem); }
 @media (min-width: 720px) and (max-width: 959px) { .grid-3 { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 960px) { .grid-3 { grid-template-columns: repeat(3, 1fr); gap: 28px; } }
 
+/* Every card carries a faint zellige lattice in one corner, fading into the card.
+   It is painted in the card's own background (no extra element), so it also works
+   on cards whose ::before/::after are already used. Tune per card with:
+   --card-bg (base colour), --lattice-to (fade direction), --pattern-ink (line colour). */
 .card {
+  --card-bg: var(--surface);
+  --lattice-to: bottom left;
+  --lattice-ink: color-mix(in srgb, var(--pattern-ink) var(--lattice-mix, 13%), transparent);
   position: relative;
-  background: var(--surface);
+  background:
+    linear-gradient(to var(--lattice-to), transparent 0%, var(--card-bg) 58%),
+    linear-gradient(45deg, transparent 48.5%, var(--lattice-ink) 49.5% 50.5%, transparent 51.5%) 0 0 / 34px 34px,
+    linear-gradient(-45deg, transparent 48.5%, var(--lattice-ink) 49.5% 50.5%, transparent 51.5%) 0 0 / 34px 34px,
+    var(--card-bg);
   border: 1px solid var(--line-soft);
   border-radius: var(--radius);
   padding: 32px 28px;
@@ -460,7 +476,31 @@ html[lang="ar"] .price-cur { letter-spacing: 0; }
 [data-theme="dark"] .features svg { color: var(--gold); }
 .pkg .btn { width: 100%; }
 
-.pkg--featured { --focus: #C9A24B; background: var(--feat-bg); color: var(--feat-text); border-color: var(--gold); box-shadow: 0 24px 60px -24px rgba(20,19,42,.5); }
+/* Custom (quote-based) offer: a wide card under the three packages */
+.pkg-custom {
+  margin-top: 28px; display: grid; gap: 26px; align-items: center;
+  padding: 34px 30px; overflow: hidden; isolation: isolate;
+}
+/* Wide card: the lattice comes in from the action side instead of a corner */
+.pkg-custom { --lattice-to: left; }
+[dir="rtl"] .pkg-custom { --lattice-to: right; }
+.pkg-custom-main { display: flex; flex-direction: column; gap: 10px; }
+.pkg-custom h3 { font-size: 1.9rem; font-weight: 500; }
+.pkg-custom .pkg-desc { min-height: 0; max-width: 36rem; }
+.pkg-custom-list { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 6px; }
+.pkg-custom-list li { display: flex; gap: 10px; align-items: flex-start; font-size: .95rem; }
+.pkg-custom-list svg { width: 18px; height: 18px; flex: none; margin-top: 3px; color: var(--gold-text); }
+[data-theme="dark"] .pkg-custom-list svg { color: var(--gold); }
+.pkg-custom-side { display: flex; flex-direction: column; gap: 8px; }
+.pkg-custom-price { font-family: var(--font-head); font-size: 2.2rem; font-weight: 600; line-height: 1; }
+html[lang="ar"] .pkg-custom-price { font-family: var(--font-body); font-size: 1.6rem; }
+.pkg-custom .btn { margin-top: 10px; width: 100%; }
+@media (min-width: 860px) {
+  .pkg-custom { grid-template-columns: 1fr minmax(240px, 300px); gap: 48px; padding: 38px 42px; }
+  .pkg-custom-side { padding-inline-start: 40px; border-inline-start: 1px solid var(--line); }
+}
+
+.pkg--featured { --focus: #C9A24B; --card-bg: var(--feat-bg); --pattern-ink: #C9A24B; --lattice-mix: 20%; color: var(--feat-text); border-color: var(--gold); box-shadow: 0 24px 60px -24px rgba(20,19,42,.5); }
 .pkg--featured:hover { border-color: var(--gold); }
 .pkg--featured .pkg-desc, .pkg--featured .price-cur { color: var(--feat-muted); }
 .pkg--featured .features svg { color: var(--gold); }
@@ -888,6 +928,7 @@ html[lang="ar"] .reel-title { font-style: normal; font-size: 1.35rem; }
 }
 .marquee-row span:nth-child(4n+1) { font-style: italic; }
 .marquee-row span:nth-child(4n+3) { color: transparent; -webkit-text-stroke: 1px var(--gold); }
+:root:not([data-theme="dark"]) .marquee-row span:nth-child(4n+3) { -webkit-text-stroke-color: var(--gold-large); }
 html[lang="ar"] .marquee-row span { font-style: normal; font-size: clamp(1.2rem, 2.6vw, 1.9rem); }
 .marquee-row svg { width: 16px; height: 16px; color: var(--gold); flex: none; }
 
@@ -901,8 +942,8 @@ html[lang="ar"] .marquee-row span { font-style: normal; font-size: clamp(1.2rem,
 #work::before {
   inset: 0; opacity: calc(var(--pattern-opacity) * 2.2);
   background-image:
-    linear-gradient(45deg, transparent 48.5%, var(--gold) 49.5%, var(--gold) 50.5%, transparent 51.5%),
-    linear-gradient(-45deg, transparent 48.5%, var(--gold) 49.5%, var(--gold) 50.5%, transparent 51.5%);
+    linear-gradient(45deg, transparent 48.5%, var(--pattern-ink) 49.5%, var(--pattern-ink) 50.5%, transparent 51.5%),
+    linear-gradient(-45deg, transparent 48.5%, var(--pattern-ink) 49.5%, var(--pattern-ink) 50.5%, transparent 51.5%);
   background-size: 46px 46px; background-position: center;
   -webkit-mask-image: radial-gradient(ellipse 62% 58% at 50% 62%, #000 20%, transparent 78%);
   mask-image: radial-gradient(ellipse 62% 58% at 50% 62%, #000 20%, transparent 78%);
@@ -919,7 +960,13 @@ html[lang="ar"] .marquee-row span { font-style: normal; font-size: clamp(1.2rem,
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600' preserveAspectRatio='none'%3E%3Cpath d='M0 600V260C0 112 90 40 200 0c110 40 200 112 200 260v340Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
 }
 [data-theme="dark"] #work::after { opacity: .85; }
-
+/* Light mode: the arch is drawn in midnight so it reads on parchment */
+:root:not([data-theme="dark"]) #work::after {
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600' preserveAspectRatio='none'%3E%3Cpath d='M6 600V262C6 118 92 46 200 7c108 39 194 111 194 255v338' fill='none' stroke='%2314132A' stroke-opacity='.45' stroke-width='1.5' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat,
+    radial-gradient(70% 45% at 50% 38%, rgba(20,19,42,.05), transparent 70%),
+    linear-gradient(180deg, rgba(20,19,42,.06), rgba(20,19,42,.02) 65%, transparent);
+}
 /* ---------- Portfolio carousel ---------- */
 .carousel { position: relative; }
 .carousel-track {
@@ -958,13 +1005,15 @@ html[lang="ar"] .marquee-row span { font-style: normal; font-size: clamp(1.2rem,
 .ic-dir.flip { transform: scaleX(-1); }
 [dir="rtl"] .ic-dir.flip { transform: none; }
 
-/* Full-screen photo loop behind the hero */
-.hero--dark {
+/* Full-screen photo loop behind the hero.
+   .hero--dark is applied in dark mode only: in light mode the hero follows
+   the parchment theme like the rest of the page. */
+[data-theme="dark"] .hero--dark {
   background: #14132A; color: #F6F1E7;
   --text: #F6F1E7; --muted: #CFCADB; --gold-text: #D4B265; --gold-large: #C9A24B; --focus: #C9A24B;
   --line: rgba(201,162,75,.42); --bg: #14132A; --surface: #1C1B37;
 }
-.hero--dark h1 em { color: var(--gold); }
+[data-theme="dark"] .hero--dark h1 em { color: var(--gold); }
 .hero-photos {
   position: absolute; inset: -12% 0 0; z-index: 0; overflow: hidden; pointer-events: none;
   opacity: 0; transition: opacity 1.8s var(--ease);
@@ -992,8 +1041,11 @@ html[lang="ar"] .marquee-row span { font-style: normal; font-size: clamp(1.2rem,
       linear-gradient(180deg, rgba(20,19,42,.5) 0%, transparent 30%, transparent 70%, #14132A 100%);
   }
 }
-.hero--dark .aurora span { opacity: .4 !important; }
-.hero--dark::after { opacity: .1; }
+[data-theme="dark"] .hero--dark .aurora span { opacity: .4 !important; }
+[data-theme="dark"] .hero--dark::after { opacity: .1; }
+
+/* Light mode: the hero's background arches are drawn in midnight */
+:root:not([data-theme="dark"]) .hero-arches path { stroke: var(--pattern-ink); }
 @media (prefers-reduced-motion: no-preference) {
   .hp-slide.is-on img, .hp-slide.is-off img { animation: hp-zoom 11s linear both; }
   .hp-k1 img { transform-origin: 20% 30%; }
@@ -1272,7 +1324,7 @@ html[lang="ar"] .cursor-label { letter-spacing: 0; font-size: .8rem; }
   .js .hero .aurora { translate: 0 calc(var(--hx, 0) * 160px); }
 
   /* 2. Problem headline lights up word by word as it crosses the screen */
-  #problem h2.is-lighting .w { opacity: .18; transition: opacity .5s var(--ease); }
+  #problem h2.is-lighting .w { opacity: .26; transition: opacity .5s var(--ease); }
   #problem h2.is-lighting .w.is-lit { opacity: 1; }
 
   /* 3. Numerals drift at their own depth (fine pointers only, set in JS) */

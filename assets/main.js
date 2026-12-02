@@ -5,7 +5,8 @@
   /* ------------------------------------------------------------------
      EDIT HERE
      ------------------------------------------------------------------ */
-  var FOUNDING_SPOTS = 5;        // Founding-offer spots left. Set to 0 to hide the banner.
+  var OFFER_TOTAL = 10;          // Projects in the current −50% offer
+  var OFFER_SPOTS = 4;           // Spots still open. Lower it as you sign clients; 0 hides the banner.
 
   var CONFIG = {
     phone: '212752050264',              // WhatsApp / tel number, digits only, no +
@@ -31,9 +32,9 @@
   // monthly = monthly price when starting at 0 MAD, for `months` months.
   var PRICING = {
     months: 12,
-    essential: { once: 1500, onceMonthly: 99,  monthly: 249 },
-    pro:       { once: 3000, onceMonthly: 149, monthly: 399 },
-    chatbot:   { once: 4500, onceMonthly: 299, monthly: 649 }
+    essential: { once: 2900, onceMonthly: 149, monthly: 399 },
+    pro:       { once: 5900, onceMonthly: 199, monthly: 699 },
+    chatbot:   { once: 8900, onceMonthly: 449, monthly: 1199 }
   };
 
   /* ------------------------------------------------------------------
@@ -128,9 +129,9 @@
       'pk.oneTime': 'one-time',
       'pk.thenMonthly': 'then {p} {c}/month for {m} months',
       'pk.plusMonthly': '+ {p} {c}/month',
-      'pk.founding': '<strong>Founding offer:</strong> the first 5 clients get 50% off the one-time price. <strong>{spots}</strong>',
-      'pk.spots1': 'Only 1 spot left.',
-      'pk.spotsN': '{n} spots left.',
+      'pk.offer': '<strong>Limited offer:</strong> 50% off the one-time price, reserved for {total} projects. <strong>{spots}</strong>',
+      'pk.spots1': 'Only 1 of {total} spots left.',
+      'pk.spotsN': '{n} of {total} spots left.',
       'pk1.name': 'Essential',
       'pk1.desc': 'To get found.',
       'pk1.cta': 'Choose Essential',
@@ -150,6 +151,16 @@
       'pk3.name': 'Pro + Chatbot',
       'pk3.desc': 'For owners with no time to spare.',
       'pk3.cta': 'Choose Pro + Chatbot',
+      'pkc.tag': 'Bigger projects',
+      'pkc.name': 'Custom',
+      'pkc.desc': 'Online store, booking system, several locations or a project of your own: we build exactly what your business needs.',
+      'pkc.f1': 'Online store & payments',
+      'pkc.f2': 'Bookings & appointments',
+      'pkc.f3': 'Several branches or brands',
+      'pkc.f4': 'Custom features & integrations',
+      'pkc.price': 'On quote',
+      'pkc.note': 'Free consultation · same-day reply',
+      'pkc.cta': 'Let’s talk about your project',
       'pk3.f1': 'Everything in Pro',
       'pk3.f2': 'A WhatsApp chatbot that answers your customers 24/7',
 
@@ -208,6 +219,7 @@
 
       'wa.general': 'Hello Remehdy! I’d like a website for my business.',
       'wa.pkg': 'Hi Remehdy, I’m interested in the {pkg} package ({billing}).',
+      'wa.custom': 'Hi Remehdy, I have a custom project and would like a quote.',
       'wa.once': 'pay once',
       'wa.monthly': 'pay monthly'
     },
@@ -300,9 +312,9 @@
       'pk.oneTime': 'en une fois',
       'pk.thenMonthly': 'puis {p} {c}/mois pendant {m} mois',
       'pk.plusMonthly': '+ {p} {c}/mois',
-      'pk.founding': '<strong>Offre fondateurs :</strong> les 5 premiers clients profitent de −50 % sur le paiement unique. <strong>{spots}</strong>',
-      'pk.spots1': 'Plus qu’une seule place.',
-      'pk.spotsN': 'Plus que {n} places.',
+      'pk.offer': '<strong>Offre limitée :</strong> −50 % sur le paiement unique, réservée à {total} projets. <strong>{spots}</strong>',
+      'pk.spots1': 'Plus qu’une place sur {total}.',
+      'pk.spotsN': 'Plus que {n} places sur {total}.',
       'pk1.name': 'Essentiel',
       'pk1.desc': 'Pour être trouvé.',
       'pk1.cta': 'Choisir Essentiel',
@@ -322,6 +334,16 @@
       'pk3.name': 'Pro + Chatbot',
       'pk3.desc': 'Pour ceux qui manquent de temps.',
       'pk3.cta': 'Choisir Pro + Chatbot',
+      'pkc.tag': 'Projets plus ambitieux',
+      'pkc.name': 'Sur mesure',
+      'pkc.desc': 'Boutique en ligne, réservations, plusieurs adresses ou un projet bien à vous : on construit exactement ce dont votre activité a besoin.',
+      'pkc.f1': 'Boutique en ligne et paiement',
+      'pkc.f2': 'Réservations et rendez-vous',
+      'pkc.f3': 'Plusieurs adresses ou enseignes',
+      'pkc.f4': 'Fonctionnalités et intégrations sur mesure',
+      'pkc.price': 'Sur devis',
+      'pkc.note': 'Échange gratuit · réponse dans la journée',
+      'pkc.cta': 'Parlons de votre projet',
       'pk3.f1': 'Tout le pack Pro',
       'pk3.f2': 'Un chatbot WhatsApp qui répond à vos clients 24h/24, 7j/7',
 
@@ -380,6 +402,7 @@
 
       'wa.general': 'Bonjour Remehdy ! J’aimerais un site web pour mon commerce.',
       'wa.pkg': 'Bonjour Remehdy, l’offre {pkg} m’intéresse ({billing}).',
+      'wa.custom': 'Bonjour Remehdy, j’ai un projet sur mesure et j’aimerais un devis.',
       'wa.once': 'paiement unique',
       'wa.monthly': 'paiement mensuel'
     },
@@ -472,10 +495,10 @@
       'pk.oneTime': 'مرة واحدة',
       'pk.thenMonthly': 'ثم {p} {c} شهرياً لمدة {m} شهراً',
       'pk.plusMonthly': '+ {p} {c} شهرياً',
-      'pk.founding': '<strong>عرض المؤسّسين:</strong> أول 5 زبائن يحصلون على خصم 50% من سعر الدفعة الواحدة. <strong>{spots}</strong>',
-      'pk.spots1': 'بقي مكان واحد فقط.',
-      'pk.spots2': 'بقي مكانان فقط.',
-      'pk.spotsN': 'بقيت {n} أماكن فقط.',
+      'pk.offer': '<strong>عرض محدود:</strong> خصم 50% على سعر الدفعة الواحدة، مخصّص لـ {total} مشاريع فقط. <strong>{spots}</strong>',
+      'pk.spots1': 'بقي مكان واحد من أصل {total}.',
+      'pk.spots2': 'بقي مكانان من أصل {total}.',
+      'pk.spotsN': 'بقيت {n} أماكن من أصل {total}.',
       'pk1.name': 'الأساسية',
       'pk1.desc': 'ليجدك الزبائن.',
       'pk1.cta': 'اختر الباقة الأساسية',
@@ -495,6 +518,16 @@
       'pk3.name': 'برو + روبوت المحادثة',
       'pk3.desc': 'لأصحاب المحلات المشغولين.',
       'pk3.cta': 'اختر برو + روبوت المحادثة',
+      'pkc.tag': 'للمشاريع الأكبر',
+      'pkc.name': 'حسب الطلب',
+      'pkc.desc': 'متجر إلكتروني، نظام حجوزات، عدة فروع أو مشروع خاص بك: نبني بالضبط ما يحتاجه نشاطك.',
+      'pkc.f1': 'متجر إلكتروني ودفع',
+      'pkc.f2': 'حجوزات ومواعيد',
+      'pkc.f3': 'عدة فروع أو علامات تجارية',
+      'pkc.f4': 'ميزات وتكاملات مخصّصة',
+      'pkc.price': 'بعرض سعر مخصّص',
+      'pkc.note': 'استشارة مجانية · ردّ في نفس اليوم',
+      'pkc.cta': 'لنتحدث عن مشروعك',
       'pk3.f1': 'كل ما في باقة برو',
       'pk3.f2': 'روبوت محادثة على واتساب يجيب زبائنك ليلاً ونهاراً',
 
@@ -553,6 +586,7 @@
 
       'wa.general': 'مرحباً Remehdy! أريد موقعاً إلكترونياً لمحلّي.',
       'wa.pkg': 'مرحباً Remehdy، أنا مهتم بباقة {pkg} ({billing}).',
+      'wa.custom': 'مرحباً Remehdy، لدي مشروع خاص وأريد عرض سعر.',
       'wa.once': 'دفعة واحدة',
       'wa.monthly': 'دفع شهري'
     }
@@ -592,8 +626,10 @@
   }
   function updateWhatsApp() {
     $all('[data-wa]').forEach(function (a) {
-      var msg = a.getAttribute('data-wa') === 'pkg'
+      var kind = a.getAttribute('data-wa');
+      var msg = kind === 'pkg'
         ? t('wa.pkg').replace('{pkg}', t(a.getAttribute('data-pkg'))).replace('{billing}', t('wa.' + billing))
+        : kind === 'custom' ? t('wa.custom')
         : t('wa.general');
       a.href = waUrl(msg);
     });
@@ -620,7 +656,7 @@
     else { img.addEventListener('load', ok); img.addEventListener('error', fail); }
   });
 
-  /* ---------- Packages: pricing, billing toggle, founding offer ---------- */
+  /* ---------- Packages: pricing, billing toggle, limited offer banner ---------- */
   var pkSection = document.getElementById('packages');
   var billing = CONFIG.defaultBilling === 'once' ? 'once' : 'monthly';
 
@@ -650,12 +686,12 @@
     var banner = document.querySelector('[data-founding]');
     var text = document.querySelector('[data-founding-text]');
     if (!banner || !text) return;
-    var n = Math.max(0, parseInt(FOUNDING_SPOTS, 10) || 0);
+    var n = Math.max(0, parseInt(OFFER_SPOTS, 10) || 0);
     banner.hidden = n === 0;
     var spots = n === 1 ? t('pk.spots1')
       : (n === 2 && I18N[currentLang]['pk.spots2']) ? t('pk.spots2')
       : t('pk.spotsN').replace('{n}', n);
-    text.innerHTML = t('pk.founding').replace('{spots}', spots);
+    text.innerHTML = t('pk.offer').replace('{total}', OFFER_TOTAL).replace('{spots}', spots.replace('{total}', OFFER_TOTAL));
   }
 
   function setBilling(mode) {
@@ -732,7 +768,7 @@
   }
   function applyTheme(theme, persist) {
     root.setAttribute('data-theme', theme);
-    if (metaTheme) metaTheme.setAttribute('content', theme === 'dark' ? '#14132A' : '#F6F1E7');
+    if (metaTheme) metaTheme.setAttribute('content', theme === 'dark' ? '#14132A' : '#F1EADD');
     updateThemeLabel();
     if (persist) store.set('remehdy-theme', theme);
   }
@@ -1259,12 +1295,12 @@
 
   /* ---------- Gold particles ---------- */
   // Pre-rendered glowing dot, reused for every particle (much cheaper than shadowBlur)
-  function makeSprite(color) {
+  function makeSprite(color, core) {
     var c = document.createElement('canvas');
     c.width = c.height = 64;
     var g = c.getContext('2d');
     var grd = g.createRadialGradient(32, 32, 0, 32, 32, 32);
-    grd.addColorStop(0, 'rgba(255,248,225,1)');
+    grd.addColorStop(0, core || 'rgba(255,248,225,1)');
     grd.addColorStop(0.18, color.replace('A', '1'));
     grd.addColorStop(0.45, color.replace('A', '.35'));
     grd.addColorStop(1, color.replace('A', '0'));
@@ -1274,7 +1310,8 @@
   }
   var SPRITES = {
     dark: [makeSprite('rgba(201,162,75,A)'), makeSprite('rgba(241,221,163,A)')],
-    light: [makeSprite('rgba(168,129,47,A)'), makeSprite('rgba(201,162,75,A)')]
+    // Light mode: midnight dust (with a touch of violet) instead of gold
+    light: [makeSprite('rgba(20,19,42,A)', 'rgba(20,19,42,1)'), makeSprite('rgba(62,54,112,A)', 'rgba(40,36,80,1)')]
   };
   function isDark() { return root.getAttribute('data-theme') === 'dark'; }
 
@@ -1315,7 +1352,7 @@
     function frame(now) {
       if (!running) return;
       ctx.clearRect(0, 0, w, h);
-      var dark = opts.forceDark || isDark();
+      var dark = isDark();
       var sprites = dark ? SPRITES.dark : SPRITES.light;
       ctx.globalCompositeOperation = dark ? 'lighter' : 'source-over';
       var t = now / 1000;
@@ -1337,7 +1374,8 @@
         if (p.y < -30 || p.x < -30 || p.x > w + 30) spawn(p, false);
         var tw = 0.55 + 0.45 * Math.sin(t * p.sp + p.ph);
         var x = p.x + p.ox, y = p.y + p.oy, s = p.r * 2 * (p.r > 5 ? 1 : 2.2);
-        ctx.globalAlpha = p.a * tw;
+        // Midnight dust reads stronger on parchment; big soft blobs fade most so they never look like smudges
+        ctx.globalAlpha = p.a * tw * (dark ? 1 : (p.r > 5 ? 0.3 : 0.55));
         ctx.drawImage(sprites[p.s], x - s / 2, y - s / 2, s, s);
       }
       // Constellation lines from the cursor to nearby dust
@@ -1348,7 +1386,7 @@
           var q = near[j], qx = q.x + q.ox, qy = q.y + q.oy;
           var dist = Math.hypot(qx - mouse.x, qy - mouse.y);
           ctx.globalAlpha = Math.max(0, 0.5 - dist / 260);
-          ctx.strokeStyle = dark ? '#E9CD87' : '#A8812F';
+          ctx.strokeStyle = dark ? '#E9CD87' : '#14132A';
           ctx.beginPath(); ctx.moveTo(mouse.x, mouse.y); ctx.lineTo(qx, qy); ctx.stroke();
         }
       }
@@ -1362,8 +1400,8 @@
           var k = star.life / 55, len = 140;
           var sx = star.x + star.dir * k * 420, sy = star.y + k * 220;
           var grad = ctx.createLinearGradient(sx, sy, sx - star.dir * len, sy - len * 0.52);
-          grad.addColorStop(0, dark ? 'rgba(255,244,214,.95)' : 'rgba(168,129,47,.8)');
-          grad.addColorStop(1, 'rgba(201,162,75,0)');
+          grad.addColorStop(0, dark ? 'rgba(255,244,214,.95)' : 'rgba(20,19,42,.7)');
+          grad.addColorStop(1, dark ? 'rgba(201,162,75,0)' : 'rgba(20,19,42,0)');
           ctx.globalCompositeOperation = 'source-over';
           ctx.globalAlpha = Math.sin(Math.min(1, k) * Math.PI);
           ctx.strokeStyle = grad; ctx.lineWidth = 1.6;
@@ -1401,8 +1439,7 @@
       new ParticleField(host, {
         max: isHero ? (small ? 45 : 110) : (small ? 25 : 60),
         density: isHero ? 9000 : 12000,
-        stars: isHero,
-        forceDark: host.classList.contains('hero--dark')
+        stars: isHero
       });
     });
   }
