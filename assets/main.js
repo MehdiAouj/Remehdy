@@ -241,6 +241,17 @@
 
       'footer.tagline': 'The remedy for empty shops.',
       'footer.rights': 'All rights reserved.',
+      'nav.faq': "FAQ",
+      'faq.more': "Didn’t find your answer?",
+      'faq.ask': "Ask us on WhatsApp",
+      'contact.reply': "Same-day reply",
+      'contact.waLabel': "WhatsApp",
+      'contact.phoneLabel': "Phone",
+      'contact.igLabel': "Instagram",
+      'footer.explore': "Explore",
+      'footer.reach': "Get in touch",
+      'footer.made': "Designed and built in Rabat.",
+      'footer.top': "Back to top",
 
       'wa.general': 'Hello Remehdy! I’d like a website for my business.',
       'wa.pkg': 'Hi Remehdy, I’m interested in the {pkg} package ({billing}).',
@@ -448,6 +459,17 @@
 
       'footer.tagline': 'Le remède aux boutiques vides.',
       'footer.rights': 'Tous droits réservés.',
+      'nav.faq': "FAQ",
+      'faq.more': "Vous n’avez pas trouvé votre réponse ?",
+      'faq.ask': "Posez-nous la question sur WhatsApp",
+      'contact.reply': "Réponse dans la journée",
+      'contact.waLabel': "WhatsApp",
+      'contact.phoneLabel': "Téléphone",
+      'contact.igLabel': "Instagram",
+      'footer.explore': "Explorer",
+      'footer.reach': "Nous joindre",
+      'footer.made': "Conçu et développé à Rabat.",
+      'footer.top': "Haut de page",
 
       'wa.general': 'Bonjour Remehdy ! J’aimerais un site web pour mon commerce.',
       'wa.pkg': 'Bonjour Remehdy, l’offre {pkg} m’intéresse ({billing}).',
@@ -656,6 +678,17 @@
 
       'footer.tagline': 'العلاج لكل محلّ فارغ.',
       'footer.rights': 'جميع الحقوق محفوظة.',
+      'nav.faq': "الأسئلة الشائعة",
+      'faq.more': "لم تجد جوابك؟",
+      'faq.ask': "اسألنا على واتساب",
+      'contact.reply': "نرد في نفس اليوم",
+      'contact.waLabel': "واتساب",
+      'contact.phoneLabel': "الهاتف",
+      'contact.igLabel': "إنستغرام",
+      'footer.explore': "تصفّح",
+      'footer.reach': "تواصل معنا",
+      'footer.made': "صُمّم وطُوّر في الرباط.",
+      'footer.top': "العودة إلى الأعلى",
 
       'wa.general': 'مرحباً Remehdy! أريد موقعاً إلكترونياً لمحلّي.',
       'wa.pkg': 'مرحباً Remehdy، أنا مهتم بباقة {pkg} ({billing}).',
@@ -708,7 +741,7 @@
     });
     $all('[data-tel]').forEach(function (a) {
       a.href = 'tel:+' + String(CONFIG.phone).replace(/\D/g, '');
-      a.textContent = CONFIG.phoneDisplay;
+      (a.querySelector('[data-tel-num]') || a).textContent = CONFIG.phoneDisplay;
     });
     $all('[data-ig]').forEach(function (a) { a.href = 'https://instagram.com/' + CONFIG.instagram; });
   }
