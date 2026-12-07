@@ -6,7 +6,8 @@
      EDIT HERE
      ------------------------------------------------------------------ */
   var OFFER_TOTAL = 10;          // Projects in the current −50% offer
-  var OFFER_SPOTS = 4;           // Spots still open. Lower it as you sign clients; 0 hides the banner.
+  var OFFER_SPOTS = 0;           // Spots still open. Lower it as you sign clients; 0 hides the banner.
+  var SHOW_SPOTS = false;        // true shows "X of 10 spots left". Only turn on when the number matches real signed clients.
 
   var CONFIG = {
     phone: '212752050264',              // WhatsApp / tel number, digits only, no +
@@ -28,13 +29,13 @@
     boutique:   'demos/maison-lina/'
   };
 
-  // Prices in MAD. once = one-time price, onceMonthly = monthly fee after paying once,
+  // Prices in MAD. once = one-time price (first year included), onceMonthly = Care plan fee from year 2,
   // monthly = monthly price when starting at 0 MAD, for `months` months.
   var PRICING = {
     months: 12,
-    essential: { once: 2900, onceMonthly: 149, monthly: 399 },
-    pro:       { once: 5900, onceMonthly: 199, monthly: 699 },
-    chatbot:   { once: 8900, onceMonthly: 449, monthly: 1199 }
+    essential: { once: 1490, onceMonthly: 99,  monthly: 149 },
+    pro:       { once: 3490, onceMonthly: 99,  monthly: 349 },
+    chatbot:   { once: 5990, onceMonthly: 299, monthly: 699 }
   };
 
   /* ------------------------------------------------------------------
@@ -119,7 +120,7 @@
 
       'pk.eyebrow': 'Packages',
       'pk.title': 'Clear prices. No surprises.',
-      'pk.sub': 'Start from 0 MAD, or pay once and keep the monthly fee low. Your call.',
+      'pk.sub': "Start from 0 MAD, or pay once with your first year included. Your call.",
       'pk.currency': 'MAD',
       'pk.popular': 'Most popular',
       'pk.billingLabel': 'Payment option',
@@ -128,17 +129,17 @@
       'pk.toStart': 'to start',
       'pk.oneTime': 'one-time',
       'pk.thenMonthly': 'then {p} {c}/month for {m} months',
-      'pk.plusMonthly': '+ {p} {c}/month',
+      'pk.plusMonthly': "1st year included, then {p} {c}/month",
       'pk.offer': '<strong>Limited offer:</strong> 50% off the one-time price, reserved for {total} projects. <strong>{spots}</strong>',
       'pk.spots1': 'Only 1 of {total} spots left.',
       'pk.spotsN': '{n} of {total} spots left.',
       'pk1.name': 'Essential',
       'pk1.desc': 'To get found.',
       'pk1.cta': 'Choose Essential',
-      'pk1.f1': 'One-page website',
+      'pk1.f1': "Website of 1 to 3 pages",
       'pk1.f2': 'WhatsApp button',
       'pk1.f3': 'Google Maps listing',
-      'pk1.f4': 'Hosting & support',
+      'pk1.f4': "Domain in your name, hosting & support",
       'pk2.name': 'Pro',
       'pk2.desc': 'To grow with confidence.',
       'pk2.cta': 'Choose Pro',
@@ -147,7 +148,7 @@
       'pk2.f3': 'Photo gallery',
       'pk2.f4': 'Menu or price list',
       'pk2.f5': 'Instagram setup',
-      'pk2.f6': 'Hosting & support',
+      'pk2.f6': "Domain in your name, hosting & support",
       'pk3.name': 'Pro + Chatbot',
       'pk3.desc': 'For owners with no time to spare.',
       'pk3.cta': 'Choose Pro + Chatbot',
@@ -178,6 +179,30 @@
       'process.s3d': 'Ask for changes until it feels exactly right.',
       'process.s4t': 'You’re online',
       'process.s4d': 'We launch, and customers start finding you.',
+      'faq.eyebrow': "FAQ",
+      'faq.title': "Questions, answered.",
+      'faq.q1': "How much does a website cost?",
+      'faq.a1': "Every plan can start at 0 MAD: Essential is 149 MAD/month, Pro 349 MAD/month and Pro + Chatbot 699 MAD/month, for 12 months. Prefer to pay once? It’s 1,490, 3,490 or 5,990 MAD, with the first year included. Bigger projects are quoted on request.",
+      'faq.q2': "Do I have to pay before seeing anything?",
+      'faq.a2': "No. We show you your homepage before you pay anything. You only commit once you’ve seen it.",
+      'faq.q3': "How long does it take?",
+      'faq.a3': "A few days from our first chat. The exact time depends on the size of your site and how quickly we receive your photos and texts.",
+      'faq.q4': "Is hosting included?",
+      'faq.a4': "Yes. Hosting and support are included in every plan, so there’s nothing technical for you to manage.",
+      'faq.q5': "Can my site be in Arabic, French and English?",
+      'faq.a5': "Yes. The Pro and Pro + Chatbot plans include all three languages, with Arabic shown right to left, as it should be.",
+      'faq.q6': "How does the WhatsApp chatbot work?",
+      'faq.a6': "It answers your customers’ questions on WhatsApp, sends your prices and takes bookings, day and night.",
+      'faq.q7': "Do you only work in Rabat?",
+      'faq.a7': "We’re based in Rabat and work with businesses all over Morocco: Salé, Témara, Casablanca and beyond. Everything can be done on WhatsApp.",
+      'faq.q8': "Can I ask for changes?",
+      'faq.a8': "Yes. Before launch, you ask for changes until everything feels right. After launch, support is included in your plan.",
+      'faq.q9': "Is the domain name included?",
+      'faq.a9': "Yes. Your domain (.ma or .com) is included in every plan and registered in your name, not ours.",
+      'faq.q10': "What happens after the first 12 months?",
+      'faq.a10': "You choose, with no commitment: the Care plan at 99 MAD/month (299 MAD/month with the chatbot) covers hosting, your domain, support, small changes and Google Maps updates. Or hosting only at 490 MAD/year. Or you leave and keep your domain and your site.",
+      'faq.q11': "Who owns the website?",
+      'faq.a11': "You do. Your domain and content are yours from day one. If you pay once, the whole site is yours right away. With the 0 MAD start, it becomes fully yours after your 12th payment.",
 
       'contact.eyebrow': 'Contact',
       'contact.title': 'Let’s open your shop online.',
@@ -302,7 +327,7 @@
 
       'pk.eyebrow': 'Offres',
       'pk.title': 'Des prix clairs. Aucune surprise.',
-      'pk.sub': 'Démarrez à 0 DH, ou payez en une fois pour alléger la mensualité. À vous de choisir.',
+      'pk.sub': "Démarrez à 0 DH, ou payez en une fois, première année incluse. À vous de choisir.",
       'pk.currency': 'DH',
       'pk.popular': 'Le plus choisi',
       'pk.billingLabel': 'Mode de paiement',
@@ -311,17 +336,17 @@
       'pk.toStart': 'pour démarrer',
       'pk.oneTime': 'en une fois',
       'pk.thenMonthly': 'puis {p} {c}/mois pendant {m} mois',
-      'pk.plusMonthly': '+ {p} {c}/mois',
+      'pk.plusMonthly': "1re année incluse, puis {p} {c}/mois",
       'pk.offer': '<strong>Offre limitée :</strong> −50 % sur le paiement unique, réservée à {total} projets. <strong>{spots}</strong>',
       'pk.spots1': 'Plus qu’une place sur {total}.',
       'pk.spotsN': 'Plus que {n} places sur {total}.',
       'pk1.name': 'Essentiel',
       'pk1.desc': 'Pour être trouvé.',
       'pk1.cta': 'Choisir Essentiel',
-      'pk1.f1': 'Site d’une page',
+      'pk1.f1': "Site de 1 à 3 pages",
       'pk1.f2': 'Bouton WhatsApp',
       'pk1.f3': 'Fiche Google Maps',
-      'pk1.f4': 'Hébergement et support',
+      'pk1.f4': "Domaine à votre nom, hébergement et support",
       'pk2.name': 'Pro',
       'pk2.desc': 'Pour grandir sereinement.',
       'pk2.cta': 'Choisir Pro',
@@ -330,7 +355,7 @@
       'pk2.f3': 'Galerie photos',
       'pk2.f4': 'Carte ou liste de prix',
       'pk2.f5': 'Configuration Instagram',
-      'pk2.f6': 'Hébergement et support',
+      'pk2.f6': "Domaine à votre nom, hébergement et support",
       'pk3.name': 'Pro + Chatbot',
       'pk3.desc': 'Pour ceux qui manquent de temps.',
       'pk3.cta': 'Choisir Pro + Chatbot',
@@ -361,6 +386,30 @@
       'process.s3d': 'Demandez des retouches jusqu’à ce que tout vous plaise.',
       'process.s4t': 'Vous êtes en ligne',
       'process.s4d': 'On lance, et les clients commencent à vous trouver.',
+      'faq.eyebrow': "Questions fréquentes",
+      'faq.title': "Vos questions, nos réponses.",
+      'faq.q1': "Combien coûte un site web ?",
+      'faq.a1': "Chaque formule peut démarrer à 0 DH : Essentiel à 149 DH/mois, Pro à 349 DH/mois et Pro + Chatbot à 699 DH/mois, pendant 12 mois. Vous préférez payer en une fois ? C’est 1 490, 3 490 ou 5 990 DH, première année incluse. Les projets plus ambitieux sont sur devis.",
+      'faq.q2': "Dois-je payer avant de voir quoi que ce soit ?",
+      'faq.a2': "Non. Nous vous montrons votre page d’accueil avant que vous ne payiez quoi que ce soit. Vous ne vous engagez qu’après l’avoir vue.",
+      'faq.q3': "Combien de temps faut-il ?",
+      'faq.a3': "Quelques jours après notre premier échange. Le délai exact dépend de la taille du site et de la rapidité avec laquelle nous recevons vos photos et vos textes.",
+      'faq.q4': "L’hébergement est-il inclus ?",
+      'faq.a4': "Oui. L’hébergement et le support sont inclus dans chaque formule : vous n’avez rien de technique à gérer.",
+      'faq.q5': "Mon site peut-il être en arabe, en français et en anglais ?",
+      'faq.a5': "Oui. Les formules Pro et Pro + Chatbot incluent les trois langues, avec l’arabe affiché de droite à gauche, comme il se doit.",
+      'faq.q6': "Comment fonctionne le chatbot WhatsApp ?",
+      'faq.a6': "Il répond aux questions de vos clients sur WhatsApp, envoie vos tarifs et prend les réservations, de jour comme de nuit.",
+      'faq.q7': "Travaillez-vous seulement à Rabat ?",
+      'faq.a7': "Nous sommes basés à Rabat et travaillons avec des commerces partout au Maroc : Salé, Témara, Casablanca et ailleurs. Tout peut se faire sur WhatsApp.",
+      'faq.q8': "Puis-je demander des modifications ?",
+      'faq.a8': "Oui. Avant la mise en ligne, vous demandez des retouches jusqu’à ce que tout vous plaise. Ensuite, le support est inclus dans votre formule.",
+      'faq.q9': "Le nom de domaine est-il inclus ?",
+      'faq.a9': "Oui. Votre nom de domaine (.ma ou .com) est inclus dans chaque formule et enregistré à votre nom, pas au nôtre.",
+      'faq.q10': "Que se passe-t-il après les 12 premiers mois ?",
+      'faq.a10': "Vous choisissez, sans engagement : le forfait Entretien à 99 DH/mois (299 DH/mois avec le chatbot) couvre l’hébergement, le domaine, le support, les petites modifications et la mise à jour de votre fiche Google Maps. Ou l’hébergement seul à 490 DH/an. Ou vous partez en gardant votre domaine et votre site.",
+      'faq.q11': "À qui appartient le site ?",
+      'faq.a11': "À vous. Votre domaine et vos contenus vous appartiennent dès le premier jour. Si vous payez en une fois, tout le site est à vous immédiatement. Avec le démarrage à 0 DH, il devient entièrement à vous après la 12e mensualité.",
 
       'contact.eyebrow': 'Contact',
       'contact.title': 'Ouvrons votre boutique en ligne.',
@@ -485,7 +534,7 @@
 
       'pk.eyebrow': 'الباقات',
       'pk.title': 'أسعار واضحة، بلا مفاجآت.',
-      'pk.sub': 'ابدأ بـ 0 درهم، أو ادفع مرة واحدة واستفد من اشتراك شهري أقل. القرار لك.',
+      'pk.sub': "ابدأ بـ 0 درهم، أو ادفع مرة واحدة مع السنة الأولى مشمولة. القرار لك.",
       'pk.currency': 'درهم',
       'pk.popular': 'الأكثر طلباً',
       'pk.billingLabel': 'طريقة الدفع',
@@ -494,7 +543,7 @@
       'pk.toStart': 'للبدء',
       'pk.oneTime': 'مرة واحدة',
       'pk.thenMonthly': 'ثم {p} {c} شهرياً لمدة {m} شهراً',
-      'pk.plusMonthly': '+ {p} {c} شهرياً',
+      'pk.plusMonthly': "السنة الأولى مشمولة، ثم {p} {c} شهرياً",
       'pk.offer': '<strong>عرض محدود:</strong> خصم 50% على سعر الدفعة الواحدة، مخصّص لـ {total} مشاريع فقط. <strong>{spots}</strong>',
       'pk.spots1': 'بقي مكان واحد من أصل {total}.',
       'pk.spots2': 'بقي مكانان من أصل {total}.',
@@ -502,10 +551,10 @@
       'pk1.name': 'الأساسية',
       'pk1.desc': 'ليجدك الزبائن.',
       'pk1.cta': 'اختر الباقة الأساسية',
-      'pk1.f1': 'موقع من صفحة واحدة',
+      'pk1.f1': "موقع من صفحة إلى 3 صفحات",
       'pk1.f2': 'زر واتساب',
       'pk1.f3': 'صفحة على خرائط Google',
-      'pk1.f4': 'الاستضافة والدعم',
+      'pk1.f4': "نطاق باسمك، والاستضافة والدعم",
       'pk2.name': 'برو',
       'pk2.desc': 'لتنمو بثقة.',
       'pk2.cta': 'اختر باقة برو',
@@ -514,7 +563,7 @@
       'pk2.f3': 'معرض صور',
       'pk2.f4': 'قائمة الطعام أو لائحة الأسعار',
       'pk2.f5': 'إعداد حساب إنستغرام',
-      'pk2.f6': 'الاستضافة والدعم',
+      'pk2.f6': "نطاق باسمك، والاستضافة والدعم",
       'pk3.name': 'برو + روبوت المحادثة',
       'pk3.desc': 'لأصحاب المحلات المشغولين.',
       'pk3.cta': 'اختر برو + روبوت المحادثة',
@@ -545,6 +594,30 @@
       'process.s3d': 'اطلب التعديلات حتى يصبح كل شيء كما تريد.',
       'process.s4t': 'أنت على الإنترنت',
       'process.s4d': 'نُطلق الموقع، ويبدأ الزبائن في الوصول إليك.',
+      'faq.eyebrow': "أسئلة شائعة",
+      'faq.title': "أسئلتكم، وأجوبتنا.",
+      'faq.q1': "كم تكلّف الموقع الإلكتروني؟",
+      'faq.a1': "يمكنك البدء في كل باقة بـ 0 درهم: الأساسية بـ 149 درهماً شهرياً، وبرو بـ 349 درهماً شهرياً، وبرو + روبوت المحادثة بـ 699 درهماً شهرياً، لمدة 12 شهراً. تفضّل الدفع مرة واحدة؟ السعر 1490 أو 3490 أو 5990 درهماً، مع السنة الأولى مشمولة. أما المشاريع الأكبر فلها عرض سعر خاص.",
+      'faq.q2': "هل عليّ أن أدفع قبل أن أرى أي شيء؟",
+      'faq.a2': "لا. نُريك صفحتك الرئيسية قبل أن تدفع أي شيء، ولا تلتزم إلا بعد أن تراها.",
+      'faq.q3': "كم يستغرق إنجاز الموقع؟",
+      'faq.a3': "بضعة أيام بعد أول محادثة بيننا. تتوقف المدة الدقيقة على حجم الموقع وعلى سرعة توصّلنا بصورك ونصوصك.",
+      'faq.q4': "هل الاستضافة مشمولة؟",
+      'faq.a4': "نعم. الاستضافة والدعم مشمولان في كل الباقات، فلا شيء تقني عليك أن تتكفّل به.",
+      'faq.q5': "هل يمكن أن يكون موقعي بالعربية والفرنسية والإنجليزية؟",
+      'faq.a5': "نعم. تشمل باقتا برو وبرو + روبوت المحادثة اللغات الثلاث، مع عرض العربية من اليمين إلى اليسار كما ينبغي.",
+      'faq.q6': "كيف يعمل روبوت المحادثة على واتساب؟",
+      'faq.a6': "يجيب عن أسئلة زبائنك على واتساب، ويرسل أسعارك، ويسجّل الحجوزات ليلاً ونهاراً.",
+      'faq.q7': "هل تعملون في الرباط فقط؟",
+      'faq.a7': "مقرّنا في الرباط، ونعمل مع المحلات التجارية في كل أنحاء المغرب: سلا وتمارة والدار البيضاء وغيرها. ويمكن إنجاز كل شيء عبر واتساب.",
+      'faq.q8': "هل يمكنني طلب تعديلات؟",
+      'faq.a8': "نعم. قبل إطلاق الموقع، تطلب التعديلات إلى أن يعجبك كل شيء. وبعد الإطلاق، يبقى الدعم مشمولاً في باقتك.",
+      'faq.q9': "هل اسم النطاق مشمول؟",
+      'faq.a9': "نعم. اسم نطاقك (.ma أو .com) مشمول في كل الباقات ومسجّل باسمك أنت، لا باسمنا.",
+      'faq.q10': "ماذا يحدث بعد الأشهر الـ 12 الأولى؟",
+      'faq.a10': "الاختيار لك، دون أي التزام: باقة الصيانة بـ 99 درهماً شهرياً (299 درهماً شهرياً مع روبوت المحادثة) تشمل الاستضافة والنطاق والدعم والتعديلات الصغيرة وتحديث صفحتك على خرائط Google. أو الاستضافة وحدها بـ 490 درهماً سنوياً. أو تغادر وتحتفظ بنطاقك وموقعك.",
+      'faq.q11': "لمن يعود الموقع؟",
+      'faq.a11': "إليك أنت. نطاقك ومحتواك ملكك منذ اليوم الأول. إذا دفعت مرة واحدة، يصبح الموقع كله ملكك فوراً. ومع البدء بـ 0 درهم، يصبح ملكك بالكامل بعد الدفعة الثانية عشرة.",
 
       'contact.eyebrow': 'تواصل معنا',
       'contact.title': 'لنفتح محلّك على الإنترنت.',
@@ -691,7 +764,8 @@
     var spots = n === 1 ? t('pk.spots1')
       : (n === 2 && I18N[currentLang]['pk.spots2']) ? t('pk.spots2')
       : t('pk.spotsN').replace('{n}', n);
-    text.innerHTML = t('pk.offer').replace('{total}', OFFER_TOTAL).replace('{spots}', spots.replace('{total}', OFFER_TOTAL));
+    if (!SHOW_SPOTS) spots = '';
+    text.innerHTML = t('pk.offer').replace('{total}', OFFER_TOTAL).replace('{spots}', spots.replace('{total}', OFFER_TOTAL)).replace(/\s*<strong><\/strong>\s*$/, '');
   }
 
   function setBilling(mode) {
