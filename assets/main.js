@@ -94,7 +94,7 @@
       'work.w2d': 'Services & prices · Appointment booking',
       'work.w3t': 'Dental clinic',
       'work.w3d': 'Treatments & team · Online appointments',
-      'work.demo': 'View demo',
+      'work.demo': 'Live demo',
       'work.demo1': 'View the restaurant demo',
       'work.demo2': 'View the beauty salon demo',
       'work.demo3': 'View the dental clinic demo',
@@ -252,6 +252,15 @@
       'footer.reach': "Get in touch",
       'footer.made': "Designed and built in Rabat.",
       'footer.top': "Back to top",
+      'work.case': 'Case study',
+      'about.eyebrow': 'Who you’ll work with',
+      'about.title': 'I’m Mehdi. I build every site myself.',
+      'about.p1': 'I’m a web developer based in Rabat. When you work with Remehdy, you talk to me directly, from the first WhatsApp message to the day your site goes live.',
+      'about.p2': 'I design each site around your shop, write the code myself and stay reachable after launch, in French, Arabic or English, whichever you prefer.',
+      'about.pt1': 'One person from start to finish, no middlemen',
+      'about.pt2': 'Fast sites, designed for the phone first',
+      'about.pt3': 'Changes handled directly on WhatsApp',
+      'about.role': 'Founder, Remehdy · Rabat',
 
       'wa.general': 'Hello Remehdy! I’d like a website for my business.',
       'wa.pkg': 'Hi Remehdy, I’m interested in the {pkg} package ({billing}).',
@@ -312,7 +321,7 @@
       'work.w2d': 'Prestations & tarifs · Prise de rendez-vous',
       'work.w3t': 'Cabinet dentaire',
       'work.w3d': 'Soins & équipe · Rendez-vous en ligne',
-      'work.demo': 'Voir la démo',
+      'work.demo': 'Démo en ligne',
       'work.demo1': 'Voir la démo du restaurant',
       'work.demo2': 'Voir la démo du salon de beauté',
       'work.demo3': 'Voir la démo du cabinet dentaire',
@@ -470,6 +479,15 @@
       'footer.reach': "Nous joindre",
       'footer.made': "Conçu et développé à Rabat.",
       'footer.top': "Haut de page",
+      'work.case': 'Étude de cas',
+      'about.eyebrow': 'Avec qui vous travaillez',
+      'about.title': 'Moi, c’est Mehdi. Je construis chaque site moi-même.',
+      'about.p1': 'Je suis développeur web à Rabat. Avec Remehdy, vous parlez directement avec moi, du premier message WhatsApp jusqu’au jour où votre site est en ligne.',
+      'about.p2': 'Je conçois chaque site autour de votre commerce, j’écris le code moi-même et je reste joignable après la mise en ligne, en français, en arabe ou en anglais, comme vous préférez.',
+      'about.pt1': 'Un seul interlocuteur du début à la fin',
+      'about.pt2': 'Des sites rapides, pensés d’abord pour le téléphone',
+      'about.pt3': 'Vos modifications gérées directement sur WhatsApp',
+      'about.role': 'Fondateur de Remehdy · Rabat',
 
       'wa.general': 'Bonjour Remehdy ! J’aimerais un site web pour mon commerce.',
       'wa.pkg': 'Bonjour Remehdy, l’offre {pkg} m’intéresse ({billing}).',
@@ -689,6 +707,15 @@
       'footer.reach': "تواصل معنا",
       'footer.made': "صُمّم وطُوّر في الرباط.",
       'footer.top': "العودة إلى الأعلى",
+      'work.case': 'دراسة الحالة',
+      'about.eyebrow': 'مع من ستعمل',
+      'about.title': 'أنا مهدي، وأبني كل موقع بنفسي.',
+      'about.p1': 'أنا مطوّر مواقع في الرباط. مع Remehdy تتواصل معي مباشرة، من أول رسالة على واتساب حتى يوم إطلاق موقعك.',
+      'about.p2': 'أصمم كل موقع على مقاس محلك، وأكتب الشيفرة بنفسي، وأبقى متاحاً بعد الإطلاق، بالعربية أو الفرنسية أو الإنجليزية، كما تفضّل.',
+      'about.pt1': 'شخص واحد من البداية إلى النهاية، بلا وسطاء',
+      'about.pt2': 'مواقع سريعة، مصممة أولاً للهاتف',
+      'about.pt3': 'تعديلاتك تُنجز مباشرة عبر واتساب',
+      'about.role': 'مؤسس Remehdy · الرباط',
 
       'wa.general': 'مرحباً Remehdy! أريد موقعاً إلكترونياً لمحلّي.',
       'wa.pkg': 'مرحباً Remehdy، أنا مهتم بباقة {pkg} ({billing}).',
@@ -1095,7 +1122,21 @@
   function renderReel() {
     if (!reel) return;
     var cur = reelSlides[reelIdx] || reelSlides[0];
-    if (cur) reel.querySelector('[data-reel-title]').textContent = t(cur.getAttribute('data-title'));
+    if (cur) {
+      var title = reel.querySelector('[data-reel-title]');
+      var slug = cur.getAttribute('data-slug');
+      if (slug) {
+        var href = 'work/' + slug + '.html';
+        title.textContent = cur.getAttribute('data-name');
+        title.setAttribute('href', href);
+        var cs = reel.querySelector('[data-stage-case]'); if (cs) cs.setAttribute('href', href);
+        var ty = reel.querySelector('[data-stage-type]'); if (ty) ty.textContent = t(cur.getAttribute('data-title'));
+        var u = reel.querySelector('[data-stage-url]'); if (u) u.textContent = 'remehdy.com/demos/' + slug;
+        Array.prototype.forEach.call(reel.querySelectorAll('.stage-mob'), function (m) {
+          m.classList.toggle('is-active', m.getAttribute('data-slug') === slug);
+        });
+      } else title.textContent = t(cur.getAttribute('data-title'));
+    }
     reel.querySelector('.reel-toggle').setAttribute('aria-label', t(reel.classList.contains('is-paused') ? 'reel.play' : 'reel.pause'));
   }
 
@@ -1109,11 +1150,12 @@
     var wipe = document.createElement('span');
     wipe.className = 'reel-wipe';
     wipe.setAttribute('aria-hidden', 'true');
-    reelFrame.appendChild(wipe);
+    if (!reel.classList.contains('stage')) reelFrame.appendChild(wipe);
 
     // Load the other frames once the page is idle
     window.addEventListener('load', function () {
       reelSlides.forEach(function (s) { var img = s.querySelector('img'); if (img) img.loading = 'eager'; });
+      Array.prototype.forEach.call(reel.querySelectorAll('.stage-mob'), function (m) { m.loading = 'eager'; });
     });
 
     var goReel = function (n) {
@@ -1188,6 +1230,33 @@
       });
       reel.addEventListener('pointerleave', function () { reelFrame.style.transform = ''; });
     }
+  }
+
+  /* ---------- Work cards: the phone scrolls through the real site on hover ---------- */
+  if (motionOK && finePointer) {
+    $all('.shot-phone img[data-full]').forEach(function (img) {
+      var card = img.closest('.project');
+      var screen = img.parentNode;
+      if (!card) return;
+      var go = function () {
+        if (!card.matches(':hover')) return;
+        var dist = img.offsetHeight - screen.clientHeight;
+        if (dist <= 0) return;
+        img.style.transition = 'transform ' + Math.max(4, Math.min(12, dist / 200)).toFixed(1) + 's cubic-bezier(.45,0,.55,1)';
+        img.style.transform = 'translateY(' + (-dist) + 'px)';
+      };
+      card.addEventListener('pointerenter', function () {
+        if (img.getAttribute('data-swapped')) { go(); return; }
+        img.setAttribute('data-swapped', '1');
+        var full = new Image();
+        full.onload = function () { img.removeAttribute('height'); img.src = full.src; requestAnimationFrame(go); };
+        full.src = img.getAttribute('data-full');
+      });
+      card.addEventListener('pointerleave', function () {
+        img.style.transition = 'transform .9s cubic-bezier(.2,.7,.2,1)';
+        img.style.transform = '';
+      });
+    });
   }
 
   /* ---------- Marquee ---------- */
