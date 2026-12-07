@@ -1687,3 +1687,19 @@ html[lang="ar"] .case-next span { letter-spacing: 0; font-size: .9rem; }
 .project[data-demo="riad"]       { --tile: #7A4A2E; }
 .project[data-demo="boutique"]   { --tile: #0F4D3A; }
 .project .shot > .shot-phone { bottom: -10%; width: 50%; }
+
+/* Real client work: badge + brand tile */
+.project[data-demo="dnieper"] { --tile: #3A1305; }
+.project-badge {
+  display: inline-block; vertical-align: 1px; margin-inline-end: 10px; padding: 3px 9px; border-radius: 999px;
+  background: var(--terra); color: #fff; font-size: .62rem; font-weight: 600; letter-spacing: .1em; line-height: 1.4;
+}
+html[lang="ar"] .project-badge { letter-spacing: 0; font-size: .74rem; }
+
+/* About: portrait + key figures */
+.about-photo img { filter: contrast(1.04); }
+.about-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin: 6px 0 0; padding-top: 20px; border-top: 1px solid var(--line-soft); }
+.about-stats dt { font-family: var(--font-head); font-size: clamp(1.8rem, 3.4vw, 2.5rem); font-weight: 500; line-height: 1; color: var(--terra); font-variant-numeric: lining-nums; }
+html[lang="ar"] .about-stats dt { font-family: var(--font-body); font-size: clamp(1.3rem, 2.6vw, 1.7rem); }
+.about-stats dd { margin: 6px 0 0; font-size: .85rem; line-height: 1.4; color: var(--muted); }
+@media (max-width: 420px) { .about-stats { gap: 12px; } .about-stats dd { font-size: .78rem; } }

@@ -19,14 +19,15 @@
     formEndpoint: ''
   };
 
-  // Portfolio demo links. Paste each demo's full URL between the quotes.
-  // Leave '' and the card shows "Demo coming soon" instead of a link.
+  // Portfolio links. Paste each site's full URL between the quotes.
+  // Leave '' and the card shows "Coming soon" instead of a link.
   var DEMOS = {
-    restaurant: 'demos/dar-zitoun/',  // relative paths work on GitHub Pages; full URLs too
-    salon:      'demos/nour-beauty/',
-    dental:     'demos/al-bassama/',
-    riad:       'demos/riad-nakhla/',
-    boutique:   'demos/maison-lina/'
+    dnieper:    'https://www.dnieperfire.ae/',  // real client site
+    restaurant: 'sites/dar-zitoun/',  // relative paths work on GitHub Pages; full URLs too
+    salon:      'sites/nour-beauty/',
+    dental:     'sites/al-bassama/',
+    riad:       'sites/riad-nakhla/',
+    boutique:   'sites/maison-lina/'
   };
 
   // Prices in MAD. once = one-time price (first year included), onceMonthly = Care plan fee from year 2,
@@ -94,20 +95,20 @@
       'work.w2d': 'Services & prices · Appointment booking',
       'work.w3t': 'Dental clinic',
       'work.w3d': 'Treatments & team · Online appointments',
-      'work.demo': 'Live demo',
-      'work.demo1': 'View the restaurant demo',
-      'work.demo2': 'View the beauty salon demo',
-      'work.demo3': 'View the dental clinic demo',
+      'work.demo': 'View the site',
+      'work.demo1': 'View the restaurant site',
+      'work.demo2': 'View the beauty salon site',
+      'work.demo3': 'View the dental clinic site',
       'work.alt1': 'Restaurant website preview',
       'work.alt2': 'Beauty salon website preview',
       'work.alt3': 'Dental clinic website preview',
-      'work.soon': 'Demo coming soon',
+      'work.soon': 'Coming soon',
       'work.w4t': 'Riad & guest house',
       'work.w4d': 'Rooms & gallery · Direct WhatsApp booking',
       'work.w5t': 'Fashion boutique',
       'work.w5d': 'Online catalogue · Order on WhatsApp',
-      'work.demo4': 'View the riad demo',
-      'work.demo5': 'View the fashion boutique demo',
+      'work.demo4': 'View the riad site',
+      'work.demo5': 'View the fashion boutique site',
       'work.alt4': 'Riad website preview',
       'work.alt5': 'Fashion boutique website preview',
       'work.prev': 'Previous project',
@@ -252,11 +253,22 @@
       'footer.reach': "Get in touch",
       'footer.made': "Designed and built in Rabat.",
       'footer.top': "Back to top",
+      'about.alt': 'Portrait of Mehdi Aoujdad, founder of Remehdy',
+      'about.s3': 'languages: Arabic, French, English',
+      'about.s3n': '3',
+      'about.s2': 'in sales & customer service',
+      'about.s2n': '6 yrs',
+      'about.s1': 'websites built',
+      'about.s1n': '25+',
+      'work.client': 'Client project',
+      'work.demo0': 'Visit the Dnieper Fire & Safety website',
+      'work.w0d': 'Company website · Services & quote requests',
+      'work.w0t': 'Fire & safety company',
       'work.case': 'Case study',
       'about.eyebrow': 'Who you’ll work with',
       'about.title': 'I’m Mehdi. I build every site myself.',
-      'about.p1': 'I’m a web developer based in Rabat. When you work with Remehdy, you talk to me directly, from the first WhatsApp message to the day your site goes live.',
-      'about.p2': 'I design each site around your shop, write the code myself and stay reachable after launch, in French, Arabic or English, whichever you prefer.',
+      'about.p1': 'I’m a web developer from Rabat, with a diploma in web development and more than 25 websites built since 2018. When you work with Remehdy, you talk to me directly, from the first WhatsApp message to launch day.',
+      'about.p2': 'I’ve also spent six years in sales and customer service, in Morocco and in the UAE. So I don’t just make pretty pages: I build sites that answer your customers’ questions and turn visits into messages.',
       'about.pt1': 'One person from start to finish, no middlemen',
       'about.pt2': 'Fast sites, designed for the phone first',
       'about.pt3': 'Changes handled directly on WhatsApp',
@@ -321,27 +333,27 @@
       'work.w2d': 'Prestations & tarifs · Prise de rendez-vous',
       'work.w3t': 'Cabinet dentaire',
       'work.w3d': 'Soins & équipe · Rendez-vous en ligne',
-      'work.demo': 'Démo en ligne',
-      'work.demo1': 'Voir la démo du restaurant',
-      'work.demo2': 'Voir la démo du salon de beauté',
-      'work.demo3': 'Voir la démo du cabinet dentaire',
+      'work.demo': 'Voir le site',
+      'work.demo1': 'Voir le site du restaurant',
+      'work.demo2': 'Voir le site du salon de beauté',
+      'work.demo3': 'Voir le site du cabinet dentaire',
       'work.alt1': 'Aperçu du site d’un restaurant',
       'work.alt2': 'Aperçu du site d’un salon de beauté',
       'work.alt3': 'Aperçu du site d’un cabinet dentaire',
-      'work.soon': 'Démo bientôt disponible',
+      'work.soon': 'Bientôt en ligne',
       'work.w4t': 'Riad & maison d’hôtes',
       'work.w4d': 'Chambres & galerie · Réservation directe par WhatsApp',
       'work.w5t': 'Boutique de mode',
       'work.w5d': 'Catalogue en ligne · Commande par WhatsApp',
-      'work.demo4': 'Voir la démo du riad',
-      'work.demo5': 'Voir la démo de la boutique de mode',
+      'work.demo4': 'Voir le site du riad',
+      'work.demo5': 'Voir le site de la boutique de mode',
       'work.alt4': 'Aperçu du site d’un riad',
       'work.alt5': 'Aperçu du site d’une boutique de mode',
       'work.prev': 'Projet précédent',
       'work.next': 'Projet suivant',
-      'reel.label': 'Bande démo',
-      'reel.pause': 'Mettre la bande démo en pause',
-      'reel.play': 'Lire la bande démo',
+      'reel.label': 'Aperçu des projets',
+      'reel.pause': 'Mettre l’aperçu en pause',
+      'reel.play': 'Lire l’aperçu',
       'cursor.drag': 'Glisser',
       'marquee': 'Sites web|Chatbots WhatsApp|Google Maps|Instagram|Rabat|Salé|Témara|Casablanca',
 
@@ -479,11 +491,22 @@
       'footer.reach': "Nous joindre",
       'footer.made': "Conçu et développé à Rabat.",
       'footer.top': "Haut de page",
+      'about.alt': 'Portrait de Mehdi Aoujdad, fondateur de Remehdy',
+      'about.s3': 'langues : arabe, français, anglais',
+      'about.s3n': '3',
+      'about.s2': 'de vente et de service client',
+      'about.s2n': '6 ans',
+      'about.s1': 'sites réalisés',
+      'about.s1n': '25+',
+      'work.client': 'Projet client',
+      'work.demo0': 'Voir le site de Dnieper Fire & Safety',
+      'work.w0d': 'Site d’entreprise · Services et demandes de devis',
+      'work.w0t': 'Sécurité incendie',
       'work.case': 'Étude de cas',
       'about.eyebrow': 'Avec qui vous travaillez',
       'about.title': 'Moi, c’est Mehdi. Je construis chaque site moi-même.',
-      'about.p1': 'Je suis développeur web à Rabat. Avec Remehdy, vous parlez directement avec moi, du premier message WhatsApp jusqu’au jour où votre site est en ligne.',
-      'about.p2': 'Je conçois chaque site autour de votre commerce, j’écris le code moi-même et je reste joignable après la mise en ligne, en français, en arabe ou en anglais, comme vous préférez.',
+      'about.p1': 'Je suis développeur web à Rabat, diplômé en développement web, avec plus de 25 sites réalisés depuis 2018. Avec Remehdy, vous parlez directement avec moi, du premier message WhatsApp jusqu’à la mise en ligne.',
+      'about.p2': 'J’ai aussi passé six ans dans la vente et le service client, au Maroc et aux Émirats. Je ne fais donc pas que de jolies pages : je construis des sites qui répondent aux questions de vos clients et transforment les visites en messages.',
       'about.pt1': 'Un seul interlocuteur du début à la fin',
       'about.pt2': 'Des sites rapides, pensés d’abord pour le téléphone',
       'about.pt3': 'Vos modifications gérées directement sur WhatsApp',
@@ -548,20 +571,20 @@
       'work.w2d': 'الخدمات والأسعار · حجز المواعيد',
       'work.w3t': 'عيادة أسنان',
       'work.w3d': 'العلاجات والفريق · مواعيد عبر الإنترنت',
-      'work.demo': 'شاهد النموذج',
-      'work.demo1': 'شاهد نموذج موقع المطعم',
-      'work.demo2': 'شاهد نموذج موقع صالون التجميل',
-      'work.demo3': 'شاهد نموذج موقع عيادة الأسنان',
+      'work.demo': 'شاهد الموقع',
+      'work.demo1': 'شاهد موقع المطعم',
+      'work.demo2': 'شاهد موقع صالون التجميل',
+      'work.demo3': 'شاهد موقع عيادة الأسنان',
       'work.alt1': 'معاينة موقع مطعم',
       'work.alt2': 'معاينة موقع صالون تجميل',
       'work.alt3': 'معاينة موقع عيادة أسنان',
-      'work.soon': 'النموذج قريباً',
+      'work.soon': 'قريباً',
       'work.w4t': 'رياض ودار ضيافة',
       'work.w4d': 'الغرف والصور · حجز مباشر عبر واتساب',
       'work.w5t': 'بوتيك أزياء',
       'work.w5d': 'كتالوج على الإنترنت · الطلب عبر واتساب',
-      'work.demo4': 'شاهد نموذج موقع الرياض',
-      'work.demo5': 'شاهد نموذج موقع بوتيك الأزياء',
+      'work.demo4': 'شاهد موقع الرياض',
+      'work.demo5': 'شاهد موقع بوتيك الأزياء',
       'work.alt4': 'معاينة موقع رياض',
       'work.alt5': 'معاينة موقع بوتيك أزياء',
       'work.prev': 'المشروع السابق',
@@ -707,11 +730,22 @@
       'footer.reach': "تواصل معنا",
       'footer.made': "صُمّم وطُوّر في الرباط.",
       'footer.top': "العودة إلى الأعلى",
+      'about.alt': 'صورة مهدي أوجداد، مؤسس Remehdy',
+      'about.s3': 'لغات: العربية والفرنسية والإنجليزية',
+      'about.s3n': '3',
+      'about.s2': 'في المبيعات وخدمة العملاء',
+      'about.s2n': '6 سنوات',
+      'about.s1': 'موقعاً منجزاً',
+      'about.s1n': '+25',
+      'work.client': 'مشروع لعميل',
+      'work.demo0': 'زيارة موقع Dnieper Fire & Safety',
+      'work.w0d': 'موقع شركة · الخدمات وطلبات عروض الأسعار',
+      'work.w0t': 'شركة سلامة من الحرائق',
       'work.case': 'دراسة الحالة',
       'about.eyebrow': 'مع من ستعمل',
       'about.title': 'أنا مهدي، وأبني كل موقع بنفسي.',
-      'about.p1': 'أنا مطوّر مواقع في الرباط. مع Remehdy تتواصل معي مباشرة، من أول رسالة على واتساب حتى يوم إطلاق موقعك.',
-      'about.p2': 'أصمم كل موقع على مقاس محلك، وأكتب الشيفرة بنفسي، وأبقى متاحاً بعد الإطلاق، بالعربية أو الفرنسية أو الإنجليزية، كما تفضّل.',
+      'about.p1': 'أنا مطوّر مواقع من الرباط، حاصل على دبلوم في تطوير الويب، وأنجزت أكثر من 25 موقعاً منذ 2018. مع Remehdy تتواصل معي مباشرة، من أول رسالة على واتساب حتى يوم الإطلاق.',
+      'about.p2': 'قضيت أيضاً ست سنوات في المبيعات وخدمة العملاء، في المغرب والإمارات. لذلك لا أصنع صفحات جميلة فقط، بل مواقع تجيب عن أسئلة زبائنك وتحوّل الزيارات إلى رسائل.',
       'about.pt1': 'شخص واحد من البداية إلى النهاية، بلا وسطاء',
       'about.pt2': 'مواقع سريعة، مصممة أولاً للهاتف',
       'about.pt3': 'تعديلاتك تُنجز مباشرة عبر واتساب',
@@ -1131,7 +1165,7 @@
         title.setAttribute('href', href);
         var cs = reel.querySelector('[data-stage-case]'); if (cs) cs.setAttribute('href', href);
         var ty = reel.querySelector('[data-stage-type]'); if (ty) ty.textContent = t(cur.getAttribute('data-title'));
-        var u = reel.querySelector('[data-stage-url]'); if (u) u.textContent = 'remehdy.com/demos/' + slug;
+        var u = reel.querySelector('[data-stage-url]'); if (u) u.textContent = cur.getAttribute('data-host') || ('remehdy.com/sites/' + slug);
         Array.prototype.forEach.call(reel.querySelectorAll('.stage-mob'), function (m) {
           m.classList.toggle('is-active', m.getAttribute('data-slug') === slug);
         });
@@ -1364,8 +1398,11 @@
       }
     };
 
+    // Where the carousel is heading, so quick repeated clicks on the arrows add up
+    var cTarget = 0, cSettle;
     var goSlide = function (i) {
       i = Math.max(0, Math.min(cSlides.length - 1, i));
+      cTarget = i;
       var tr = track.getBoundingClientRect();
       var r = cSlides[i].getBoundingClientRect();
       track.scrollBy({ left: (r.left + r.width / 2) - (tr.left + tr.width / 2), behavior: motionOK ? 'smooth' : 'auto' });
@@ -1374,10 +1411,13 @@
     var cTick = false;
     track.addEventListener('scroll', function () {
       if (!cTick) { cTick = true; requestAnimationFrame(function () { updateCarousel(); cTick = false; }); }
+      // Once scrolling settles (swipe, drag, wheel), the centred card is the new target
+      clearTimeout(cSettle);
+      cSettle = setTimeout(function () { cTarget = cActive; }, 180);
     }, { passive: true });
     window.addEventListener('resize', updateCarousel);
-    cPrev.addEventListener('click', function () { goSlide(cActive - 1); });
-    cNext.addEventListener('click', function () { goSlide(cActive + 1); });
+    cPrev.addEventListener('click', function () { goSlide(cTarget - 1); });
+    cNext.addEventListener('click', function () { goSlide(cTarget + 1); });
 
     // Clicking a side card brings it to the centre instead of following its link
     cSlides.forEach(function (s, i) {
