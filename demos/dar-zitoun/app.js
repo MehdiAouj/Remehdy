@@ -105,13 +105,13 @@ window.DEMO = {
       { n: ['Pastilla au poulet', 'بسطيلة بالدجاج', 'Chicken pastilla'], d: ['Poulet, amandes, cannelle et sucre glace', 'دجاج، لوز، قرفة وسكر', 'Chicken, almonds, cinnamon and icing sugar'], p: 75, tag: 'chef' }
     ],
     tajines: [
-      { n: ['Tajine poulet citron confit', 'طاجين الدجاج بالحامض المرقد', 'Chicken tajine, preserved lemon'], d: ['Poulet fermier, olives violettes, citron confit maison', 'دجاج بلدي، زيتون وحامض مرقد', 'Free-range chicken, purple olives, house preserved lemon'], p: 95, img: 'img/tajine-card.jpg', tag: 'chef' },
+      { n: ['Tajine poulet citron confit', 'طاجين الدجاج بالحامض المرقد', 'Chicken tajine, preserved lemon'], d: ['Poulet fermier, olives violettes, citron confit maison', 'دجاج بلدي، زيتون وحامض مرقد', 'Free-range chicken, purple olives, house preserved lemon'], p: 95, img: 'img/tajine-card.jpg?v=4', tag: 'chef' },
       { n: ['Tajine agneau aux pruneaux', 'طاجين اللحم بالبرقوق', 'Lamb tajine with prunes'], d: ['Épaule d’agneau, pruneaux, amandes grillées, sésame', 'كتف الغنمي، برقوق، لوز مقلي وجلجلان', 'Lamb shoulder, prunes, toasted almonds, sesame'], p: 120 },
       { n: ['Tajine kefta aux œufs', 'طاجين الكفتة بالبيض', 'Kefta tajine with eggs'], d: ['Boulettes de bœuf, sauce tomate épicée, œufs', 'كويرات الكفتة، صلصة الطماطم والبيض', 'Beef meatballs, spiced tomato sauce, eggs'], p: 85 },
       { n: ['Tajine de légumes', 'طاجين الخضر', 'Vegetable tajine'], d: ['Légumes du marché, pois chiches, ras el hanout', 'خضر السوق، حمص ورأس الحانوت', 'Market vegetables, chickpeas, ras el hanout'], p: 75, tag: 'veg' }
     ],
     couscous: [
-      { n: ['Couscous royal', 'كسكس ملكي', 'Royal couscous'], d: ['Agneau, poulet, merguez et sept légumes', 'لحم الغنمي، دجاج، مرقاز وسبع خضار', 'Lamb, chicken, merguez and seven vegetables'], p: 110, img: 'img/couscous.jpg', tag: 'fri' },
+      { n: ['Couscous royal', 'كسكس ملكي', 'Royal couscous'], d: ['Agneau, poulet, merguez et sept légumes', 'لحم الغنمي، دجاج، مرقاز وسبع خضار', 'Lamb, chicken, merguez and seven vegetables'], p: 110, img: 'img/couscous.jpg?v=4', tag: 'fri' },
       { n: ['Couscous tfaya', 'كسكس بالتفاية', 'Couscous tfaya'], d: ['Agneau, oignons caramélisés aux raisins secs et cannelle', 'لحم مع تفاية البصل والزبيب والقرفة', 'Lamb, onions caramelised with raisins and cinnamon'], p: 105, tag: 'fri' },
       { n: ['Couscous aux sept légumes', 'كسكس بسبع خضار', 'Seven-vegetable couscous'], d: ['Semoule roulée à la main, bouillon parfumé', 'كسكس مفتول باليد ومرق معطر', 'Hand-rolled semolina, fragrant broth'], p: 85, tag: 'veg' }
     ],

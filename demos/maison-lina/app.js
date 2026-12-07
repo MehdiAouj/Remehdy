@@ -85,22 +85,22 @@ window.DEMO = {
   var D = window.DEMO, LI = { fr: 0, ar: 1, en: 2 };
   var COLORS = { green: '#0F4D3A', ivory: '#F1E7D2', red: '#6E1530' };
   var PRODUCTS = [
-    { id: 'emeraude', type: 'caftan', color: 'green', p: 4800, img: 'img/emeraude.jpg', tag: 'best',
+    { id: 'emeraude', type: 'caftan', color: 'green', p: 4800, img: 'img/emeraude.jpg?v=4', tag: 'best',
       n: ['Caftan Émeraude', 'قفطان الزمرد', 'Emerald Caftan'],
       d: ['Velours vert profond, broderie main au fil d’or et mdamma assortie. Pour les mariages et les grandes soirées.', 'مخمل أخضر داكن، طرز يدوي بخيط ذهبي ومضمة متناسقة. للأعراس والسهرات الكبيرة.', 'Deep green velvet, hand embroidery in gold thread and a matching belt. For weddings and grand evenings.'] },
-    { id: 'ivoire', type: 'caftan', color: 'ivory', p: 4200, img: 'img/ivoire.jpg', tag: 'new',
+    { id: 'ivoire', type: 'caftan', color: 'ivory', p: 4200, img: 'img/ivoire.jpg?v=4', tag: 'new',
       n: ['Caftan Ivoire', 'القفطان العاجي', 'Ivory Caftan'],
       d: ['Crêpe ivoire, sfifa dorée et boutons faits main. Le choix des fiançailles.', 'كريب عاجي، سفيفة ذهبية وعقاد يدوي. اختيار الخطوبة.', 'Ivory crêpe, golden sfifa trim and handmade buttons. The engagement favourite.'] },
-    { id: 'bordeaux', type: 'caftan', color: 'red', p: 4500, img: 'img/bordeaux.jpg',
+    { id: 'bordeaux', type: 'caftan', color: 'red', p: 4500, img: 'img/bordeaux.jpg?v=4',
       n: ['Caftan Bordeaux', 'القفطان العنابي', 'Burgundy Caftan'],
       d: ['Velours bordeaux, broderie or et manches évasées. Élégant pour le henné et les soirées.', 'مخمل عنابي، طرز ذهبي وأكمام واسعة. أنيق للحناء والسهرات.', 'Burgundy velvet, gold embroidery and flared sleeves. Elegant for henna nights and evenings.'] },
-    { id: 'jade', type: 'takchita', color: 'green', p: 6900, img: 'img/jade.jpg', tag: 'new',
+    { id: 'jade', type: 'takchita', color: 'green', p: 6900, img: 'img/jade.jpg?v=4', tag: 'new',
       n: ['Takchita Jade', 'تكشيطة اليشم', 'Jade Takchita'],
       d: ['Deux pièces : dfina en velours brodé sur tahtia en mousseline. La pièce maîtresse d’un mariage.', 'قطعتان: دفينة مخمل مطرز فوق تحتية من الموسلين. قطعة العرس الأساسية.', 'Two pieces: embroidered velvet dfina over a chiffon tahtia. The centrepiece of a wedding.'] },
-    { id: 'zellige', type: 'caftan', color: 'green', p: 3900, img: 'img/zellige.jpg',
+    { id: 'zellige', type: 'caftan', color: 'green', p: 3900, img: 'img/zellige.jpg?v=4',
       n: ['Caftan Zellige', 'قفطان الزليج', 'Zellige Caftan'],
       d: ['Coupe droite et légère, motif géométrique brodé. Facile à porter toute la soirée.', 'قصة مستقيمة وخفيفة بنقش هندسي مطرز. مريح طوال السهرة.', 'Light, straight cut with an embroidered geometric pattern. Easy to wear all evening.'] },
-    { id: 'parure', type: 'acc', color: 'green', p: 1200, img: 'img/bijoux.jpg', one: true,
+    { id: 'parure', type: 'acc', color: 'green', p: 1200, img: 'img/bijoux.jpg?v=4', one: true,
       n: ['Parure Fès', 'طقم فاس', 'Fès Jewellery Set'],
       d: ['Bracelet manchette et boucles d’oreilles dorés, pierres vert émeraude.', 'دملج وأقراط مذهبة بأحجار خضراء زمردية.', 'Gold-tone cuff bracelet and earrings with emerald-green stones.'] }
   ];

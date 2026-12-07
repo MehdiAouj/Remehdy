@@ -6,7 +6,7 @@
 
 /* Hero */
 .hero{position:relative;overflow:hidden;padding:36px 0 90px;isolation:isolate}
-.hero-bg{position:absolute;inset:-14% 0;z-index:-1;background:linear-gradient(180deg,rgba(24,34,28,.72),rgba(24,34,28,.92) 70%,var(--bg)),url(img/terrasse.jpg) center/cover}
+.hero-bg{position:absolute;inset:-14% 0;z-index:-1;background:linear-gradient(180deg,rgba(24,34,28,.72),rgba(24,34,28,.92) 70%,var(--bg)),url(img/terrasse.jpg?v=4) center/cover}
 .hero-in{display:grid;gap:28px;text-align:center;justify-items:center}
 @media (max-width:899px){.hero .eyebrow{text-align:center}.hero .eyebrow::before{display:none}}
 .hero-olive{display:block;width:46px;height:46px;color:var(--gold);margin:16px auto 0;transform-origin:15% 85%}

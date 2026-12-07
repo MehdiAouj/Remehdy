@@ -90,13 +90,13 @@ window.DEMO = {
   'use strict';
   var D = window.DEMO, LI = { fr: 0, ar: 1, en: 2 };
   var ROOMS = [
-    { id: 'oudaya', img: 'img/suite.jpg', p: 1200, guests: 2, popular: true, am: ['wifi', 'ac', 'bath'],
+    { id: 'oudaya', img: 'img/suite.jpg?v=4', p: 1200, guests: 2, popular: true, am: ['wifi', 'ac', 'bath'],
       n: ['Suite Oudaya', 'جناح الوداية', 'Oudaya Suite'],
       d: ['Plafond en bois de cèdre sculpté, grand lit et salon privé donnant sur le patio.', 'سقف من خشب الأرز المنقوش، سرير كبير وصالون خاص يطل على الرياض.', 'Carved cedar ceiling, king bed and private lounge overlooking the patio.'] },
-    { id: 'andalouse', img: 'img/chambre.jpg', p: 750, guests: 2, am: ['wifi', 'ac'],
+    { id: 'andalouse', img: 'img/chambre.jpg?v=4', p: 750, guests: 2, am: ['wifi', 'ac'],
       n: ['Chambre Andalouse', 'الغرفة الأندلسية', 'Andalusian Room'],
       d: ['Chambre douce et lumineuse, zellige d’origine et lit double.', 'غرفة هادئة ومشرقة، بزليج أصيل وسرير مزدوج.', 'Calm, bright room with original zellige and a double bed.'] },
-    { id: 'terrasse', img: 'img/vue.jpg', p: 1500, guests: 3, am: ['view', 'wifi', 'ac'],
+    { id: 'terrasse', img: 'img/vue.jpg?v=4', p: 1500, guests: 3, am: ['view', 'wifi', 'ac'],
       n: ['Suite Terrasse', 'جناح السطح', 'Terrace Suite'],
       d: ['Au dernier étage, terrasse privée face aux Oudayas et à l’océan.', 'في الطابق الأخير، سطح خاص يطل على الوداية والمحيط.', 'Top floor, private terrace facing the Udayas and the ocean.'] }
   ];
