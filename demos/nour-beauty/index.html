@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Inter:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;600&display=swap">
 <link rel="preload" as="image" href="img/mains.jpg">
-<link rel="stylesheet" href="../_core/core.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../_core/core.css?v=3">
+<link rel="stylesheet" href="style.css?v=3">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"Nour Beauty Lounge","priceRange":"MAD 50-900","address":{"@type":"PostalAddress","streetAddress":"Mahaj Riad","addressLocality":"Hay Riad, Rabat","addressCountry":"MA"},"openingHours":"Tu-Su 10:00-20:00"}</script>
 </head>
 <body>
@@ -52,9 +52,9 @@
 <main id="main">
   <section class="hero" id="top">
     <div class="wrap hero-in">
-      <div class="hero-text">
+      <div class="hero-text intro">
         <svg class="hero-lotus" aria-hidden="true"><use href="#lotus"/></svg>
-        <h1 class="logo"><span class="logo-n">Nour</span><span class="logo-s">Beauty Lounge</span></h1>
+        <h1 class="logo"><span class="logo-n" data-split="chars">Nour</span><span class="logo-s">Beauty Lounge</span></h1>
         <div class="divider" aria-hidden="true"><span></span></div>
         <p class="eyebrow" data-i18n="hero.eyebrow">Salon de beauté · Hay Riad, Rabat</p>
         <p class="hero-sub" data-i18n="hero.sub">Coiffure, ongles, soins du visage et hammam, dans un salon lumineux pensé pour prendre le temps. Choisissez vos prestations, votre créneau, et c’est confirmé sur WhatsApp.</p>
@@ -63,7 +63,7 @@
           <a class="btn btn-ghost" href="#prestations" data-i18n="cta.prices">Voir les tarifs</a>
         </div>
       </div>
-      <figure class="hero-img"><img src="img/mains.jpg" width="330" height="262" alt="Manucure couleur prune, mains posées sur une serviette" data-i18n-attr="alt:alt.mains" fetchpriority="high"></figure>
+      <figure class="hero-img intro-media" data-parallax="-.05"><img src="img/mains.jpg" width="330" height="262" alt="Manucure couleur prune, mains posées sur une serviette" data-i18n-attr="alt:alt.mains" fetchpriority="high"></figure>
     </div>
   </section>
 
@@ -80,7 +80,7 @@
 
   <section class="section book" id="rdv">
     <div class="wrap book-in">
-      <div class="book-card reveal">
+      <div class="book-card reveal" data-r="start">
         <h2 class="h2" data-i18n="book.title">Prendre un rendez-vous</h2>
         <div class="picked">
           <p class="label" data-i18n="book.picked">Services sélectionnés</p>
@@ -98,15 +98,15 @@
         <p class="form-error" id="r-error" role="alert"></p>
         <button class="btn btn-primary btn-wide" id="r-send" type="button"><svg aria-hidden="true"><use href="#wa"/></svg><span data-i18n="f.send">Confirmer sur WhatsApp</span></button>
       </div>
-      <div class="book-side reveal">
+      <div class="book-side reveal" data-r="end">
         <p class="eyebrow" data-i18n="book.eyebrow">Comment ça marche</p>
         <h2 class="h2" data-i18n="book.title2">Fini les « c’est combien ? » à 23 h</h2>
-        <ol class="steps">
+        <ol class="steps" data-stagger>
           <li data-i18n="book.s1">Choisissez une ou plusieurs prestations</li>
           <li data-i18n="book.s2">Sélectionnez le jour et l’heure qui vous arrangent</li>
           <li data-i18n="book.s3">Envoyez : nous confirmons sur WhatsApp</li>
         </ol>
-        <figure class="side-img"><img src="img/parfum.jpg" width="350" height="330" loading="lazy" alt="Serviettes moelleuses et flacon de parfum rose" data-i18n-attr="alt:alt.parfum"></figure>
+        <figure class="side-img reveal" data-r="img"><img src="img/parfum.jpg" width="350" height="330" loading="lazy" alt="Serviettes moelleuses et flacon de parfum rose" data-i18n-attr="alt:alt.parfum"></figure>
       </div>
     </div>
   </section>
@@ -116,7 +116,7 @@
       <div class="head-c reveal">
         <p class="title-line" data-i18n="gal.title">Le salon</p>
       </div>
-      <div class="gallery">
+      <div class="gallery" data-stagger="zoom">
         <a class="g g-big" href="img/salon.jpg" data-lightbox><img src="img/salon.jpg" loading="lazy" width="544" height="500" alt="Le salon, miroirs en arche et fauteuils roses" data-i18n-attr="alt:alt.salon"></a>
         <a class="g" href="img/mains.jpg" data-lightbox><img src="img/mains.jpg" loading="lazy" width="330" height="262" alt="Manucure couleur prune" data-i18n-attr="alt:alt.mains"></a>
         <a class="g" href="img/fauteuils.jpg" data-lightbox><img src="img/fauteuils.jpg" loading="lazy" width="384" height="250" alt="Fauteuils de coiffure en velours rose" data-i18n-attr="alt:alt.fauteuils"></a>
@@ -131,14 +131,14 @@
       <div class="reveal">
         <p class="eyebrow" data-i18n="info.eyebrow">Nous trouver</p>
         <h2 class="h2" data-i18n="info.title">Au cœur de Hay Riad</h2>
-        <dl class="info-list">
+        <dl class="info-list" data-stagger>
           <div><dt><svg aria-hidden="true"><use href="#pin"/></svg><span data-i18n="info.addr">Adresse</span></dt><dd data-i18n="info.addrv">Mahaj Riad, Hay Riad, Rabat</dd></div>
           <div><dt><svg aria-hidden="true"><use href="#clock"/></svg><span data-i18n="info.hours">Horaires</span></dt><dd><span data-i18n="info.h1">Du mardi au dimanche · 10h00 – 20h00</span><br><span data-i18n="info.h2">Fermé le lundi</span></dd></div>
           <div><dt><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</dt><dd><a href="#" data-wa-text="wa.hello" target="_blank" rel="noopener" dir="ltr">+212 7 52 05 02 64</a></dd></div>
         </dl>
         <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=Hay%20Riad%2C%20Rabat" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pin"/></svg><span data-i18n="info.route">Itinéraire Google Maps</span></a>
       </div>
-      <div class="map reveal" data-map="https://www.google.com/maps?q=Hay%20Riad%2C%20Rabat&z=15&output=embed" data-map-title="Nour Beauty Lounge, Hay Riad"></div>
+      <div class="map reveal" data-r="zoom" data-map="https://www.google.com/maps?q=Hay%20Riad%2C%20Rabat&z=15&output=embed" data-map-title="Nour Beauty Lounge, Hay Riad"></div>
     </div>
   </section>
 </main>
@@ -149,7 +149,7 @@
 </div>
 
 <footer class="footer">
-  <div class="wrap footer-in">
+  <div class="wrap footer-in" data-stagger>
     <a class="brand" href="#top"><svg aria-hidden="true"><use href="#lotus"/></svg><span><em>Nour</em> Beauty Lounge</span></a>
     <p data-i18n="foot.tag">Salon de beauté · Hay Riad, Rabat</p>
     <p>© <span data-year></span> Nour Beauty Lounge</p>
@@ -159,7 +159,7 @@
 
 <a class="wa-float" href="#" data-wa-text="wa.hello" target="_blank" rel="noopener" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
 
-<script src="app.js"></script>
-<script src="../_core/core.js"></script>
+<script src="app.js?v=3"></script>
+<script src="../_core/core.js?v=3"></script>
 </body>
 </html>

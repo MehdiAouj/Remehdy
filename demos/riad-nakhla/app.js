@@ -118,7 +118,7 @@ window.DEMO = {
       var am = ['<li><svg aria-hidden="true"><use href="#bed"/></svg>' + esc(D.t('am.guests').replace('{n}', r.guests)) + '</li>'].concat(r.am.map(function (a) {
         return '<li><svg aria-hidden="true"><use href="#' + AM_ICON[a] + '"/></svg>' + esc(D.t('am.' + a)) + '</li>';
       })).join('');
-      return '<article class="room reveal is-in"><div class="room-img"><img src="' + r.img + '" alt="' + esc(r.n[i]) + '" loading="lazy">' +
+      return '<article class="room"><div class="room-img"><img src="' + r.img + '" alt="' + esc(r.n[i]) + '" loading="lazy">' +
         (r.popular ? '<span class="room-badge">' + esc(D.t('room.popular')) + '</span>' : '') + '</div>' +
         '<div class="room-body"><h3>' + esc(r.n[i]) + '</h3><p class="room-price"><strong>' + price(r.p) + '</strong> ' + esc(D.t('room.night')) + '</p>' +
         '<p>' + esc(r.d[i]) + '</p><ul class="amen">' + am + '</ul>' +
@@ -133,13 +133,15 @@ window.DEMO = {
   function update() {
     var n = nights(), r = room();
     $('sum-calc').textContent = n > 0 ? D.t(n > 1 ? 'f.calcs' : 'f.calc').replace('{n}', n).replace('{p}', price(r.p)) : D.t('f.pick');
-    $('sum-total').textContent = n > 0 ? price(n * r.p) : '';
+    var total = n > 0 ? price(n * r.p) : '';
+    if ($('sum-total').textContent !== total) { $('sum-total').textContent = total; D.bump($('sum-total')); }
     var g = $('b-guests'); Array.prototype.forEach.call(g.options, function (o) { o.disabled = Number(o.value) > r.guests; });
     if (Number(g.value) > r.guests) g.value = String(r.guests);
   }
   var today = iso(new Date());
   dIn.min = today; dIn.value = addDays(today, 14); dOut.value = addDays(today, 17); dOut.min = addDays(dIn.value, 1);
   dIn.addEventListener('change', function () {
+    if (!dIn.value) { update(); return; } // field cleared: keep the old minimum instead of an invalid date
     dOut.min = addDays(dIn.value, 1);
     if (!dOut.value || dOut.value <= dIn.value) dOut.value = addDays(dIn.value, 1);
     update();

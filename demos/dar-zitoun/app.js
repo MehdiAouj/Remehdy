@@ -173,24 +173,33 @@ window.DEMO = {
   var guests = 2, out = document.getElementById('b-guests'), err = document.getElementById('b-error');
   function today() { var d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 10); }
   dateIn.min = today(); dateIn.value = today();
+  // Times already past (plus 30 min to prepare the table) are disabled when booking for today
+  function nowMin() { var n = new Date(new Date().toLocaleString('en-US', { timeZone: 'Africa/Casablanca' })); return n.getHours() * 60 + n.getMinutes(); }
   function renderTimes() {
-    var v = timeSel.value, html = '';
+    var v = timeSel.value, html = '', limit = dateIn.value === today() ? nowMin() + 30 : -1, first = '';
     [['f.lunch', 12 * 60, 14 * 60 + 30], ['f.dinner', 19 * 60, 22 * 60 + 30]].forEach(function (g) {
       html += '<optgroup label="' + esc(D.t(g[0])) + '">';
-      for (var m = g[1]; m <= g[2]; m += 30) html += '<option value="' + m + '">' + hm(m) + '</option>';
+      for (var m = g[1]; m <= g[2]; m += 30) {
+        var off = m < limit; if (!off && !first) first = String(m);
+        html += '<option value="' + m + '"' + (off ? ' disabled' : '') + '>' + hm(m) + '</option>';
+      }
       html += '</optgroup>';
     });
-    timeSel.innerHTML = html; timeSel.value = v || String(20 * 60);
+    timeSel.innerHTML = html;
+    var want = v || String(20 * 60), opt = timeSel.querySelector('option[value="' + want + '"]');
+    timeSel.value = opt && !opt.disabled ? want : first;
   }
+  dateIn.addEventListener('change', renderTimes);
   form.addEventListener('click', function (e) {
     var b = e.target.closest('[data-step]'); if (!b) return;
-    guests = Math.min(20, Math.max(1, guests + Number(b.dataset.step))); out.textContent = guests;
+    guests = Math.min(20, Math.max(1, guests + Number(b.dataset.step))); out.textContent = guests; D.bump(out);
   });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var name = form.name.value.trim();
     if (!name) { err.textContent = D.t('err.name'); form.name.focus(); return; }
     if (!dateIn.value || dateIn.value < today()) { err.textContent = D.t('err.date'); dateIn.focus(); return; }
+    if (!timeSel.value) { err.textContent = D.t('err.date'); dateIn.focus(); return; }
     err.textContent = '';
     var date = new Date(dateIn.value + 'T12:00').toLocaleDateString(D.lang() + '-MA', { weekday: 'long', day: 'numeric', month: 'long' });
     var lines = [D.t('msg.intro'), '',

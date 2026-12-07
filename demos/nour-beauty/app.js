@@ -160,7 +160,7 @@ window.DEMO = {
   function toggle(id) {
     var k = picked.indexOf(id); if (k > -1) picked.splice(k, 1); else picked.push(id);
     document.querySelectorAll('[data-svc="' + id + '"]').forEach(function (b) { b.setAttribute('aria-pressed', k < 0); });
-    renderPicked(); renderSlots();
+    renderPicked(); renderSlots(); D.bump($('total'));
   }
   $('svc-panel').addEventListener('click', function (e) { var b = e.target.closest('[data-svc]'); if (b) toggle(b.dataset.svc); });
   $('chips').addEventListener('click', function (e) { var b = e.target.closest('[data-chip]'); if (b) toggle(b.dataset.chip); });

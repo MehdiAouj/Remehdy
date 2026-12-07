@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;600&display=swap">
 <link rel="preload" as="image" href="img/patio.jpg">
-<link rel="stylesheet" href="../_core/core.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../_core/core.css?v=3">
+<link rel="stylesheet" href="style.css?v=3">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BedAndBreakfast","name":"Riad Nakhla","priceRange":"MAD 650-1500","address":{"@type":"PostalAddress","streetAddress":"Médina, près de la Kasbah des Oudayas","addressLocality":"Rabat","addressCountry":"MA"},"checkinTime":"14:00","checkoutTime":"12:00"}</script>
 </head>
 <body>
@@ -55,10 +55,10 @@
 
 <main id="main">
   <section class="hero" id="top">
-    <img class="hero-bg" src="img/patio.jpg" width="562" height="330" alt="" fetchpriority="high">
-    <div class="wrap hero-in">
+    <img class="hero-bg" data-parallax=".25" src="img/patio.jpg" width="562" height="330" alt="" fetchpriority="high">
+    <div class="wrap hero-in intro">
       <p class="eyebrow" data-i18n="hero.eyebrow">Maison d’hôtes · Médina de Rabat</p>
-      <h1 class="hero-title">Riad Nakhla</h1>
+      <h1 class="hero-title" data-split="chars">Riad Nakhla</h1>
       <p class="hero-sub" data-i18n="hero.sub">Un patio, une fontaine et cinq chambres, à deux pas de la Kasbah des Oudayas et de l’océan.</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#reserver"><svg aria-hidden="true"><use href="#cal"/></svg><span data-i18n="cta.book">Vérifier mes dates</span></a>
@@ -69,7 +69,7 @@
   </section>
 
   <section class="perks-bar">
-    <div class="wrap perks">
+    <div class="wrap perks" data-stagger>
       <div><svg aria-hidden="true"><use href="#cup"/></svg><span data-i18n="perk.1">Petit-déjeuner inclus</span></div>
       <div><svg aria-hidden="true"><use href="#sun"/></svg><span data-i18n="perk.2">Terrasse vue océan</span></div>
       <div><svg aria-hidden="true"><use href="#pin"/></svg><span data-i18n="perk.3">5 min des Oudayas</span></div>
@@ -84,19 +84,19 @@
         <h2 class="h2" data-i18n="rooms.title">Dormir au cœur de la médina</h2>
         <p class="lead" data-i18n="rooms.lead">Tarifs par nuit pour deux personnes, petit-déjeuner marocain sur la terrasse inclus.</p>
       </div>
-      <div class="rooms" id="rooms"></div>
+      <div class="rooms" id="rooms" data-stagger></div>
     </div>
   </section>
 
   <section class="section book" id="reserver">
     <div class="wrap book-in">
-      <div class="reveal">
+      <div class="reveal" data-r="start">
         <p class="eyebrow" data-i18n="book.eyebrow">Réservation directe</p>
         <h2 class="h2" data-i18n="book.title">Vos dates, votre total, en un instant</h2>
         <p class="lead" data-i18n="book.lead">Choisissez la chambre et les dates : le total se calcule tout seul. Envoyez la demande sur WhatsApp, nous confirmons la disponibilité dans l’heure.</p>
         <p class="save" data-i18n="book.save">Chaque réservation directe, c’est 15 à 20 % de commission de plateforme en moins, et le meilleur prix pour vous.</p>
       </div>
-      <form class="book-form reveal" id="book-form" novalidate>
+      <form class="book-form reveal" data-r="end" id="book-form" novalidate>
         <div class="field"><label for="b-room" data-i18n="f.room">Chambre</label><select id="b-room"></select></div>
         <div class="dates">
           <div class="field"><label for="b-in" data-i18n="f.in">Arrivée</label><input id="b-in" type="date" required></div>
@@ -122,7 +122,7 @@
         <p class="eyebrow" data-i18n="gal.eyebrow">Galerie</p>
         <h2 class="h2" data-i18n="gal.title">Entrez dans le riad</h2>
       </div>
-      <div class="gallery">
+      <div class="gallery" data-stagger="zoom">
         <a class="g g-big" href="img/patio.jpg" data-lightbox><img src="img/patio.jpg" loading="lazy" width="562" height="330" alt="Le patio, sa fontaine et ses palmiers" data-i18n-attr="alt:alt.patio"></a>
         <a class="g" href="img/vue.jpg" data-lightbox><img src="img/vue.jpg" loading="lazy" width="384" height="250" alt="Vue sur la Kasbah des Oudayas au coucher du soleil" data-i18n-attr="alt:alt.vue"></a>
         <a class="g" href="img/suite.jpg" data-lightbox><img src="img/suite.jpg" loading="lazy" width="208" height="186" alt="La Suite Oudaya" data-i18n-attr="alt:alt.suite"></a>
@@ -138,7 +138,7 @@
       <div class="reveal">
         <p class="eyebrow" data-i18n="info.eyebrow">Nous trouver</p>
         <h2 class="h2" data-i18n="info.title">Dans la médina, près des Oudayas</h2>
-        <dl class="info-list">
+        <dl class="info-list" data-stagger>
           <div><dt><svg aria-hidden="true"><use href="#pin"/></svg><span data-i18n="info.addr">Adresse</span></dt><dd data-i18n="info.addrv">Médina de Rabat, à 5 min à pied de la Kasbah des Oudayas</dd></div>
           <div><dt><svg aria-hidden="true"><use href="#clock"/></svg><span data-i18n="info.times">Arrivée / départ</span></dt><dd data-i18n="info.timesv">Arrivée dès 14h00 · départ avant 12h00</dd></div>
           <div><dt><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</dt><dd><a href="#" data-wa-text="wa.hello" target="_blank" rel="noopener" dir="ltr">+212 7 52 05 02 64</a></dd></div>
@@ -146,13 +146,13 @@
         <p class="muted-s" data-i18n="info.access">La médina est piétonne : nous venons vous chercher avec vos bagages au parking de Bab El Bahr.</p>
         <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=Kasbah%20des%20Oudayas%2C%20Rabat" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pin"/></svg><span data-i18n="info.route">Itinéraire Google Maps</span></a>
       </div>
-      <div class="map reveal" data-map="https://www.google.com/maps?q=Kasbah%20des%20Oudayas%2C%20Rabat&z=16&output=embed" data-map-title="Riad Nakhla, médina de Rabat"></div>
+      <div class="map reveal" data-r="zoom" data-map="https://www.google.com/maps?q=Kasbah%20des%20Oudayas%2C%20Rabat&z=16&output=embed" data-map-title="Riad Nakhla, médina de Rabat"></div>
     </div>
   </section>
 </main>
 
 <footer class="footer">
-  <div class="wrap footer-in">
+  <div class="wrap footer-in" data-stagger>
     <a class="brand" href="#top"><svg aria-hidden="true"><use href="#palm"/></svg>Riad Nakhla</a>
     <p data-i18n="foot.tag">Maison d’hôtes · Médina de Rabat</p>
     <p>© <span data-year></span> Riad Nakhla</p>
@@ -162,7 +162,7 @@
 
 <a class="wa-float" href="#" data-wa-text="wa.hello" target="_blank" rel="noopener" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
 
-<script src="app.js"></script>
-<script src="../_core/core.js"></script>
+<script src="app.js?v=3"></script>
+<script src="../_core/core.js?v=3"></script>
 </body>
 </html>

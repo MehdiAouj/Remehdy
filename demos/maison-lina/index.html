@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;600&display=swap">
 <link rel="preload" as="image" href="img/emeraude.jpg">
-<link rel="stylesheet" href="../_core/core.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../_core/core.css?v=3">
+<link rel="stylesheet" href="style.css?v=3">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ClothingStore","name":"Maison Lina","priceRange":"MAD 1200-6900","address":{"@type":"PostalAddress","streetAddress":"Rue Oued Ziz","addressLocality":"Agdal, Rabat","addressCountry":"MA"},"openingHours":"Mo-Sa 10:30-20:30"}</script>
 </head>
 <body>
@@ -51,10 +51,10 @@
 <main id="main">
   <section class="hero" id="top">
     <div class="wrap hero-in">
-      <div class="hero-text">
+      <div class="hero-text intro">
         <svg class="hero-star" aria-hidden="true"><use href="#star"/></svg>
         <p class="eyebrow" data-i18n="hero.eyebrow">Caftans & takchitas · Agdal, Rabat</p>
-        <h1 class="hero-title" data-i18n="hero.title">Notre collection de caftans</h1>
+        <h1 class="hero-title" data-split="words" data-i18n="hero.title">Notre collection de caftans</h1>
         <div class="divider" aria-hidden="true"><span></span></div>
         <p class="hero-sub" data-i18n="hero.sub">Velours, crêpe et broderie main, du prêt-à-porter au sur mesure. Choisissez votre modèle et votre taille, nous vous répondons sur WhatsApp.</p>
         <div class="hero-cta">
@@ -63,9 +63,9 @@
         </div>
       </div>
       <div class="hero-trio" aria-hidden="true">
-        <img src="img/zellige.jpg" width="136" height="180" alt="">
-        <img src="img/emeraude.jpg" width="264" height="346" alt="" fetchpriority="high">
-        <img src="img/bordeaux.jpg" width="120" height="180" alt="">
+        <img src="img/zellige.jpg" width="136" height="180" alt="" data-parallax=".07">
+        <img src="img/emeraude.jpg" width="264" height="346" alt="" fetchpriority="high" data-parallax="-.04">
+        <img src="img/bordeaux.jpg" width="120" height="180" alt="" data-parallax=".1">
       </div>
     </div>
   </section>
@@ -87,11 +87,11 @@
 
   <section class="section custom" id="sur-mesure">
     <div class="wrap custom-in">
-      <figure class="custom-img reveal"><img src="img/velours.jpg" width="560" height="236" loading="lazy" alt="Velours vert brodé de fil d’or" data-i18n-attr="alt:alt.velours"></figure>
-      <div class="reveal">
+      <figure class="custom-img reveal" data-r="img"><img src="img/velours.jpg" width="560" height="236" loading="lazy" alt="Velours vert brodé de fil d’or" data-i18n-attr="alt:alt.velours"></figure>
+      <div class="reveal" data-r="end">
         <p class="eyebrow" data-i18n="cus.eyebrow">Sur mesure</p>
         <h2 class="h2" data-i18n="cus.title">Votre caftan, à vos mesures</h2>
-        <ol class="steps">
+        <ol class="steps" data-stagger>
           <li data-i18n="cus.s1">Essayage et prise de mesures à la boutique (30 min)</li>
           <li data-i18n="cus.s2">Choix du tissu, de la couleur et de la broderie</li>
           <li data-i18n="cus.s3">Livraison en 3 à 5 semaines, retouches comprises</li>
@@ -107,7 +107,7 @@
         <p class="eyebrow" data-i18n="shop.eyebrow">La boutique</p>
         <h2 class="h2" data-i18n="shop.title">Venez essayer</h2>
       </div>
-      <div class="gallery">
+      <div class="gallery" data-stagger="zoom">
         <a class="g g-tall" href="img/boutique.jpg" data-lightbox><img src="img/boutique.jpg" loading="lazy" width="320" height="470" alt="La boutique, sous une arche et une lanterne" data-i18n-attr="alt:alt.boutique"></a>
         <a class="g g-wide" href="img/rack.jpg" data-lightbox><img src="img/rack.jpg" loading="lazy" width="579" height="330" alt="Caftans brodés sur portant doré" data-i18n-attr="alt:alt.rack"></a>
         <a class="g" href="img/bijoux.jpg" data-lightbox><img src="img/bijoux.jpg" loading="lazy" width="360" height="290" alt="Bracelet et boucles d’oreilles en émeraude" data-i18n-attr="alt:alt.bijoux"></a>
@@ -121,14 +121,14 @@
       <div class="reveal">
         <p class="eyebrow" data-i18n="info.eyebrow">Nous trouver</p>
         <h2 class="h2" data-i18n="info.title">Au cœur d’Agdal</h2>
-        <dl class="info-list">
+        <dl class="info-list" data-stagger>
           <div><dt><svg aria-hidden="true"><use href="#pin"/></svg><span data-i18n="info.addr">Adresse</span></dt><dd data-i18n="info.addrv">Rue Oued Ziz, Agdal, Rabat</dd></div>
           <div><dt><svg aria-hidden="true"><use href="#clock"/></svg><span data-i18n="info.hours">Horaires</span></dt><dd data-i18n="info.h1">Lundi – samedi · 10h30 – 20h30</dd></div>
           <div><dt><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</dt><dd><a href="#" data-wa-text="wa.hello" target="_blank" rel="noopener" dir="ltr">+212 7 52 05 02 64</a></dd></div>
         </dl>
         <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=Agdal%2C%20Rabat" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pin"/></svg><span data-i18n="info.route">Itinéraire Google Maps</span></a>
       </div>
-      <div class="map reveal" data-map="https://www.google.com/maps?q=Agdal%2C%20Rabat&z=15&output=embed" data-map-title="Maison Lina, Agdal"></div>
+      <div class="map reveal" data-r="zoom" data-map="https://www.google.com/maps?q=Agdal%2C%20Rabat&z=15&output=embed" data-map-title="Maison Lina, Agdal"></div>
     </div>
   </section>
 </main>
@@ -153,7 +153,7 @@
 </dialog>
 
 <footer class="footer">
-  <div class="wrap footer-in">
+  <div class="wrap footer-in" data-stagger>
     <a class="brand" href="#top"><svg aria-hidden="true"><use href="#star"/></svg>Maison Lina</a>
     <p data-i18n="foot.tag">Caftans & takchitas · Agdal, Rabat</p>
     <p>© <span data-year></span> Maison Lina</p>
@@ -163,7 +163,7 @@
 
 <a class="wa-float" href="#" data-wa-text="wa.hello" target="_blank" rel="noopener" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
 
-<script src="app.js"></script>
-<script src="../_core/core.js"></script>
+<script src="app.js?v=3"></script>
+<script src="../_core/core.js?v=3"></script>
 </body>
 </html>
