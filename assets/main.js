@@ -111,12 +111,9 @@
       'work.demo5': 'View the fashion boutique site',
       'work.alt4': 'Riad website preview',
       'work.alt5': 'Fashion boutique website preview',
-      'work.prev': 'Previous project',
-      'work.next': 'Next project',
       'reel.label': 'Showreel',
       'reel.pause': 'Pause the showreel',
       'reel.play': 'Play the showreel',
-      'cursor.drag': 'Drag',
       'marquee': 'Websites|WhatsApp chatbots|Google Maps|Instagram|Rabat|Salé|Témara|Casablanca',
 
       'pk.eyebrow': 'Packages',
@@ -259,20 +256,23 @@
       'about.s2': 'in sales & customer service',
       'about.s2n': '6 yrs',
       'about.s1': 'websites built',
-      'about.s1n': '25+',
+      'about.s1n': '100+',
       'work.client': 'Client project',
       'work.demo0': 'Visit the Dnieper Fire & Safety website',
       'work.w0d': 'Company website · Services & quote requests',
       'work.w0t': 'Fire & safety company',
       'work.case': 'Case study',
+      'work.preview': 'Preview',
       'about.eyebrow': 'Who you’ll work with',
-      'about.title': 'I’m Mehdi. I build every site myself.',
-      'about.p1': 'I’m a web developer from Rabat, with a diploma in web development and more than 25 websites built since 2018. When you work with Remehdy, you talk to me directly, from the first WhatsApp message to launch day.',
+      'about.title': 'I’m Mehdi. I build <em>every site myself.</em>',
+      'about.p1': 'I’m a web developer from Rabat, with a diploma in web development and more than 100 websites built since 2018. When you work with Remehdy, you talk to me directly, from the first WhatsApp message to launch day.',
       'about.p2': 'I’ve also spent six years in sales and customer service, in Morocco and in the UAE. So I don’t just make pretty pages: I build sites that answer your customers’ questions and turn visits into messages.',
       'about.pt1': 'One person from start to finish, no middlemen',
       'about.pt2': 'Fast sites, designed for the phone first',
       'about.pt3': 'Changes handled directly on WhatsApp',
       'about.role': 'Founder, Remehdy · Rabat',
+      'about.badge': 'Web developer · Rabat · Since 2018 ·',
+      'about.file': 'Your site',
 
       'wa.general': 'Hello Remehdy! I’d like a website for my business.',
       'wa.pkg': 'Hi Remehdy, I’m interested in the {pkg} package ({billing}).',
@@ -349,12 +349,9 @@
       'work.demo5': 'Voir le site de la boutique de mode',
       'work.alt4': 'Aperçu du site d’un riad',
       'work.alt5': 'Aperçu du site d’une boutique de mode',
-      'work.prev': 'Projet précédent',
-      'work.next': 'Projet suivant',
       'reel.label': 'Aperçu des projets',
       'reel.pause': 'Mettre l’aperçu en pause',
       'reel.play': 'Lire l’aperçu',
-      'cursor.drag': 'Glisser',
       'marquee': 'Sites web|Chatbots WhatsApp|Google Maps|Instagram|Rabat|Salé|Témara|Casablanca',
 
       'pk.eyebrow': 'Offres',
@@ -497,20 +494,23 @@
       'about.s2': 'de vente et de service client',
       'about.s2n': '6 ans',
       'about.s1': 'sites réalisés',
-      'about.s1n': '25+',
+      'about.s1n': '100+',
       'work.client': 'Projet client',
       'work.demo0': 'Voir le site de Dnieper Fire & Safety',
       'work.w0d': 'Site d’entreprise · Services et demandes de devis',
       'work.w0t': 'Sécurité incendie',
       'work.case': 'Étude de cas',
+      'work.preview': 'Aperçu',
       'about.eyebrow': 'Avec qui vous travaillez',
-      'about.title': 'Moi, c’est Mehdi. Je construis chaque site moi-même.',
-      'about.p1': 'Je suis développeur web à Rabat, diplômé en développement web, avec plus de 25 sites réalisés depuis 2018. Avec Remehdy, vous parlez directement avec moi, du premier message WhatsApp jusqu’à la mise en ligne.',
+      'about.title': 'Moi, c’est Mehdi. Je construis <em>chaque site moi-même.</em>',
+      'about.p1': 'Je suis développeur web à Rabat, diplômé en développement web, avec plus de 100 sites réalisés depuis 2018. Avec Remehdy, vous parlez directement avec moi, du premier message WhatsApp jusqu’à la mise en ligne.',
       'about.p2': 'J’ai aussi passé six ans dans la vente et le service client, au Maroc et aux Émirats. Je ne fais donc pas que de jolies pages : je construis des sites qui répondent aux questions de vos clients et transforment les visites en messages.',
       'about.pt1': 'Un seul interlocuteur du début à la fin',
       'about.pt2': 'Des sites rapides, pensés d’abord pour le téléphone',
       'about.pt3': 'Vos modifications gérées directement sur WhatsApp',
       'about.role': 'Fondateur de Remehdy · Rabat',
+      'about.badge': 'Développeur web · Rabat · Depuis 2018 ·',
+      'about.file': 'Votre site',
 
       'wa.general': 'Bonjour Remehdy ! J’aimerais un site web pour mon commerce.',
       'wa.pkg': 'Bonjour Remehdy, l’offre {pkg} m’intéresse ({billing}).',
@@ -587,12 +587,9 @@
       'work.demo5': 'شاهد موقع بوتيك الأزياء',
       'work.alt4': 'معاينة موقع رياض',
       'work.alt5': 'معاينة موقع بوتيك أزياء',
-      'work.prev': 'المشروع السابق',
-      'work.next': 'المشروع التالي',
       'reel.label': 'عرض الأعمال',
       'reel.pause': 'إيقاف العرض مؤقتاً',
       'reel.play': 'تشغيل العرض',
-      'cursor.drag': 'اسحب',
       'marquee': 'مواقع إلكترونية|روبوتات واتساب|خرائط جوجل|إنستغرام|الرباط|سلا|تمارة|الدار البيضاء',
 
       'pk.eyebrow': 'الباقات',
@@ -735,21 +732,24 @@
       'about.s3n': '3',
       'about.s2': 'في المبيعات وخدمة العملاء',
       'about.s2n': '6 سنوات',
-      'about.s1': 'موقعاً منجزاً',
-      'about.s1n': '+25',
+      'about.s1': 'موقع منجز',
+      'about.s1n': '+100',
       'work.client': 'مشروع لعميل',
       'work.demo0': 'زيارة موقع Dnieper Fire & Safety',
       'work.w0d': 'موقع شركة · الخدمات وطلبات عروض الأسعار',
       'work.w0t': 'شركة سلامة من الحرائق',
       'work.case': 'دراسة الحالة',
+      'work.preview': 'معاينة',
       'about.eyebrow': 'مع من ستعمل',
-      'about.title': 'أنا مهدي، وأبني كل موقع بنفسي.',
-      'about.p1': 'أنا مطوّر مواقع من الرباط، حاصل على دبلوم في تطوير الويب، وأنجزت أكثر من 25 موقعاً منذ 2018. مع Remehdy تتواصل معي مباشرة، من أول رسالة على واتساب حتى يوم الإطلاق.',
+      'about.title': 'أنا مهدي، و<em>أبني كل موقع بنفسي.</em>',
+      'about.p1': 'أنا مطوّر مواقع من الرباط، حاصل على دبلوم في تطوير الويب، وأنجزت أكثر من 100 موقع منذ 2018. مع Remehdy تتواصل معي مباشرة، من أول رسالة على واتساب حتى يوم الإطلاق.',
       'about.p2': 'قضيت أيضاً ست سنوات في المبيعات وخدمة العملاء، في المغرب والإمارات. لذلك لا أصنع صفحات جميلة فقط، بل مواقع تجيب عن أسئلة زبائنك وتحوّل الزيارات إلى رسائل.',
       'about.pt1': 'شخص واحد من البداية إلى النهاية، بلا وسطاء',
       'about.pt2': 'مواقع سريعة، مصممة أولاً للهاتف',
       'about.pt3': 'تعديلاتك تُنجز مباشرة عبر واتساب',
       'about.role': 'مؤسس Remehdy · الرباط',
+      'about.badge': 'مطوّر مواقع · الرباط · منذ 2018 ·',
+      'about.file': 'موقعك',
 
       'wa.general': 'مرحباً Remehdy! أريد موقعاً إلكترونياً لمحلّي.',
       'wa.pkg': 'مرحباً Remehdy، أنا مهتم بباقة {pkg} ({billing}).',
@@ -1349,31 +1349,168 @@
     }
   }
 
-  /* ---------- Work cards: the phone scrolls through the real site on hover ---------- */
-  if (motionOK && finePointer) {
-    $all('.shot-phone img[data-full]').forEach(function (img) {
-      var card = img.closest('.project');
-      var screen = img.parentNode;
-      if (!card) return;
-      var go = function () {
-        if (!card.matches(':hover')) return;
-        var dist = img.offsetHeight - screen.clientHeight;
+  /* ---------- Work list on desktop: the row under the cursor plays in the side phone ---------- */
+  var stage = document.querySelector('.work-stage');
+  if (stage && window.matchMedia('(min-width: 900px)').matches) {
+    var stageImg = stage.querySelector('.work-stage-img');
+    var stagePhone = stage.querySelector('.work-stage-phone');
+    var stageNum = stage.querySelector('.work-stage-num');
+    var stageName = stage.querySelector('.work-stage-name');
+    var stageRows = $all('.work-row[data-preview]');
+    var current = null, stageTimer, swapTimer;
+    var playStage = function () {
+      stageImg.classList.add('is-loaded');
+      if (!motionOK) return;
+      clearTimeout(stageTimer);
+      stageTimer = setTimeout(function () {
+        var dist = stageImg.offsetHeight - stagePhone.clientHeight + 12;
         if (dist <= 0) return;
-        img.style.transition = 'transform ' + Math.max(4, Math.min(12, dist / 200)).toFixed(1) + 's cubic-bezier(.45,0,.55,1)';
-        img.style.transform = 'translateY(' + (-dist) + 'px)';
+        stageImg.style.transition = 'opacity .35s, transform ' + Math.max(6, Math.min(16, dist / 200)).toFixed(1) + 's cubic-bezier(.45,0,.55,1)';
+        stageImg.style.transform = 'translateY(' + (-dist) + 'px)';
+      }, 450);
+    };
+    var setCurrent = function (row) {
+      if (row === current) return;
+      if (current) current.classList.remove('is-current');
+      current = row; row.classList.add('is-current');
+      var i = stageRows.indexOf(row);
+      stageNum.textContent = pad(i + 1);
+      stageName.textContent = row.querySelector('h3').textContent;
+      clearTimeout(stageTimer); clearTimeout(swapTimer);
+      stageImg.classList.remove('is-loaded');
+      swapTimer = setTimeout(function () {
+        if (current !== row) return;
+        stageImg.style.transition = 'opacity .35s'; stageImg.style.transform = '';
+        var src = row.getAttribute('data-preview');
+        if (stageImg.getAttribute('src') === src && stageImg.complete) { playStage(); return; }
+        stageImg.onload = function () { if (current === row) playStage(); };
+        stageImg.src = src;
+      }, 220);
+    };
+    stageRows.forEach(function (row) {
+      row.addEventListener('pointerenter', function () { setCurrent(row); });
+      row.addEventListener('focusin', function () { setCurrent(row); });
+    });
+    // Start on the first project once the section comes into view
+    if ('IntersectionObserver' in window) {
+      var stageIO = new IntersectionObserver(function (es) {
+        if (es[0].isIntersecting) { stageIO.disconnect(); if (!current) setCurrent(stageRows[0]); }
+      }, { rootMargin: '0px 0px -25% 0px' });
+      stageIO.observe(stage);
+    } else setCurrent(stageRows[0]);
+  }
+
+  /* ---------- Work list on phones: + opens a row to show the site scrolling in a phone ---------- */
+  var workRows = $all('.work-row[data-preview]');
+  if (workRows.length) {
+    var playThumb = function (row) {
+      var img = row.querySelector('.work-thumb');
+      var phone = row.querySelector('.work-phone');
+      if (!img || !phone) return;
+      img.style.transition = 'opacity .5s'; img.style.transform = '';
+      var start = function () {
+        img.classList.add('is-loaded');
+        if (!motionOK) return;
+        setTimeout(function () {
+          if (!row.classList.contains('is-open')) return;
+          var dist = img.offsetHeight - phone.clientHeight + 10;
+          if (dist <= 0) return;
+          img.style.transition = 'opacity .5s, transform ' + Math.max(5, Math.min(14, dist / 160)).toFixed(1) + 's cubic-bezier(.45,0,.55,1)';
+          img.style.transform = 'translateY(' + (-dist) + 'px)';
+        }, 650);
       };
-      card.addEventListener('pointerenter', function () {
-        if (img.getAttribute('data-swapped')) { go(); return; }
-        img.setAttribute('data-swapped', '1');
-        var full = new Image();
-        full.onload = function () { img.removeAttribute('height'); img.src = full.src; requestAnimationFrame(go); };
-        full.src = img.getAttribute('data-full');
-      });
-      card.addEventListener('pointerleave', function () {
-        img.style.transition = 'transform .9s cubic-bezier(.2,.7,.2,1)';
-        img.style.transform = '';
+      if (!img.getAttribute('src')) {
+        img.addEventListener('load', start, { once: true });
+        img.src = row.getAttribute('data-preview');
+      } else if (img.complete) start();
+    };
+    var setOpen = function (row, open) {
+      row.classList.toggle('is-open', open);
+      var btn = row.querySelector('.work-toggle');
+      if (btn) btn.setAttribute('aria-expanded', String(open));
+      if (open) playThumb(row);
+    };
+    workRows.forEach(function (row) {
+      var btn = row.querySelector('.work-toggle');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        var open = !row.classList.contains('is-open');
+        workRows.forEach(function (r) { if (r !== row && r.classList.contains('is-open')) setOpen(r, false); });
+        setOpen(row, open);
       });
     });
+    // Phones: the first project starts open so people see that rows open.
+    // Its screenshot loads only once the list comes into view.
+    if (window.matchMedia('(max-width: 899px)').matches) {
+      var first = workRows[0];
+      first.classList.add('is-open');
+      first.querySelector('.work-toggle').setAttribute('aria-expanded', 'true');
+      if ('IntersectionObserver' in window) {
+        var firstIO = new IntersectionObserver(function (es) {
+          if (es[0].isIntersecting) { firstIO.disconnect(); if (first.classList.contains('is-open')) playThumb(first); }
+        }, { rootMargin: '0px 0px -20% 0px' });
+        firstIO.observe(first);
+      } else playThumb(first);
+    }
+  }
+
+  /* ---------- About: tile light, typed code, counting numbers ---------- */
+  var about = document.getElementById('about');
+  if (about) {
+    // Light that follows the mouse across each tile
+    if (finePointer) {
+      $all('#about .tile').forEach(function (tile) {
+        tile.addEventListener('pointermove', function (e) {
+          var r = tile.getBoundingClientRect();
+          tile.style.setProperty('--sx', Math.round(e.clientX - r.left) + 'px');
+          tile.style.setProperty('--sy', Math.round(e.clientY - r.top) + 'px');
+        });
+      });
+    }
+
+    // Code types itself out, line after line
+    var codeTile = about.querySelector('.tile--code');
+    if (codeTile && motionOK && 'IntersectionObserver' in window) {
+      var delay = .2;
+      $all('#about .code .ln').forEach(function (ln) {
+        var n = Math.max(1, ln.textContent.length);
+        var dur = Math.min(1.4, n * .032);
+        ln.style.setProperty('--n', n);
+        ln.style.setProperty('--t', dur.toFixed(2) + 's');
+        ln.style.setProperty('--d', delay.toFixed(2) + 's');
+        delay += dur + .12;
+      });
+      var codeIO = new IntersectionObserver(function (es) {
+        if (es[0].isIntersecting) { codeIO.disconnect(); codeTile.classList.add('is-typing'); }
+      }, { threshold: .4 });
+      codeIO.observe(codeTile);
+    }
+
+    // Numbers count up the first time they are seen
+    var counted = false;
+    var countUp = function () {
+      if (counted) return; counted = true;
+      $all('#about [data-count]').forEach(function (dt) {
+        var text = dt.textContent, m = text.match(/\d+/);
+        if (!m || !motionOK) return;
+        var to = parseInt(m[0], 10), t0 = null;
+        var step = function (t) {
+          if (t0 === null) t0 = t;
+          var k = Math.min(1, (t - t0) / 1400), e = 1 - Math.pow(1 - k, 3);
+          dt.textContent = text.replace(m[0], String(Math.round(to * e)));
+          if (k < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      });
+    };
+    var stats = about.querySelector('.tile--stats');
+    if (stats && 'IntersectionObserver' in window) {
+      var statsIO = new IntersectionObserver(function (es) {
+        if (es[0].isIntersecting) { statsIO.disconnect(); countUp(); }
+      }, { threshold: .5 });
+      statsIO.observe(stats);
+    }
+
   }
 
   /* ---------- Marquee ---------- */
@@ -1442,109 +1579,6 @@
     loopPhotos.then(buildPhotos);
   }
 
-  /* ---------- Portfolio carousel ---------- */
-  var carousel = document.querySelector('[data-carousel]');
-  var updateCarousel = function () {};
-
-  if (carousel) {
-    var track = carousel.querySelector('.carousel-track');
-    var cSlides = Array.prototype.slice.call(track.querySelectorAll('.slide'));
-    var cNow = carousel.querySelector('[data-carousel-now]');
-    var cBar = carousel.querySelector('[data-carousel-bar]');
-    var cPrev = carousel.querySelector('[data-carousel-prev]');
-    var cNext = carousel.querySelector('[data-carousel-next]');
-    var cActive = -1;
-    var cTotal = carousel.querySelector('[data-carousel-total]');
-    if (cTotal) cTotal.textContent = pad(cSlides.length);
-
-    track.querySelectorAll('img, a').forEach(function (el) { el.setAttribute('draggable', 'false'); });
-
-    updateCarousel = function () {
-      var tr = track.getBoundingClientRect();
-      var mid = tr.left + tr.width / 2;
-      var best = 0, bestD = Infinity;
-      cSlides.forEach(function (s, i) {
-        var r = s.getBoundingClientRect();
-        var d = (r.left + r.width / 2 - mid) / r.width;
-        var ad = Math.min(1, Math.abs(d));
-        s.style.setProperty('--p', ad.toFixed(3));
-        s.style.setProperty('--dx', Math.max(-1, Math.min(1, d)).toFixed(3));
-        if (Math.abs(d) < bestD) { bestD = Math.abs(d); best = i; }
-      });
-      if (best !== cActive) {
-        cActive = best;
-        cSlides.forEach(function (s, i) { s.classList.toggle('is-active', i === best); });
-        cNow.textContent = pad(best + 1);
-        cBar.style.setProperty('--prog', ((best + 1) / cSlides.length).toFixed(3));
-        cPrev.disabled = best === 0;
-        cNext.disabled = best === cSlides.length - 1;
-      }
-    };
-
-    // Where the carousel is heading, so quick repeated clicks on the arrows add up
-    var cTarget = 0, cSettle;
-    var goSlide = function (i) {
-      i = Math.max(0, Math.min(cSlides.length - 1, i));
-      cTarget = i;
-      var tr = track.getBoundingClientRect();
-      var r = cSlides[i].getBoundingClientRect();
-      track.scrollBy({ left: (r.left + r.width / 2) - (tr.left + tr.width / 2), behavior: motionOK ? 'smooth' : 'auto' });
-    };
-
-    var cTick = false;
-    track.addEventListener('scroll', function () {
-      if (!cTick) { cTick = true; requestAnimationFrame(function () { updateCarousel(); cTick = false; }); }
-      // Once scrolling settles (swipe, drag, wheel), the centred card is the new target
-      clearTimeout(cSettle);
-      cSettle = setTimeout(function () { cTarget = cActive; }, 180);
-    }, { passive: true });
-    window.addEventListener('resize', updateCarousel);
-    cPrev.addEventListener('click', function () { goSlide(cTarget - 1); });
-    cNext.addEventListener('click', function () { goSlide(cTarget + 1); });
-
-    // Clicking a side card brings it to the centre instead of following its link
-    cSlides.forEach(function (s, i) {
-      s.addEventListener('click', function (e) {
-        if (i !== cActive) { e.preventDefault(); goSlide(i); }
-      });
-    });
-
-    // Mouse drag (touch already scrolls natively)
-    var drag = null, justDragged = false;
-    track.addEventListener('pointerdown', function (e) {
-      if (e.pointerType !== 'mouse' || e.button !== 0) return;
-      drag = { x: e.clientX, left: track.scrollLeft, moved: false, id: e.pointerId };
-    });
-    track.addEventListener('pointermove', function (e) {
-      if (!drag) return;
-      var dx = e.clientX - drag.x;
-      if (!drag.moved && Math.abs(dx) > 5) {
-        drag.moved = true;
-        track.classList.add('is-dragging');
-        try { track.setPointerCapture(drag.id); } catch (err) {}
-      }
-      if (drag.moved) track.scrollLeft = drag.left - dx;
-    });
-    var endDrag = function () {
-      if (!drag) return;
-      if (drag.moved) {
-        justDragged = true;
-        setTimeout(function () { justDragged = false; }, 50);
-        track.classList.remove('is-dragging');
-        goSlide(cActive);
-      }
-      drag = null;
-    };
-    track.addEventListener('pointerup', endDrag);
-    track.addEventListener('pointercancel', endDrag);
-    track.addEventListener('click', function (e) {
-      if (justDragged) { e.preventDefault(); e.stopPropagation(); }
-    }, true);
-
-    // Start centred on the first project
-    requestAnimationFrame(function () { track.scrollLeft = 0; goSlide(0); updateCarousel(); });
-  }
-
   /* ---------- Custom cursor + magnetic buttons (mouse only) ---------- */
   var cursorLabel = null;
   if (motionOK && finePointer) {
@@ -1574,12 +1608,10 @@
     })();
     document.addEventListener('pointerover', function (e) {
       var el = e.target;
-      var overTrack = !!(el.closest && el.closest('.carousel-track'));
-      cursor.classList.toggle('is-drag', overTrack);
-      cursor.classList.toggle('is-hover', !overTrack && !!(el.closest && el.closest('a, button, [role="button"], input, select, textarea, label')));
+      cursor.classList.toggle('is-hover', !!(el.closest && el.closest('a, button, [role="button"], input, select, textarea, label')));
     });
 
-    $all('.btn-primary, .btn-lg, .carousel-btn, .reel-toggle, .theme-toggle').forEach(function (el) {
+    $all('.btn-primary, .btn-lg, .reel-toggle, .theme-toggle').forEach(function (el) {
       var base = getComputedStyle(el).transitionProperty === 'all' ? '' : getComputedStyle(el).transition;
       el.style.transition = (base ? base + ', ' : '') + 'translate .35s cubic-bezier(.2,.7,.2,1)';
       el.addEventListener('pointermove', function (e) {
@@ -1924,9 +1956,6 @@
   function renderLuxe() {
     renderReel();
     renderMarquee();
-    if (cursorLabel) cursorLabel.textContent = t('cursor.drag');
-    cActive = -1;
-    if (carousel) requestAnimationFrame(function () { goSlide(0); updateCarousel(); });
   }
 
   // Prices count up when switching to "Pay once"
