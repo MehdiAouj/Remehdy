@@ -103,7 +103,7 @@
   };
 
   var $all = function (sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); };
-  function lang() { return COMMON[d.lang] ? d.lang : 'fr'; }
+  function lang() { return COMMON[d.lang] ? d.lang : 'en'; }
   function t(key) {
     var L = lang(), page = (C.i18n && C.i18n[L]) || {}, pageEn = (C.i18n && C.i18n.en) || {};
     if (key.indexOf('p.') === 0) { var k = key.slice(2); return page[k] || pageEn[k] || ''; }
@@ -140,7 +140,7 @@
   function renderTheme() {
     var dark = d.getAttribute('data-theme') === 'dark';
     var meta = document.getElementById('meta-theme');
-    if (meta) meta.setAttribute('content', dark ? '#14132A' : '#F1EADD');
+    if (meta) meta.setAttribute('content', dark ? '#1E1D3D' : '#E8DFCC');
     $all('.theme-toggle').forEach(function (b) { b.setAttribute('aria-label', t(dark ? 'theme.toDay' : 'theme.toNight')); });
   }
   $all('.theme-toggle').forEach(function (b) {

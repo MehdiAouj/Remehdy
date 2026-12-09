@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="fr" dir="ltr">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Remehdy — Websites &amp; WhatsApp Chatbots for Moroccan Businesses · Rabat</title>
   <meta name="description" content="Remehdy is a digital growth studio in Rabat. We build elegant websites and WhatsApp chatbots that bring local businesses the customers already searching for them.">
-  <meta name="theme-color" content="#F1EADD" id="meta-theme">
+  <meta name="theme-color" content="#E8DFCC" id="meta-theme">
   <meta name="color-scheme" content="light dark">
 
   <!-- [DOMAIN] Replace https://remehdy.com with the real domain everywhere in this file, robots.txt and sitemap.xml -->
@@ -25,8 +25,8 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Remehdy logo: a Moroccan arched doorway with an R inside.">
-  <meta property="og:locale" content="fr_MA">
-  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fr_MA">
   <meta property="og:locale:alternate" content="ar_MA">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -42,7 +42,7 @@
       var d = document.documentElement, s = {};
       try { s.t = localStorage.getItem('remehdy-theme'); s.l = localStorage.getItem('remehdy-lang'); } catch (e) {}
       var q = (location.search.match(/[?&]lang=(en|fr|ar)\b/) || [])[1];
-      var lang = q || s.l || 'fr'; // French by default
+      var lang = q || s.l || 'en'; // English by default
       var theme = s.t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
       d.setAttribute('data-theme', theme);
       d.lang = lang; d.dir = lang === 'ar' ? 'rtl' : 'ltr';
@@ -66,8 +66,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap">
 
-  <link rel="stylesheet" href="assets/styles.css?v=17">
-  <script src="assets/main.js?v=13" defer></script>
+  <link rel="stylesheet" href="assets/styles.css?v=27">
+  <script src="assets/main.js?v=17" defer></script>
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -336,6 +336,12 @@
           <path pathLength="1" d="M200 700V350c-20-40-10-110 100-200 110 90 120 160 100 200v350"/>
         </svg>
       </div>
+      <!-- Background: gold zellige that draws in, a light that follows the cursor, drifting dust -->
+      <div class="hero-fx" aria-hidden="true">
+        <div class="hero-glow"></div>
+        <div class="hero-zellige"></div>
+        <canvas class="hero-dust"></canvas>
+      </div>
       <div class="container hero-grid">
       <div class="hero-inner">
         <svg class="hero-mark reveal" aria-hidden="true"><use href="#mark"/></svg>
@@ -355,40 +361,44 @@
       <!-- Showreel: the client site + five sites, desktop + phone. Screens: assets/shots/ -->
       <figure class="reel stage" data-reel aria-roledescription="carousel" aria-label="Showreel" data-i18n-attr="aria-label:reel.label">
         <div class="reel-frame stage-frame">
-          <div class="stage-browser">
-            <div class="stage-bar" aria-hidden="true"><i></i><i></i><i></i><span class="stage-url" dir="ltr" data-stage-url>dnieperfire.ae</span></div>
-            <div class="reel-slides stage-screen">
-            <div class="reel-slide is-active" data-title="work.w0t" data-name="Dnieper Fire &amp; Safety" data-slug="dnieper-fire" data-host="dnieperfire.ae"><img src="assets/shots/dnieper-fire-desk.webp" srcset="assets/shots/dnieper-fire-desk-720.webp 720w, assets/shots/dnieper-fire-desk.webp 1280w" sizes="(min-width: 960px) 560px, 92vw" alt="" width="1280" height="800" fetchpriority="high" decoding="async"></div>
+          <div class="deck reel-slides">
+            <div class="reel-slide is-active" data-pos="0" data-title="work.w0t" data-name="Dnieper Fire &amp; Safety" data-slug="dnieper-fire" data-host="dnieperfire.ae"><img src="assets/shots/dnieper-fire-desk.webp" srcset="assets/shots/dnieper-fire-desk-720.webp 720w, assets/shots/dnieper-fire-desk.webp 1280w" sizes="(min-width: 960px) 560px, 92vw" alt="" width="1280" height="800" fetchpriority="high" decoding="async"></div>
             <div class="reel-slide" data-title="work.w1t" data-name="Dar Zitoun" data-slug="dar-zitoun"><img src="assets/shots/dar-zitoun-desk.webp" srcset="assets/shots/dar-zitoun-desk-720.webp 720w, assets/shots/dar-zitoun-desk.webp 1280w" sizes="(min-width: 960px) 560px, 92vw" alt="" width="1280" height="800" loading="lazy" decoding="async"></div>
             <div class="reel-slide" data-title="work.w2t" data-name="Nour Beauty Lounge" data-slug="nour-beauty"><img src="assets/shots/nour-beauty-desk.webp" srcset="assets/shots/nour-beauty-desk-720.webp 720w, assets/shots/nour-beauty-desk.webp 1280w" sizes="(min-width: 960px) 560px, 92vw" alt="" width="1280" height="800" loading="lazy" decoding="async"></div>
             <div class="reel-slide" data-title="work.w3t" data-name="Al Bassama Dental" data-slug="al-bassama"><img src="assets/shots/al-bassama-desk.webp" srcset="assets/shots/al-bassama-desk-720.webp 720w, assets/shots/al-bassama-desk.webp 1280w" sizes="(min-width: 960px) 560px, 92vw" alt="" width="1280" height="800" loading="lazy" decoding="async"></div>
             <div class="reel-slide" data-title="work.w4t" data-name="Riad Nakhla" data-slug="riad-nakhla"><img src="assets/shots/riad-nakhla-desk.webp" srcset="assets/shots/riad-nakhla-desk-720.webp 720w, assets/shots/riad-nakhla-desk.webp 1280w" sizes="(min-width: 960px) 560px, 92vw" alt="" width="1280" height="800" loading="lazy" decoding="async"></div>
             <div class="reel-slide" data-title="work.w5t" data-name="Maison Lina" data-slug="maison-lina"><img src="assets/shots/maison-lina-desk.webp" srcset="assets/shots/maison-lina-desk-720.webp 720w, assets/shots/maison-lina-desk.webp 1280w" sizes="(min-width: 960px) 560px, 92vw" alt="" width="1280" height="800" loading="lazy" decoding="async"></div>
-            </div>
           </div>
-          <div class="stage-phone" aria-hidden="true">
-            <div class="stage-phone-screen">
+          <div class="deck-mob" aria-hidden="true">
             <img class="stage-mob is-active" data-slug="dnieper-fire" src="assets/shots/dnieper-fire-mob.webp" alt="" width="540" height="1169" decoding="async">
             <img class="stage-mob" data-slug="dar-zitoun" src="assets/shots/dar-zitoun-mob.webp" alt="" width="540" height="1169" loading="lazy" decoding="async">
             <img class="stage-mob" data-slug="nour-beauty" src="assets/shots/nour-beauty-mob.webp" alt="" width="540" height="1169" loading="lazy" decoding="async">
             <img class="stage-mob" data-slug="al-bassama" src="assets/shots/al-bassama-mob.webp" alt="" width="540" height="1169" loading="lazy" decoding="async">
             <img class="stage-mob" data-slug="riad-nakhla" src="assets/shots/riad-nakhla-mob.webp" alt="" width="540" height="1169" loading="lazy" decoding="async">
             <img class="stage-mob" data-slug="maison-lina" src="assets/shots/maison-lina-mob.webp" alt="" width="540" height="1169" loading="lazy" decoding="async">
-            </div>
           </div>
         </div>
         <div class="stage-meta">
           <figcaption class="reel-cap" aria-live="polite">
             <span class="reel-num">01 / 06</span>
             <a class="reel-title" data-reel-title href="work/dnieper-fire.html">Dnieper Fire &amp; Safety</a>
-            <span class="stage-type" data-stage-type>Fire &amp; safety company</span>
+            <span class="stage-cap-row">
+              <span class="stage-type" data-stage-type>Fire &amp; safety company</span>
+              <a class="stage-case link-arrow" data-stage-case href="work/dnieper-fire.html"><span data-i18n="work.case">Case study</span><svg class="ic ic-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </span>
           </figcaption>
-          <a class="stage-case link-arrow" data-stage-case href="work/dnieper-fire.html"><span data-i18n="work.case">Case study</span><svg class="ic ic-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           <button class="reel-toggle" type="button" aria-pressed="false" aria-label="Pause the showreel" data-i18n-attr="aria-label:reel.pause">
             <svg viewBox="0 0 24 24" class="i-pause" aria-hidden="true"><path d="M9 6v12M15 6v12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
             <svg viewBox="0 0 24 24" class="i-play" aria-hidden="true"><path d="M8 5.5v13l10-6.5z" fill="currentColor"/></svg>
           </button>
-          <div class="reel-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="reel-bars" role="group" aria-label="Projects" data-i18n-attr="aria-label:reel.label">
+            <button class="reel-tab" type="button" aria-current="true">Dnieper Fire</button>
+            <button class="reel-tab" type="button">Dar Zitoun</button>
+            <button class="reel-tab" type="button">Nour Beauty</button>
+            <button class="reel-tab" type="button">Al Bassama</button>
+            <button class="reel-tab" type="button">Riad Nakhla</button>
+            <button class="reel-tab" type="button">Maison Lina</button>
+          </div>
         </div>
       </figure>
       </div>
