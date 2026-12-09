@@ -815,40 +815,43 @@ html[lang="ar"] .reel-title { font-style: normal; font-size: 1.35rem; }
 html[lang="ar"] .marquee-row span { font-style: normal; font-size: clamp(1.2rem, 2.6vw, 1.9rem); }
 .marquee-row svg { width: 16px; height: 16px; color: var(--gold); flex: none; }
 
-/* ---------- Portfolio stage: arch + zellige backdrop ----------
-   ::before = faint zellige lattice fading out from the centre (far layer)
-   ::after  = a large Moroccan arch glowing behind the slides (mid layer)
+/* ---------- Work backdrop ----------
+   ::before = a fine dot grid that fades in toward the phone preview
+   ::after  = a warm glow with two thin orbit rings behind the phone
    Both are decorative and sit under the content. */
-#work { position: relative; isolation: isolate; overflow: hidden; }
+#work { position: relative; isolation: isolate; overflow: hidden; --wk-ink: rgba(201,162,75,.42); --wk-glow: rgba(201,162,75,.2); }
+:root:not([data-theme="dark"]) #work { --wk-ink: rgba(20,19,42,.24); --wk-glow: rgba(201,162,75,.24); }
 #work > * { position: relative; z-index: 1; }
 #work::before, #work::after { content: ""; position: absolute; pointer-events: none; z-index: 0; }
 #work::before {
-  inset: 0; opacity: calc(var(--pattern-opacity) * 2.2);
-  background-image:
-    linear-gradient(45deg, transparent 48.5%, var(--pattern-ink) 49.5%, var(--pattern-ink) 50.5%, transparent 51.5%),
-    linear-gradient(-45deg, transparent 48.5%, var(--pattern-ink) 49.5%, var(--pattern-ink) 50.5%, transparent 51.5%);
-  background-size: 46px 46px; background-position: center;
-  -webkit-mask-image: radial-gradient(ellipse 62% 58% at 50% 62%, #000 20%, transparent 78%);
-  mask-image: radial-gradient(ellipse 62% 58% at 50% 62%, #000 20%, transparent 78%);
+  inset: 0;
+  background: radial-gradient(circle, var(--wk-ink) 1px, transparent 1.6px) 0 0 / 22px 22px;
+  -webkit-mask-image: radial-gradient(ellipse 55% 70% at 50% 55%, #000 10%, transparent 75%);
+  mask-image: radial-gradient(ellipse 55% 70% at 50% 55%, #000 10%, transparent 75%);
 }
 #work::after {
-  left: 50%; bottom: 0; translate: -50% 0;
-  width: min(680px, 94vw); height: min(86%, 900px);
-  /* thin gold outline of the arch, drawn just inside its edge */
+  width: min(760px, 120vw); aspect-ratio: 1; top: 58%; left: 50%; translate: -50% -50%;
+  border-radius: 50%;
   background:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600' preserveAspectRatio='none'%3E%3Cpath d='M6 600V262C6 118 92 46 200 7c108 39 194 111 194 255v338' fill='none' stroke='%23C9A24B' stroke-opacity='.55' stroke-width='1.5' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat,
-    radial-gradient(70% 45% at 50% 38%, rgba(201,162,75,.20), transparent 70%),
-    linear-gradient(180deg, rgba(201,162,75,.13), rgba(201,162,75,.04) 65%, transparent);
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600' preserveAspectRatio='none'%3E%3Cpath d='M0 600V260C0 112 90 40 200 0c110 40 200 112 200 260v340Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600' preserveAspectRatio='none'%3E%3Cpath d='M0 600V260C0 112 90 40 200 0c110 40 200 112 200 260v340Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+    radial-gradient(circle, transparent 47.6%, var(--wk-ink) 47.8%, var(--wk-ink) 48%, transparent 48.2%),
+    radial-gradient(circle, transparent 33.6%, var(--wk-ink) 33.8%, var(--wk-ink) 34%, transparent 34.2%),
+    radial-gradient(circle, var(--wk-glow), transparent 62%);
 }
-[data-theme="dark"] #work::after { opacity: .85; }
-/* Light mode: the arch is drawn in midnight so it reads on parchment */
-:root:not([data-theme="dark"]) #work::after {
-  background:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600' preserveAspectRatio='none'%3E%3Cpath d='M6 600V262C6 118 92 46 200 7c108 39 194 111 194 255v338' fill='none' stroke='%2314132A' stroke-opacity='.45' stroke-width='1.5' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat,
-    radial-gradient(70% 45% at 50% 38%, rgba(20,19,42,.05), transparent 70%),
-    linear-gradient(180deg, rgba(20,19,42,.06), rgba(20,19,42,.02) 65%, transparent);
+@media (min-width: 900px) {
+  #work::before {
+    -webkit-mask-image: radial-gradient(ellipse 45% 75% at 80% 58%, #000 5%, transparent 80%);
+    mask-image: radial-gradient(ellipse 45% 75% at 80% 58%, #000 5%, transparent 80%);
+  }
+  [dir="rtl"] #work::before {
+    -webkit-mask-image: radial-gradient(ellipse 45% 75% at 20% 58%, #000 5%, transparent 80%);
+    mask-image: radial-gradient(ellipse 45% 75% at 20% 58%, #000 5%, transparent 80%);
+  }
+  #work::after { left: auto; right: 0; translate: 22% -50%; width: min(820px, 62vw); }
+  [dir="rtl"] #work::after { right: auto; left: 0; translate: -22% -50%; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #work::after { animation: work-orbit 9s ease-in-out infinite alternate; }
+  @keyframes work-orbit { to { scale: 1.06; } }
 }
 .ic-dir.flip { transform: scaleX(-1); }
 [dir="rtl"] .ic-dir.flip { transform: none; }
@@ -1493,15 +1496,9 @@ html[lang="ar"] .project-kind { letter-spacing: 0; text-transform: none; font-si
 @media (min-width: 960px) { .stage { width: 100%; } }
 .stage .reel-frame { padding: 8% 8% 8% 5%; --d: 1; }
 [dir="rtl"] .stage .reel-frame { --d: -1; }
-.stage .reel-frame::before { /* midnight arch with a faint gold star pattern behind the deck */
-  content: ""; position: absolute; z-index: -1; inset: 0 12% 2% 16%; pointer-events: none;
-  border-radius: 50% 50% 28px 28px / 38% 38% 28px 28px;
-  background:
-    radial-gradient(70% 55% at 50% 60%, rgba(201,162,75,.45), transparent 72%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' fill='none' stroke='%23C9A24B' stroke-opacity='.4' stroke-width='1'%3E%3Cpath d='M9 9H47V47H9ZM28 1 55 28 28 55 1 28Z'/%3E%3Ccircle cx='28' cy='28' r='7'/%3E%3C/svg%3E") 50% 0 / 56px,
-    linear-gradient(180deg, #3A3870, #1A1938 85%);
-  box-shadow: inset 0 0 0 1px rgba(201,162,75,.7), inset 0 0 0 9px rgba(23,22,47,.6), inset 0 0 0 10px rgba(201,162,75,.35), 0 40px 80px -40px rgba(20,19,42,.55);
-  -webkit-mask: linear-gradient(#000 78%, transparent); mask: linear-gradient(#000 78%, transparent);
+.stage .reel-frame::before { /* gold arch drawn behind the deck */
+  content: ""; position: absolute; z-index: -1; inset: 0 16% 4% 20%; pointer-events: none;
+  border: 1px solid var(--line); border-bottom: 0; border-radius: 50% 50% 0 0 / 38% 38% 0 0;
 }
 .stage .reel-frame::after { /* warm light under the deck */
   content: ""; position: absolute; z-index: -2; inset: 15% 5% 0; pointer-events: none;
