@@ -1126,7 +1126,7 @@
     var introDone = function () { root.classList.add('intro-done'); };
     var introEl = document.querySelector('.intro');
     if (introEl) introEl.addEventListener('animationend', function (e) { if (e.animationName === 'intro-out') introDone(); });
-    setTimeout(introDone, 3200); // safety net
+    setTimeout(introDone, 4595); // safety net
   }
 
   /* ---------- Hero background: light follows the cursor, gold dust drifts ---------- */
