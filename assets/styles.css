@@ -1642,7 +1642,6 @@ html[lang="ar"] .work-row h3 { font-size: 1.3rem; }
 /* Desktop: the list on one side, a sticky phone on the other that plays the project under the cursor */
 @media (min-width: 900px) {
   .work-layout { display: grid; grid-template-columns: minmax(0, 1.22fr) minmax(0, .78fr); gap: clamp(48px, 5vw, 88px); align-items: start; }
-  .work-row .project-badge { vertical-align: 1px; }
   .work-row {
     grid-template-columns: 40px 52px minmax(0, 1fr) auto; align-items: center;
     gap: 6px 24px; min-height: 124px; padding: 20px 20px;
@@ -1907,11 +1906,5 @@ html[lang="ar"] .case-next span { letter-spacing: 0; font-size: .9rem; }
 .project[data-demo="boutique"]   { --tile: #0F4D3A; }
 
 /* Real client work: badge + brand tile */
-.project[data-demo="dnieper"] { --tile: #3A1305; }
-.project-badge {
-  display: inline-block; vertical-align: 1px; margin-inline-end: 10px; padding: 3px 9px; border-radius: 999px;
-  background: var(--terra); color: #fff; font-size: .62rem; font-weight: 600; letter-spacing: .1em; line-height: 1.4;
-}
-html[lang="ar"] .project-badge { letter-spacing: 0; font-size: .74rem; }
-
+html[lang="ar"] 
 /* About: portrait + key figures */
