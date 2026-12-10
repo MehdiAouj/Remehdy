@@ -1072,6 +1072,7 @@
     var clamp01 = function (v) { return v < 0 ? 0 : v > 1 ? 1 : v; };
     var problemH2 = document.querySelector('#problem .section-head h2');
     var servicesEl = document.getElementById('services');
+    var processEl = document.getElementById('process');
     var problemNums = $all('.problem-num');
     var cineTick = false;
     var cinema = function () {
@@ -1094,6 +1095,14 @@
         var sr = servicesEl.getBoundingClientRect();
         if (sr.top < vh * 1.2 && sr.bottom > 0) {
           servicesEl.style.setProperty('--sx', (1 - clamp01((vh - sr.top) / (vh * 0.7))).toFixed(3));
+        }
+      }
+      // How it works: a small sheet (1) that opens to the full band (0) as it scrolls in
+      if (processEl) {
+        var pr = processEl.getBoundingClientRect();
+        if (pr.top < vh * 1.2 && pr.bottom > 0) {
+          var open = clamp01((vh * 0.95 - pr.top) / (vh * 0.6));
+          processEl.style.setProperty('--ox', Math.pow(1 - open, 2).toFixed(4));
         }
       }
       // Numerals: gentle parallax around the middle of the screen

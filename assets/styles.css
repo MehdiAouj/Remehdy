@@ -1371,7 +1371,18 @@ a.footer-ic:hover .ic { opacity: 1; transform: translateY(-1px); }
   transition: background-color .4s var(--ease), color .4s var(--ease);
 }
 /* How it works: full-width band instead of a floating sheet */
-.section--invert.process { margin-inline: 0; border-radius: 0; box-shadow: none; }
+.section--invert.process { margin-inline: 0; border-radius: 0; box-shadow: none; padding-block: clamp(60px, 7vw, 100px); }
+@media (prefers-reduced-motion: no-preference) {
+  .js .process { clip-path: inset(0 calc(var(--ox, 0) * 38%) calc(var(--ox, 0) * 30%) round calc(var(--ox, 0) * 90px)); }
+  .js .process > .container { opacity: calc(1 - var(--ox, 0) * 10); } /* text waits until the sheet is wide enough to hold it */
+}
+@media (min-width: 960px) {
+  .process .steps .step:nth-child(n) { padding-inline: clamp(20px, 2vw, 32px); }
+  .process .step h3 { font-size: 1.15rem; }
+  .process .step p { font-size: 1.02rem; }
+  .process .step-num { font-size: 3.2rem; }
+  .process .split-head h2 { font-size: clamp(2.4rem, 3.8vw, 3.4rem); }
+}
 /* Star-and-cross zellige: clear in the empty top corner, faint behind the steps */
 .section--invert { --px: 100%; }
 [dir="rtl"] .section--invert { --px: 0%; }
