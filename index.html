@@ -66,8 +66,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap">
 
-  <link rel="stylesheet" href="assets/styles.css?v=51">
-  <script src="assets/main.js?v=30" defer></script>
+  <link rel="stylesheet" href="assets/styles.css?v=63">
+  <script src="assets/main.js?v=33" defer></script>
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -621,7 +621,7 @@
           <!-- Numbers: count up on first view -->
           <dl class="tile tile--stats reveal">
             <div><dt data-count data-i18n="about.s1n">250+</dt><dd data-i18n="about.s1">websites built</dd></div>
-            <div><dt data-count data-i18n="about.s2n">10 yrs</dt><dd data-i18n="about.s2">of experience</dd></div>
+            <div><dt data-count data-i18n="about.s2n">10</dt><dd data-i18n="about.s2">years of experience</dd></div>
           </dl>
 
           <!-- Story and principles -->
@@ -640,7 +640,7 @@
 
     <!-- ============ PACKAGES ============ -->
     <!-- Prices live in PRICING at the top of /assets/main.js; the numbers below are the no-JS fallback. -->
-    <section class="section section--alt" id="packages" data-billing="monthly" aria-labelledby="packages-title">
+    <section class="section section--alt" id="packages" data-billing="once" aria-labelledby="packages-title">
       <div class="container">
         <header class="section-head reveal">
           <p class="eyebrow" data-i18n="pk.eyebrow">Packages</p>
@@ -654,8 +654,8 @@
             <span data-founding-text><strong>Limited offer:</strong> 50% off the one-time price, reserved for 10 projects. <strong>4 of 10 spots left.</strong></span>
           </p>
           <div class="billing" role="group" aria-label="Payment option" data-i18n-attr="aria-label:pk.billingLabel">
-            <button type="button" data-billing="once" aria-pressed="false" data-i18n="pk.payOnce">Pay once</button>
-            <button type="button" data-billing="monthly" aria-pressed="true" data-i18n="pk.payMonthly">Pay monthly</button>
+            <button type="button" data-billing="once" aria-pressed="true" data-i18n="pk.payOnce">Pay once</button>
+            <button type="button" data-billing="monthly" aria-pressed="false" data-i18n="pk.payMonthly">Pay monthly</button>
           </div>
         </div>
 
@@ -956,7 +956,7 @@
               <button class="btn btn-primary btn-xl cform-submit" type="submit">
                 <span data-i18n="form.send">Send my request</span><svg class="ic ic-dir" aria-hidden="true"><use href="#i-arrow"/></svg>
               </button>
-              <p class="cform-note" data-form-note data-i18n="form.noteWa">Opens WhatsApp with your request ready to send.</p>
+              <p class="cform-note" data-form-note role="status" data-i18n="form.noteWa">Opens WhatsApp with your request ready to send.</p>
             </form>
 
             <div class="cform-done" id="form-done" hidden tabindex="-1">

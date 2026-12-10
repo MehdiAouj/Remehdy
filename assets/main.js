@@ -13,10 +13,11 @@
     phone: '212752050264',              // WhatsApp / tel number, digits only, no +
     phoneDisplay: '+212 7 52 05 02 64', // How it's shown on the page
     instagram: 'remehdy',               // Instagram handle without @
-    defaultBilling: 'monthly',          // 'monthly' or 'once'
-    // Contact form: leave '' to send requests through WhatsApp (works with no setup).
-    // To receive them by email, paste a form endpoint here, e.g. 'https://formspree.io/f/xxxxxxx'.
-    formEndpoint: ''
+    defaultBilling: 'once',             // 'monthly' or 'once'
+    // Contact form: paste the Web3Forms access key (web3forms.com) to receive requests by email.
+    // The key is meant to be public; it only lets the form write to your inbox.
+    // Leave '' and the form opens WhatsApp instead.
+    formKey: ''
   };
 
   // Portfolio links. Paste each site's full URL between the quotes.
@@ -232,7 +233,10 @@
       'form.errPhone': 'Please enter a valid phone number.',
       'form.doneTitle': 'Thank you!',
       'form.doneWa': 'WhatsApp opened with your request. Just press send, and we’ll reply the same day.',
-      'form.doneMail': 'Your request has been sent. We’ll contact you on WhatsApp the same day.',
+      'form.sentTitle': 'Request sent!',
+      'form.doneMail': 'We received your request and will contact you the same day.',
+      'form.sending': 'Sending…',
+      'form.sendErr': 'Sorry, that didn’t go through. Please try again, or <a href="{url}" target="_blank" rel="noopener">send it on WhatsApp</a>.',
       'form.retry': 'WhatsApp didn’t open? Tap here',
       'form.waIntro': 'Hello Remehdy! New request from your website:',
 
@@ -250,8 +254,8 @@
       'footer.made': "Designed and built in Rabat.",
       'footer.top': "Back to top",
       'about.alt': 'Portrait of Mehdi Aoujdad, founder of Remehdy',
-      'about.s2': 'of experience',
-      'about.s2n': '10 yrs',
+      'about.s2': 'years of experience',
+      'about.s2n': '10',
       'about.s1': 'websites built',
       'about.s1n': '250+',
       'work.case': 'Case study',
@@ -464,7 +468,10 @@
       'form.errPhone': 'Merci d’indiquer un numéro valide.',
       'form.doneTitle': 'Merci !',
       'form.doneWa': 'WhatsApp s’est ouvert avec votre demande. Il ne reste qu’à appuyer sur envoyer : nous répondons dans la journée.',
-      'form.doneMail': 'Votre demande est envoyée. Nous vous contactons sur WhatsApp dans la journée.',
+      'form.sentTitle': 'Demande envoyée !',
+      'form.doneMail': 'Nous avons bien reçu votre demande et vous contactons dans la journée.',
+      'form.sending': 'Envoi en cours…',
+      'form.sendErr': 'L’envoi n’a pas abouti. Réessayez, ou <a href="{url}" target="_blank" rel="noopener">envoyez-la sur WhatsApp</a>.',
       'form.retry': 'WhatsApp ne s’est pas ouvert ? Appuyez ici',
       'form.waIntro': 'Bonjour Remehdy ! Nouvelle demande depuis votre site :',
 
@@ -482,8 +489,8 @@
       'footer.made': "Conçu et développé à Rabat.",
       'footer.top': "Haut de page",
       'about.alt': 'Portrait de Mehdi Aoujdad, fondateur de Remehdy',
-      'about.s2': 'd’expérience',
-      'about.s2n': '10 ans',
+      'about.s2': 'ans d’expérience',
+      'about.s2n': '10',
       'about.s1': 'sites réalisés',
       'about.s1n': '250+',
       'work.case': 'Étude de cas',
@@ -697,7 +704,10 @@
       'form.errPhone': 'من فضلك أدخل رقماً صحيحاً.',
       'form.doneTitle': 'شكراً لك!',
       'form.doneWa': 'فُتح واتساب وطلبك جاهز. اضغط على إرسال فقط، وسنردّ عليك في اليوم نفسه.',
-      'form.doneMail': 'تم إرسال طلبك. سنتواصل معك على واتساب في اليوم نفسه.',
+      'form.sentTitle': 'تم إرسال طلبك!',
+      'form.doneMail': 'وصلنا طلبك، وسنتواصل معك في اليوم نفسه.',
+      'form.sending': 'جارٍ الإرسال…',
+      'form.sendErr': 'عذراً، لم يتم الإرسال. حاول مجدداً، أو <a href="{url}" target="_blank" rel="noopener">أرسله عبر واتساب</a>.',
       'form.retry': 'لم يُفتح واتساب؟ اضغط هنا',
       'form.waIntro': 'مرحباً Remehdy! طلب جديد من موقعك:',
 
@@ -715,8 +725,8 @@
       'footer.made': "صُمّم وطُوّر في الرباط.",
       'footer.top': "العودة إلى الأعلى",
       'about.alt': 'صورة مهدي أوجداد، مؤسس Remehdy',
-      'about.s2': 'من الخبرة',
-      'about.s2n': '10 سنوات',
+      'about.s2': 'سنوات من الخبرة',
+      'about.s2n': '10',
       'about.s1': 'موقعاً منجزاً',
       'about.s1n': '+250',
       'work.case': 'دراسة الحالة',
@@ -1827,11 +1837,13 @@
   var cform = document.getElementById('contact-form');
   if (cform) {
     var formDone = document.getElementById('form-done');
-    var useEndpoint = !!(CONFIG.formEndpoint || '').trim();
+    var formKey = (CONFIG.formKey || '').trim();
     var note = cform.querySelector('[data-form-note]');
-    if (useEndpoint) {
+    var sendLabel = cform.querySelector('.cform-submit span');
+    if (formKey) {
       note.setAttribute('data-i18n', 'form.noteMail');
       formDone.querySelector('[data-form-done-text]').setAttribute('data-i18n', 'form.doneMail');
+      formDone.querySelector('[data-i18n="form.doneTitle"]').setAttribute('data-i18n', 'form.sentTitle');
       formDone.querySelector('[data-form-retry]').hidden = true;
     }
 
@@ -1906,30 +1918,50 @@
       var url = waUrl(msg);
       formDone.querySelector('[data-form-retry]').href = url;
 
-      if (!useEndpoint) {
+      if (!formKey) {
         window.open(url, '_blank', 'noopener');
         showDone();
         return;
       }
 
-      // Email mode: send to the form service, fall back to WhatsApp if it fails
+      // Email mode: the request goes to our inbox; on failure the form stays filled in
       var btn = cform.querySelector('.cform-submit');
+      if (btn.disabled) return;
+      var el = cform.elements;
+      var setText = function (node, key) { node.setAttribute('data-i18n', key); node.textContent = t(key); };
+      btn.disabled = true;
       btn.setAttribute('aria-busy', 'true');
-      var data = new FormData(cform);
-      data.set('needs', $all('#contact-form input[name="needs"]:checked').map(function (c) { return c.value; }).join(', '));
-      data.append('summary', msg);
-      data.append('language', currentLang);
-      fetch(CONFIG.formEndpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
-        .then(function (res) { if (!res.ok) throw new Error(res.status); showDone(); })
-        .catch(function () {
-          var txt = formDone.querySelector('[data-form-done-text]');
-          txt.setAttribute('data-i18n', 'form.doneWa');
-          txt.textContent = t('form.doneWa');
-          formDone.querySelector('[data-form-retry]').hidden = false;
-          window.open(url, '_blank', 'noopener');
-          showDone();
+      setText(sendLabel, 'form.sending');
+      note.classList.remove('is-error');
+      setText(note, 'form.noteMail');
+      var ctrl = new AbortController();
+      var timer = setTimeout(function () { ctrl.abort(); }, 15000);
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        signal: ctrl.signal,
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: formKey,
+          subject: 'New website request: ' + (el.business.value.trim() || el.name.value.trim()),
+          from_name: 'Remehdy website',
+          request: msg,
+          phone: el.phone.value.trim(),
+          language: currentLang
         })
-        .then(function () { btn.removeAttribute('aria-busy'); });
+      })
+        .then(function (res) { return res.json().then(function (d) { if (!res.ok || !d.success) throw new Error(res.status); }); })
+        .then(showDone)
+        .catch(function () {
+          note.removeAttribute('data-i18n');
+          note.classList.add('is-error');
+          note.innerHTML = t('form.sendErr').replace('{url}', url.replace(/"/g, '%22'));
+        })
+        .then(function () {
+          clearTimeout(timer);
+          btn.disabled = false;
+          btn.removeAttribute('aria-busy');
+          setText(sendLabel, 'form.send');
+        });
     });
   }
 
