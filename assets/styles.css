@@ -962,12 +962,13 @@ html[lang="ar"] .cursor-label { letter-spacing: 0; font-size: .8rem; }
   @keyframes intro-out { to { clip-path: inset(0 0 100% 0); } }
   .intro-inner { display: flex; flex-direction: column; align-items: center; gap: 14px; }
   .intro-logo { width: min(58vw, 230px); aspect-ratio: 0.956; overflow: visible; }
-  .il-mono { opacity: 0; transform: translateY(14px); animation: il-rise .8s var(--ease) .1s forwards; }
-  @keyframes il-rise { to { opacity: 1; transform: none; } }
-  #intro-write path { fill: none; stroke: #fff; stroke-width: 15; stroke-linecap: round; stroke-linejoin: round;
-    stroke-dasharray: 1; stroke-dashoffset: 1; animation: il-write var(--t) linear calc(var(--d) + .55s) forwards; }
+  /* Both are written by a pen: the RM monogram stroke by stroke, then the name under it */
+  #intro-mark path, #intro-write path { fill: none; stroke: #fff; stroke-dasharray: 1; stroke-dashoffset: 1; }
+  #intro-mark path { animation: il-write var(--t) cubic-bezier(.4,.1,.5,.95) var(--d) forwards; }
+  #intro-write path { stroke-width: 15; stroke-linecap: round; stroke-linejoin: round;
+    animation: il-write calc(var(--t) * .72) linear calc(var(--d) * .72 + 1.35s) forwards; }
   @keyframes il-write { to { stroke-dashoffset: 0; } }
-  .il-swoosh { clip-path: inset(0 100% 0 0); animation: il-swoosh .5s cubic-bezier(.5,0,.2,1) 2.65s forwards; }
+  .il-swoosh { clip-path: inset(0 100% 0 0); animation: il-swoosh .5s cubic-bezier(.5,0,.2,1) 2.8s forwards; }
   @keyframes il-swoosh { to { clip-path: inset(0 0 0 0); } }
 
   /* While the intro plays, hold the hero back so it starts as the curtain lifts */
