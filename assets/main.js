@@ -12,7 +12,7 @@
   var CONFIG = {
     phone: '212752050264',              // WhatsApp / tel number, digits only, no +
     phoneDisplay: '+212 7 52 05 02 64', // How it's shown on the page
-    instagram: 'remehdy',               // Instagram handle without @
+    instagram: 'remehdy.studio',             // Instagram handle without @
     defaultBilling: 'once',             // 'monthly' or 'once'
     // Contact form: paste the Web3Forms access key (web3forms.com) to receive requests by email.
     // The key is meant to be public; it only lets the form write to your inbox.
