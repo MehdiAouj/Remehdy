@@ -14,10 +14,9 @@
     phoneDisplay: '+212 7 52 05 02 64', // How it's shown on the page
     instagram: 'remehdy.studio',             // Instagram handle without @
     defaultBilling: 'once',             // 'monthly' or 'once'
-    // Contact form: paste the Web3Forms access key (web3forms.com) to receive requests by email.
-    // The key is meant to be public; it only lets the form write to your inbox.
-    // Leave '' and the form opens WhatsApp instead.
-    formKey: ''
+    // Contact form: true emails each request to info@remehdy.com (see worker/index.js).
+    // false opens WhatsApp with the request instead.
+    formByEmail: true
   };
 
   // Portfolio links. Paste each site's full URL between the quotes.
@@ -1846,10 +1845,10 @@
   var cform = document.getElementById('contact-form');
   if (cform) {
     var formDone = document.getElementById('form-done');
-    var formKey = (CONFIG.formKey || '').trim();
+    var byEmail = CONFIG.formByEmail;
     var note = cform.querySelector('[data-form-note]');
     var sendLabel = cform.querySelector('.cform-submit span');
-    if (formKey) {
+    if (byEmail) {
       note.setAttribute('data-i18n', 'form.noteMail');
       formDone.querySelector('[data-form-done-text]').setAttribute('data-i18n', 'form.doneMail');
       formDone.querySelector('[data-i18n="form.doneTitle"]').setAttribute('data-i18n', 'form.sentTitle');
@@ -1927,7 +1926,7 @@
       var url = waUrl(msg);
       formDone.querySelector('[data-form-retry]').href = url;
 
-      if (!formKey) {
+      if (!byEmail) {
         window.open(url, '_blank', 'noopener');
         showDone();
         return;
@@ -1945,17 +1944,16 @@
       setText(note, 'form.noteMail');
       var ctrl = new AbortController();
       var timer = setTimeout(function () { ctrl.abort(); }, 15000);
-      fetch('https://api.web3forms.com/submit', {
+      fetch('/api/contact', {
         method: 'POST',
         signal: ctrl.signal,
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
-          access_key: formKey,
-          subject: 'New website request: ' + (el.business.value.trim() || el.name.value.trim()),
-          from_name: 'Remehdy website',
-          request: msg,
+          name: el.name.value.trim(),
+          business: el.business.value.trim(),
           phone: el.phone.value.trim(),
-          language: currentLang
+          request: msg,
+          website_url: el.website_url.value
         })
       })
         .then(function (res) { return res.json().then(function (d) { if (!res.ok || !d.success) throw new Error(res.status); }); })

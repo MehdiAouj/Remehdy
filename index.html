@@ -67,7 +67,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap">
 
   <link rel="stylesheet" href="assets/styles.css?v=66">
-  <script src="assets/main.js?v=35" defer></script>
+  <script src="assets/main.js?v=36" defer></script>
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -896,8 +896,8 @@
             </ul>
           </div>
           <div class="contact-main">
-            <!-- Contact form. By default it opens WhatsApp with the request ready to send.
-                 To receive it by email instead, set CONFIG.formEndpoint in assets/main.js (e.g. a Formspree URL). -->
+            <!-- Contact form. Emails the request to info@remehdy.com through worker/index.js;
+                 CONFIG.formByEmail in assets/main.js switches it back to WhatsApp. -->
             <form class="cform" id="contact-form" novalidate>
               <div class="cform-grid">
                 <div class="field">

@@ -4,3 +4,6 @@ claude-skills/
 
 # Social media working files — kept off the public repo
 instagram/
+
+# Wrangler files
+.wrangler/

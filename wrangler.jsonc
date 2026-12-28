@@ -1,0 +1,24 @@
+{
+  // Cloudflare Workers setup: static site + contact form endpoint (worker/index.js)
+  "name": "remehdy",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-08",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": ".",
+    "run_worker_first": ["/api/*"]
+  },
+  // The form can only ever write to our own inbox
+  "send_email": [
+    {
+      "name": "EMAIL",
+      "destination_address": "info@remehdy.com",
+      "allowed_sender_addresses": ["website@remehdy.com"]
+    }
+  ],
+  // At most 5 form submissions per minute from one visitor
+  "ratelimits": [
+    { "name": "CONTACT_LIMIT", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }
+  ]
+}
