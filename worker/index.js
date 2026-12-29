@@ -4,6 +4,8 @@
 const INBOX = 'info@remehdy.com';
 const SENDER = { email: 'website@remehdy.com', name: 'Remehdy website' };
 const MAX_BODY = 20000; // bytes
+// Proves to Google Search Console that this site is ours. Keep it.
+const GOOGLE_FILE = '/google6d860ee7579891fd.html';
 
 const reply = (status, success) =>
   Response.json({ success }, { status, headers: { 'Cache-Control': 'no-store' } });
@@ -51,7 +53,9 @@ async function contact(request, env) {
 
 export default {
   async fetch(request, env) {
-    if (new URL(request.url).pathname === '/api/contact') return contact(request, env);
+    const path = new URL(request.url).pathname;
+    if (path === '/api/contact') return contact(request, env);
+    if (path === GOOGLE_FILE) return new Response('google-site-verification: ' + GOOGLE_FILE.slice(1), { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
     return new Response(null, { status: 404 });
   }
 };

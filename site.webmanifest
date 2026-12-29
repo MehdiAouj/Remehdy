@@ -1,7 +1,7 @@
 {
   "name": "Remehdy",
   "short_name": "Remehdy",
-  "description": "The remedy for empty shops.",
+  "description": "Le remède aux boutiques vides.",
   "start_url": "./",
   "display": "browser",
   "background_color": "#14132A",

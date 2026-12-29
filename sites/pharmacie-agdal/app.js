@@ -1,0 +1,233 @@
+/* Built by tools/demos/build.py: edit tools/demos/pharmacie-agdal.py, not this file. */
+window.DEMO = { number: "212752050264", i18n: {
+ "fr": {
+  "skip": "Aller au contenu",
+  "nav.open": "Ouvrir le menu",
+  "concept": "Site de démonstration réalisé par",
+  "info.addr": "Adresse",
+  "info.hours": "Horaires",
+  "info.route": "Itinéraire Google Maps",
+  "f.name": "Votre nom",
+  "f.send": "Envoyer sur WhatsApp",
+  "err.name": "Écrivez votre nom.",
+  "m.name": "Nom",
+  "m.date": "Date",
+  "meta.title": "Pharmacie Agdal · Ordonnance prête à votre arrivée",
+  "nav.rx": "Mon ordonnance",
+  "nav.night": "Garde de nuit",
+  "nav.shop": "Parapharmacie",
+  "nav.where": "Nous trouver",
+  "h1": "C’est prêt quand vous arrivez.",
+  "h.sub": "Envoyez la photo de votre ordonnance. On la prépare, on vous prévient, vous passez sans attendre.",
+  "h.cta": "Envoyer mon ordonnance",
+  "o.open": "Ouvert, jusqu’à {h}",
+  "o.night": "De garde cette nuit, sonnez à la porte",
+  "o.shut": "Fermé, ouvre {d} à {h}",
+  "o.today": "aujourd’hui",
+  "o.tom": "demain",
+  "r.title": "Trois gestes, zéro attente",
+  "r1": "Choisissez l’heure",
+  "r1p": "Comptez une heure de préparation.",
+  "r2": "Pour qui ?",
+  "r2p": "On garde le nom sur le sac.",
+  "r3": "Joignez la photo",
+  "r3p": "WhatsApp s’ouvre avec votre message : ajoutez la photo et envoyez. Apportez l’original en venant.",
+  "r.send": "Continuer sur WhatsApp",
+  "r.bag": "Prêt pour",
+  "r.you": "Votre nom",
+  "g.title": "Ouverte cette nuit ?",
+  "g.lead": "Les nuits de garde, nous restons ouverts de 20 h à 9 h.",
+  "g.yes": "De garde",
+  "g.no": "Fermé la nuit",
+  "g.tonight": "Ce soir",
+  "g.next": "Notre prochaine garde : {d}.",
+  "p.title": "Mis de côté pour vous",
+  "p.lead": "Parapharmacie seulement. Les médicaments se délivrent au comptoir.",
+  "p.add": "Mettre de côté",
+  "p.in": "C’est noté",
+  "p.1": "1 produit de côté",
+  "p.n": "{n} produits de côté",
+  "p.send": "Réserver",
+  "x1": "Protection solaire SPF 50",
+  "x2": "Trousse bébé",
+  "x3": "Soin visage hydratant",
+  "x4": "Tensiomètre de bras",
+  "x5": "Trousse de secours",
+  "x6": "Vitamine C, 60 gélules",
+  "m.rx": "Bonjour Pharmacie Agdal, voici mon ordonnance à préparer (photo jointe).",
+  "m.at": "Je passe",
+  "m.res": "Bonjour Pharmacie Agdal, pouvez-vous me mettre de côté :",
+  "wa.hello": "Bonjour Pharmacie Agdal, j’ai une question.",
+  "info.title": "Au cœur d’Agdal, facile en tram",
+  "info.addrv": "Avenue Fal Ould Oumeir, Agdal, Rabat",
+  "info.h1": "Lundi au vendredi : 9 h – 20 h",
+  "info.h2": "Samedi : 9 h – 13 h",
+  "foot": "Pharmacie à Agdal, Rabat (fictive)",
+  "alt.hero": "Comptoir blanc de la pharmacie avec un sac prêt à emporter"
+ },
+ "ar": {
+  "skip": "انتقل إلى المحتوى",
+  "nav.open": "افتح القائمة",
+  "concept": "موقع تجريبي من إنجاز",
+  "info.addr": "العنوان",
+  "info.hours": "أوقات العمل",
+  "info.route": "الطريق على خرائط جوجل",
+  "f.name": "اسمك",
+  "f.send": "أرسل عبر واتساب",
+  "err.name": "اكتب اسمك.",
+  "m.name": "الاسم",
+  "m.date": "التاريخ",
+  "meta.title": "صيدلية أكدال · وصفتك جاهزة عند وصولك",
+  "nav.rx": "وصفتي",
+  "nav.night": "الحراسة الليلية",
+  "nav.shop": "شبه الصيدلية",
+  "nav.where": "موقعنا",
+  "h1": "جاهز عند وصولك.",
+  "h.sub": "أرسل صورة وصفتك. نحضرها ونخبرك، وتمر دون انتظار.",
+  "h.cta": "أرسل وصفتي",
+  "o.open": "مفتوح حتى {h}",
+  "o.night": "حراسة هذه الليلة، اضغط الجرس",
+  "o.shut": "مغلق، يفتح {d} على {h}",
+  "o.today": "اليوم",
+  "o.tom": "غداً",
+  "r.title": "ثلاث خطوات بلا انتظار",
+  "r1": "اختر الساعة",
+  "r1p": "التحضير يستغرق ساعة.",
+  "r2": "لمن؟",
+  "r2p": "نكتب الاسم على الكيس.",
+  "r3": "أرفق الصورة",
+  "r3p": "يفتح واتساب مع رسالتك: أضف الصورة وأرسل. أحضر الوصفة الأصلية معك.",
+  "r.send": "تابع على واتساب",
+  "r.bag": "جاهز على",
+  "r.you": "اسمك",
+  "g.title": "مفتوحة هذه الليلة؟",
+  "g.lead": "في ليالي الحراسة نبقى مفتوحين من 20:00 إلى 9:00.",
+  "g.yes": "حراسة",
+  "g.no": "مغلق ليلاً",
+  "g.tonight": "الليلة",
+  "g.next": "حراستنا القادمة: {d}.",
+  "p.title": "نضعه جانباً لك",
+  "p.lead": "منتجات شبه صيدلية فقط. الأدوية تُسلَّم في الصيدلية.",
+  "p.add": "ضعه جانباً",
+  "p.in": "تم",
+  "p.1": "منتج واحد محجوز",
+  "p.n": "{n} منتجات محجوزة",
+  "p.send": "احجز",
+  "x1": "واقي شمس SPF 50",
+  "x2": "مجموعة العناية بالرضيع",
+  "x3": "كريم مرطب للوجه",
+  "x4": "جهاز قياس الضغط",
+  "x5": "علبة إسعافات أولية",
+  "x6": "فيتامين C، 60 كبسولة",
+  "m.rx": "السلام عليكم صيدلية أكدال، هذه وصفتي للتحضير (الصورة مرفقة).",
+  "m.at": "سأمر",
+  "m.res": "السلام عليكم صيدلية أكدال، هل يمكنكم حجز:",
+  "wa.hello": "السلام عليكم صيدلية أكدال، عندي سؤال.",
+  "info.title": "في قلب أكدال، قرب الترامواي",
+  "info.addrv": "شارع فال ولد عمير، أكدال، الرباط",
+  "info.h1": "الاثنين إلى الجمعة: 9:00 – 20:00",
+  "info.h2": "السبت: 9:00 – 13:00",
+  "foot": "صيدلية بأكدال، الرباط (خيالية)",
+  "alt.hero": "مكتب الصيدلية الأبيض مع كيس جاهز"
+ },
+ "en": {
+  "skip": "Skip to content",
+  "nav.open": "Open the menu",
+  "concept": "Demo website made by",
+  "info.addr": "Address",
+  "info.hours": "Opening hours",
+  "info.route": "Directions on Google Maps",
+  "f.name": "Your name",
+  "f.send": "Send on WhatsApp",
+  "err.name": "Please write your name.",
+  "m.name": "Name",
+  "m.date": "Date",
+  "meta.title": "Pharmacie Agdal · Your prescription, ready when you arrive",
+  "nav.rx": "My prescription",
+  "nav.night": "Night duty",
+  "nav.shop": "Health and care",
+  "nav.where": "Find us",
+  "h1": "Ready when you arrive.",
+  "h.sub": "Send a photo of your prescription. We prepare it, let you know, and you skip the queue.",
+  "h.cta": "Send my prescription",
+  "o.open": "Open until {h}",
+  "o.night": "On night duty: ring the bell",
+  "o.shut": "Closed, opens {d} at {h}",
+  "o.today": "today",
+  "o.tom": "tomorrow",
+  "r.title": "Three steps, no waiting",
+  "r1": "Pick a time",
+  "r1p": "We need about an hour.",
+  "r2": "Who is it for?",
+  "r2p": "We write the name on the bag.",
+  "r3": "Attach the photo",
+  "r3p": "WhatsApp opens with your message: add the photo and send. Bring the original with you.",
+  "r.send": "Continue on WhatsApp",
+  "r.bag": "Ready for",
+  "r.you": "Your name",
+  "g.title": "Open tonight?",
+  "g.lead": "On duty nights we stay open from 8 pm to 9 am.",
+  "g.yes": "On duty",
+  "g.no": "Closed at night",
+  "g.tonight": "Tonight",
+  "g.next": "Our next duty night: {d}.",
+  "p.title": "Set aside for you",
+  "p.lead": "Health and care items only. Medicines are handed over at the counter.",
+  "p.add": "Set aside",
+  "p.in": "Set aside",
+  "p.1": "1 item set aside",
+  "p.n": "{n} items set aside",
+  "p.send": "Reserve",
+  "x1": "Sun cream SPF 50",
+  "x2": "Baby care set",
+  "x3": "Moisturising face care",
+  "x4": "Blood pressure monitor",
+  "x5": "First aid kit",
+  "x6": "Vitamin C, 60 capsules",
+  "m.rx": "Hello Pharmacie Agdal, here is my prescription to prepare (photo attached).",
+  "m.at": "I’ll come",
+  "m.res": "Hello Pharmacie Agdal, could you set aside:",
+  "wa.hello": "Hello Pharmacie Agdal, I have a question.",
+  "info.title": "Central Agdal, easy by tram",
+  "info.addrv": "Avenue Fal Ould Oumeir, Agdal, Rabat",
+  "info.h1": "Monday to Friday: 9 am – 8 pm",
+  "info.h2": "Saturday: 9 am – 1 pm",
+  "foot": "Pharmacy in Agdal, Rabat (fictional)",
+  "alt.hero": "White pharmacy counter with a bag ready to collect"
+ }
+} };
+(function () {
+  var D = window.DEMO, K = window.KIT, $ = K.$, esc = K.esc, at = null, my = {};
+  var X = [['x1', 'solaire', 165], ['x2', 'bebe', 240], ['x3', 'visage', 190], ['x4', 'tension', 420], ['x5', 'secours', 150], ['x6', 'vitamine', 120]];
+  function mins(d) { return d.getHours() * 60 + d.getMinutes(); }
+  function hours(d) { var w = d.getDay(); return w === 0 ? null : w === 6 ? [540, 780] : [540, 1200]; }
+  function duty(d) { return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5) % 5 === 1; } // sample rota
+  function now() {
+    var n = K.now(), m = mins(n), h = hours(n), el = $('[data-now]'), s, c = '#07A052';
+    if (h && m >= h[0] && m < h[1]) s = K.fill(D.t('o.open'), { h: K.hm(h[1]) });
+    else if ((m >= 1200 && duty(n)) || (m < 540 && duty(K.plus(-1)))) s = D.t('o.night');
+    else { c = '#D9541E'; var i = h && m < h[0] ? 0 : 1; while (!hours(K.plus(i))) i++; s = K.fill(D.t('o.shut'), { d: i === 0 ? D.t('o.today') : i === 1 ? D.t('o.tom') : K.day(K.plus(i), { weekday: 'long' }), h: K.hm(540) }); }
+    el.textContent = s; el.style.setProperty('--nc', c);
+  }
+  function slots() { // the next eight half hours we are open, one hour from now at the earliest
+    var n = K.now(), out = []; for (var i = 0; i < 5 && out.length < 8; i++) { var d = K.plus(i), h = hours(d); if (!h) continue; for (var m = h[0]; m < h[1] && out.length < 8; m += 30) if (i || m >= mins(n) + 60) out.push([d, m, i]); } return out;
+  }
+  var SL = slots(); at = 0;
+  function when(s) { return s[2] === 0 ? D.t('o.today') : s[2] === 1 ? D.t('o.tom') : K.day(s[0], { weekday: 'long' }); }
+  function rx() { $('[data-hrs]').innerHTML = SL.map(function (s, i) { return '<button type="button" class="chip" data-h="' + i + '" aria-pressed="' + (i === at) + '" aria-label="' + esc(when(s) + ' ' + K.hm(s[1])) + '">' + K.hm(s[1]) + '</button>'; }).join(''); bag(); }
+  function bag() { var nm = $('#n').value.trim(), l = K.$all('.rx li'); $('[data-bt]').textContent = K.hm(SL[at][1]); $('[data-bn]').textContent = nm || when(SL[at]); l[0].classList.add('ok'); l[1].classList.toggle('ok', !!nm); }
+  $('[data-hrs]').addEventListener('click', function (e) { var b = e.target.closest('[data-h]'); if (!b) return; at = +b.dataset.h; rx(); $('[data-h="' + at + '"]').focus(); D.bump($('[data-bt]')); }); $('#n').addEventListener('input', bag);
+  K.form($('[data-form]'), function () { return $('#n').value.trim() ? '' : D.t('err.name'); }, function () { return [D.t('m.rx'), '', D.t('m.name') + ' : ' + $('#n').value.trim(), D.t('m.at') + ' : ' + when(SL[at]) + ', ' + K.hm(SL[at][1])]; });
+  function nights() {
+    var h = '', nx = null; for (var i = 0; i < 7; i++) { var d = K.plus(i), y = duty(d); if (y && !nx) nx = d; h += '<li' + (y ? ' class="on"' : '') + '>' + esc(i ? K.day(d, { weekday: 'short' }).replace('.', '') : D.t('g.tonight')) + '<b>' + d.getDate() + '</b><span>' + esc(D.t(y ? 'g.yes' : 'g.no')) + '</span></li>'; }
+    $('[data-nights]').innerHTML = h; $('[data-nx]').textContent = K.fill(D.t('g.next'), { d: K.day(nx) });
+  }
+  function ray() { $('[data-ray]').innerHTML = X.map(function (x) { return '<article class="it"><figure><img src="img/' + x[1] + '.jpg" alt="" loading="lazy" width="502" height="502"></figure><h3>' + esc(D.t(x[0])) + '</h3><p>' + K.mad(x[2]) + '</p><button type="button" class="chip" data-x="' + x[0] + '" aria-pressed="' + !!my[x[0]] + '">' + lab(x[0]) + '</button></article>'; }).join(''); bar(); }
+  function lab(k) { return '<svg aria-hidden="true"><use href="#' + (my[k] ? 'check' : 'bag') + '"/></svg>' + esc(D.t(my[k] ? 'p.in' : 'p.add')); }
+  function list() { return X.filter(function (x) { return my[x[0]]; }); }
+  function bar() { var l = list(); $('[data-bar]').classList.toggle('is-on', !!l.length); if (l.length) { $('[data-bar-t]').textContent = l.length === 1 ? D.t('p.1') : K.fill(D.t('p.n'), { n: l.length }); K.roll($('[data-bar-p]'), l.reduce(function (a, x) { return a + x[2]; }, 0)); } }
+  $('[data-ray]').addEventListener('click', function (e) { var b = e.target.closest('[data-x]'); if (!b) return; var k = b.dataset.x; my[k] = !my[k]; b.setAttribute('aria-pressed', String(!!my[k])); b.innerHTML = lab(k); bar(); });
+  $('[data-res]').addEventListener('click', function () { K.send([D.t('m.res'), ''].concat(list().map(function (x) { return '- ' + D.t(x[0]) + ' (' + K.mad(x[2]) + ')'; }))); });
+  setInterval(now, 30000);
+  D.onLang = function () { now(); rx(); nights(); ray(); };
+})();

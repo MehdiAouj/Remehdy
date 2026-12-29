@@ -1,0 +1,76 @@
+/* Shared parts of the newer demos: form, chips, address block, footer. Colours and shapes come from each demo (--r radius, --card). */
+main img{height:auto}
+.head{display:grid;gap:12px;max-width:680px;margin-bottom:clamp(28px,4vw,48px)}
+.head h2,.t2{font-size:clamp(2rem,4.6vw,3.3rem)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:9px 17px;border-radius:var(--rb,999px);border:1px solid var(--line);background:transparent;font-weight:600;font-size:.95rem;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease)}
+@media (hover:hover){.chip:hover{border-color:var(--accent);transform:translateY(-1px)}}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.chip:disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through;transform:none}
+@media (max-width:640px){.chips.slide{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-14px;padding-inline:14px}.chips.slide::-webkit-scrollbar{display:none}.chips.slide .chip{flex:none}}
+.form{display:grid;gap:16px;padding:clamp(20px,3vw,34px);border-radius:var(--r);background:var(--card);border:1px solid var(--line)}
+.form .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .two>*{min-width:0}
+.field .label{font-size:.85rem;color:var(--muted)}
+.field input,.field select,.field textarea{border-radius:var(--ri,12px)}
+.field input[type=date]{min-width:0;-webkit-appearance:none;appearance:none}
+.form-error{color:var(--err,#D63A2F);font-size:.92rem}
+.form-error:empty{display:none}
+.btn-wa{background:#1B8F49;color:#fff;box-shadow:none}
+.btn-full{width:100%}
+.split2{display:grid;gap:36px}.split2>*{min-width:0}
+@media (min-width:900px){.split2{grid-template-columns:1fr 1fr;gap:70px;align-items:center}}
+.info{margin:26px 0;display:grid;gap:18px}
+.info div{display:grid;grid-template-columns:22px 1fr;gap:2px 14px;align-items:start}
+.info svg{width:22px;height:22px;color:var(--gold);grid-row:span 2;margin-top:2px}
+.info dt{font-size:.9rem;color:var(--muted)}
+.info dd{margin:0;grid-column:2;font-weight:500}
+.info a{text-decoration-color:var(--gold);text-underline-offset:4px}
+.map{border-radius:var(--r)}
+.foot{border-top:1px solid var(--line);padding-top:32px}
+.foot-in{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;padding-bottom:26px;color:var(--muted);font-size:.92rem}
+.foot .brand{color:var(--ink);margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (min-width:860px) and (max-width:1020px){.nav{gap:12px}.nav a{font-size:.86rem;white-space:nowrap;padding-inline:0;font-stretch:90%}}
+@media (max-width:360px){.btn{padding-inline:12px;font-size:.92rem}html .bar .btn,html .slot .btn{padding-inline:8px;font-size:.84rem}.brand{font-size:1rem}.brand svg{width:20px;height:20px}.langs button{min-width:25px;padding-inline:4px}}
+/* The bar that shows the running choice at the bottom of the screen */
+.bar{position:fixed;z-index:45;inset-inline:0;bottom:0;padding:12px 20px calc(12px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line);box-shadow:0 -18px 40px -24px rgba(0,0,0,.35);transform:translateY(110%);visibility:hidden;transition:transform .45s var(--ease),visibility 0s .45s}
+.bar.is-on{transform:none;visibility:visible;transition:transform .45s var(--ease)}
+.bar-in{display:flex;align-items:center;gap:16px;width:min(1120px,100%);margin-inline:auto}
+.bar-in>div{flex:1;min-width:0;display:grid}
+.bar small{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar b{font-size:1.2rem}
+body:has(.bar.is-on) .wa-float{bottom:calc(92px + env(safe-area-inset-bottom))}
+
+/* ---------- Motion (see the end of kit.js) ---------- */
+.k-wait>*{opacity:0!important}
+.k-in>*{animation:rise .8s var(--ease) backwards!important;animation-delay:calc(var(--k,0)*75ms)!important}
+.head>.reveal+.reveal,.t2.reveal+.reveal{--d:110ms}
+.fx{position:absolute;pointer-events:none;border-radius:50%;mix-blend-mode:screen;animation:fxIn 1.6s ease 1.4s backwards}
+.fx.glow::before{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,var(--fx,#FFC670) 0,transparent 68%);opacity:.6;animation:breathe var(--t,4.5s) ease-in-out infinite alternate}
+.fx.flame::before{animation:flame var(--t,2.6s) steps(1) infinite;transition:opacity .2s}
+.fx.flame{filter:blur(2px)}
+@keyframes fxIn{from{opacity:0}}
+@keyframes breathe{from{opacity:.22;transform:scale(.9)}to{opacity:.7;transform:scale(1.08)}}
+@keyframes flame{0%{opacity:.42}14%{opacity:.6}27%{opacity:.48}41%{opacity:.68}58%{opacity:.5}70%{opacity:.62}86%{opacity:.44}}
+.motes{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.motes i{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:var(--mote,#fff);animation:mote 14s linear infinite}
+@keyframes mote{0%{opacity:0;transform:none}15%,70%{opacity:var(--mo,.35)}100%{opacity:0;transform:translate(var(--x),-190px)}}
+.fx-off .fx::before,.fx-off .motes i,.fx-off [data-loop]{animation-play-state:paused}
+/* Full-width photo opening. On a phone the text comes first and the photo sits under it. --op photo position, --hb colour of the empty side */
+.hf{position:relative;isolation:isolate;overflow:hidden;background:var(--hb,var(--bg))}
+.hf-m{position:absolute;inset:-14px;z-index:-1}
+.hf-m>img{width:100%;height:100%;object-fit:cover;object-position:var(--op,60% 50%);animation:hfIn 2.2s var(--ease) both}
+[dir=rtl] .hf-m>img{transform:scaleX(-1);animation:fadeIn 1s}
+@keyframes hfIn{from{transform:scale(1.09);opacity:.2}}
+.hf-t>*{animation:rise .9s var(--ease) backwards}.hf-t>:nth-child(2){animation-delay:.35s}.hf-t>:nth-child(3){animation-delay:.5s}.hf-t>:nth-child(4){animation-delay:.65s}
+.hf-t .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hf-sub{margin-top:18px;font-size:1.12rem;max-width:40ch}
+@media (min-width:761px){.hf{min-height:min(calc(100svh - 64px),800px);display:flex;align-items:center}.hf-t{padding-block:64px;max-width:min(52%,620px)}.hf>.wrap{display:block}}
+@media (max-width:760px){.hf-t{padding-top:34px}.hf>.hf-m{position:relative;inset:0;margin-top:20px;order:2;overflow:hidden;-webkit-mask:linear-gradient(transparent,#000 16%);mask:linear-gradient(transparent,#000 16%)}.hf>.hf-m>img{aspect-ratio:1/.95;height:auto}.hf{display:flex;flex-direction:column}}
+/* Day and hour buttons */
+.wd,.hrs{display:grid;gap:8px;grid-template-columns:repeat(5,minmax(0,1fr))}.hrs{grid-template-columns:repeat(4,minmax(0,1fr))}
+.wd .chip{padding:8px 2px;display:grid;justify-items:center;font-size:.84rem;line-height:1.35}.wd b{font:600 1.35rem/1.15 var(--font-head)}.hrs .chip{padding-inline:4px;font-size:.92rem}
+@media (max-width:400px){.hrs{gap:6px}.hrs .chip{padding-inline:0;font-size:.82rem}}
+[dir=rtl] .wd .chip{font-size:.68rem}
+@media (hover:none){.chip:active,.btn:active{transform:scale(.96)}}

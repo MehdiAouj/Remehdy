@@ -85,6 +85,25 @@
       'services.s2d': 'Answers questions, shares your prices and takes bookings around the clock, even while you sleep.',
       'services.s3t': 'Google Maps & Instagram',
       'services.s3d': 'A verified Maps listing and a polished Instagram profile, so customers find you and trust you.',
+      'badge.aria': 'Founder card. Tap to turn it over.',
+      'badge.pass': 'Founder pass',
+      'badge.city': 'Rabat · Morocco',
+      'badge.quote': '“Every shop deserves to be found.”',
+      'badge.hint': 'Drag the card · tap to turn it',
+      'note.online': 'online',
+      'note.m1': 'Hi, I’m Mehdi 👋',
+      'note.m2': 'You talk to me directly, from the first message to launch day.',
+      'note.m3': 'Tell me about your shop. I’ll tell you honestly what will bring you customers.',
+      'note.reply': 'Reply on WhatsApp',
+      'sd.eyebrow': 'Same street, same food',
+      'sd.title': 'Who gets the customer?',
+      'sd.desc': 'Someone nearby searches for a restaurant. The places with a website, a menu and photos get the click. Switch and see.',
+      'try.eyebrow': 'Try it yourself',
+      'try.title': 'Your best employee answers WhatsApp at 2 AM.',
+      'try.desc': 'Pick a business and talk to its chatbot, just like a customer would. On the right, see what the owner gets on their phone.',
+      'try.p1t': 'Answers in seconds', 'try.p1d': 'Prices, menu, hours and directions, day and night.',
+      'try.p2t': 'Takes bookings', 'try.p2d': 'It books the table and sends a reminder, with no phone calls.',
+      'try.p3t': 'Hands over to you', 'try.p3d': 'When a customer wants a real person, it lets you know.',
 
       'work.eyebrow': 'Our work',
       'work.title': 'Made for Moroccan businesses.',
@@ -320,6 +339,25 @@
       'services.s2d': 'Il répond aux questions, envoie vos tarifs et prend les réservations jour et nuit, même pendant que vous dormez.',
       'services.s3t': 'Google Maps & Instagram',
       'services.s3d': 'Une fiche Maps vérifiée et un profil Instagram soigné : on vous trouve, et on vous fait confiance.',
+      'badge.aria': 'Carte du fondateur. Touchez pour la retourner.',
+      'badge.pass': 'Pass fondateur',
+      'badge.city': 'Rabat · Maroc',
+      'badge.quote': '« Chaque commerce mérite d’être trouvé. »',
+      'badge.hint': 'Faites glisser la carte · touchez pour la retourner',
+      'note.online': 'en ligne',
+      'note.m1': 'Bonjour, moi c’est Mehdi 👋',
+      'note.m2': 'Vous parlez directement avec moi, du premier message au jour du lancement.',
+      'note.m3': 'Parlez-moi de votre commerce. Je vous dirai honnêtement ce qui vous amènera des clients.',
+      'note.reply': 'Répondre sur WhatsApp',
+      'sd.eyebrow': 'Même rue, même cuisine',
+      'sd.title': 'Qui gagne le client ?',
+      'sd.desc': 'Quelqu’un cherche un restaurant près de chez vous. Ceux qui ont un site, une carte et des photos reçoivent le clic. Basculez pour voir.',
+      'try.eyebrow': 'Essayez vous-même',
+      'try.title': 'Votre meilleur employé répond sur WhatsApp à 2 h du matin.',
+      'try.desc': 'Choisissez un commerce et parlez à son chatbot, comme un client. À droite, voyez ce que le gérant reçoit sur son téléphone.',
+      'try.p1t': 'Répond en quelques secondes', 'try.p1d': 'Prix, carte, horaires et itinéraire, jour et nuit.',
+      'try.p2t': 'Prend les réservations', 'try.p2d': 'Il réserve la table et envoie un rappel, sans un seul appel.',
+      'try.p3t': 'Vous passe la main', 'try.p3d': 'Quand un client veut parler à quelqu’un, il vous prévient.',
 
       'work.eyebrow': 'Réalisations',
       'work.title': 'Pensé pour les commerces marocains.',
@@ -555,6 +593,25 @@
       'services.s2d': 'يجيب عن الأسئلة، يرسل أسعارك ويستقبل الحجوزات ليلاً ونهاراً، حتى وأنت نائم.',
       'services.s3t': 'خرائط Google وإنستغرام',
       'services.s3d': 'صفحة موثّقة على الخرائط وحساب إنستغرام احترافي، ليجدك الزبائن ويثقوا بك.',
+      'badge.aria': 'بطاقة المؤسس. اضغط لقلبها.',
+      'badge.pass': 'بطاقة المؤسس',
+      'badge.city': 'الرباط · المغرب',
+      'badge.quote': '«كل محل يستحق أن يُعثر عليه.»',
+      'badge.hint': 'اسحب البطاقة · اضغط لقلبها',
+      'note.online': 'متصل',
+      'note.m1': 'مرحبا، أنا مهدي 👋',
+      'note.m2': 'تتحدث معي مباشرة، من أول رسالة حتى يوم الإطلاق.',
+      'note.m3': 'حدثني عن محلك، وسأقول لك بصدق ما الذي سيجلب لك الزبائن.',
+      'note.reply': 'رد على واتساب',
+      'sd.eyebrow': 'نفس الشارع، نفس الأكل',
+      'sd.title': 'من يربح الزبون؟',
+      'sd.desc': 'شخص قريب منك يبحث عن مطعم. الأماكن التي لها موقع وقائمة وصور هي التي يضغط عليها. بدّل وشاهد.',
+      'try.eyebrow': 'جرّبه بنفسك',
+      'try.title': 'أفضل موظف عندك يرد على واتساب في الثانية ليلًا.',
+      'try.desc': 'اختر نشاطًا وتحدث مع روبوته كما يفعل الزبون. وعلى الجانب، شاهد ما يصل إلى هاتف صاحب المحل.',
+      'try.p1t': 'يجيب في ثوانٍ', 'try.p1d': 'الأسعار والقائمة والأوقات والعنوان، ليلًا ونهارًا.',
+      'try.p2t': 'يأخذ الحجوزات', 'try.p2d': 'يحجز الطاولة ويرسل تذكيرًا، بدون أي مكالمة.',
+      'try.p3t': 'يحوّل لك المحادثة', 'try.p3d': 'عندما يريد الزبون التحدث مع شخص، يخبرك فورًا.',
 
       'work.eyebrow': 'أعمالنا',
       'work.title': 'مصمَّمة خصيصاً للمحلات المغربية.',
@@ -1144,7 +1201,7 @@
     var introDone = function () { root.classList.add('intro-done'); };
     var introEl = document.querySelector('.intro');
     if (introEl) introEl.addEventListener('animationend', function (e) { if (e.animationName === 'intro-out') introDone(); });
-    setTimeout(introDone, 4595); // safety net
+    setTimeout(introDone, 2600); // safety net
   }
 
   /* ---------- Hero background: light follows the cursor, gold dust drifts ---------- */
@@ -1366,7 +1423,7 @@
         if (dist <= 0) return;
         stageImg.style.transition = 'opacity .35s, transform ' + Math.max(6, Math.min(16, dist / 200)).toFixed(1) + 's cubic-bezier(.45,0,.55,1)';
         stageImg.style.transform = 'translateY(' + (-dist) + 'px)';
-      }, 450);
+      }, 250);
     };
     var setCurrent = function (row) {
       if (row === current) return;
@@ -1384,7 +1441,7 @@
         if (stageImg.getAttribute('src') === src && stageImg.complete) { playStage(); return; }
         stageImg.onload = function () { if (current === row) playStage(); };
         stageImg.src = src;
-      }, 220);
+      }, 120);
     };
     stageRows.forEach(function (row) {
       row.addEventListener('pointerenter', function () { setCurrent(row); });
@@ -1416,7 +1473,7 @@
           if (dist <= 0) return;
           img.style.transition = 'opacity .5s, transform ' + Math.max(5, Math.min(14, dist / 160)).toFixed(1) + 's cubic-bezier(.45,0,.55,1)';
           img.style.transform = 'translateY(' + (-dist) + 'px)';
-        }, 650);
+        }, 360);
       };
       if (!img.getAttribute('src')) {
         img.addEventListener('load', start, { once: true });
@@ -1473,7 +1530,7 @@
       var delay = .2;
       $all('#about .code .ln').forEach(function (ln) {
         var n = Math.max(1, ln.textContent.length);
-        var dur = Math.min(1.4, n * .032);
+        var dur = Math.min(.8, n * .02);
         ln.style.setProperty('--n', n);
         ln.style.setProperty('--t', dur.toFixed(2) + 's');
         ln.style.setProperty('--d', delay.toFixed(2) + 's');
@@ -1495,7 +1552,7 @@
         var to = parseInt(m[0], 10), t0 = null;
         var step = function (t) {
           if (t0 === null) t0 = t;
-          var k = Math.min(1, (t - t0) / 1400), e = 1 - Math.pow(1 - k, 3);
+          var k = Math.min(1, (t - t0) / 800), e = 1 - Math.pow(1 - k, 3);
           dt.textContent = text.replace(m[0], String(Math.round(to * e)));
           if (k < 1) requestAnimationFrame(step);
         };

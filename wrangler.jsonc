@@ -7,7 +7,7 @@
   "observability": { "enabled": true },
   "assets": {
     "directory": ".",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": ["/api/*", "/google6d860ee7579891fd.html"]
   },
   // The form can only ever write to our own inbox
   "send_email": [

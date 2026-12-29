@@ -184,7 +184,7 @@
       en.target.classList.add('is-in'); io.unobserve(en.target);
       if (en.target.dataset.count) count(en.target);
     });
-  }, { rootMargin: '0px 0px -10% 0px' }) : null;
+  }, { rootMargin: '99999px 0px -10% 0px' }) : null;
   function watch(el) {
     if (el.__seen) return; el.__seen = 1;
     if (io) io.observe(el); else el.classList.add('is-in');

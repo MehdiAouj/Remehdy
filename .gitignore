@@ -7,3 +7,16 @@ instagram/
 
 # Wrangler files
 .wrangler/
+
+# Drafts and notes, kept off the public repo
+backup/
+preview/
+prospects/
+brand/chatgpt/
+brand/concepts/
+brand/fresh/
+brand/preview-calm/
+brand/preview.html
+brand/masolide-study.md
+assets/live.css
+assets/live.js

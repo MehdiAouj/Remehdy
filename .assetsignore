@@ -7,3 +7,13 @@
 node_modules
 wrangler.jsonc
 worker
+# Working files, not part of the website
+*.md
+originals
+backup
+preview
+prospects
+instagram
+claude-skills
+tools
+brand/preview.html
