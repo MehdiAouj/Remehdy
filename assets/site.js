@@ -87,8 +87,9 @@
   if (!reduce) setInterval(function () { if (visible.hero && !document.hidden) pushNote(); }, 2300);
 
   /* ---------- 3. Demo sites (two moving rows) ---------- */
-  // Real demo websites in /sites, shown with their screenshots
+  // Real demo websites in /sites, shown with their screenshots (url: a demo that lives on its own address)
   var REAL = {
+    'ocozy':       { name: 'O\'Cozy', k: 'k.restaurant', url: 'https://ocozy.remehdy.com/' },
     'dar-zitoun':  { name: 'Dar Zitoun', k: 'k.restaurant' },
     'nour-beauty': { name: 'Nour Beauty Lounge', k: 'k.salon' },
     'al-bassama':  { name: 'Al Bassama', k: 'k.dental' },
@@ -108,12 +109,12 @@
     'dyafa-traiteur':     { name: 'Dyafa Traiteur', k: 'k.cater' }
   };
   var ROWS = [
-    ['atlas-gym', 'dar-zitoun', 'cabinet-alami', 'nour-beauty', 'rent-car-rabat', 'ecole-les-oliviers', 'al-bassama', 'k-bennani'],
+    ['ocozy', 'atlas-gym', 'dar-zitoun', 'cabinet-alami', 'nour-beauty', 'rent-car-rabat', 'ecole-les-oliviers', 'al-bassama', 'k-bennani'],
     ['al-wafa', 'riad-nakhla', 'garage-auto-pro', 'immo-hay-riad', 'dyafa-traiteur', 'clinique-nour', 'maison-lina', 'yoga-sale', 'pharmacie-agdal']
   ];
   function cardHTML(slug, hidden) {
     var ah = hidden ? ' aria-hidden="true" tabindex="-1"' : '', r = REAL[slug];
-    return '<a class="site" href="sites/' + slug + '/" target="_blank" rel="noopener"' + ah + '>' +
+    return '<a class="site" href="' + (r.url || 'sites/' + slug + '/') + '" target="_blank" rel="noopener"' + ah + '>' +
       '<div class="shot"><img src="assets/shots/' + slug + '-desk-720.webp" alt="" loading="lazy" decoding="async" width="720" height="450"></div>' +
       '<div class="meta"><div><b>' + esc(r.name) + '</b><span>' + esc(t(r.k)) + '</span></div><span class="tag tag--live">' + esc(t('any.live')) + ' ↗</span></div></a>';
   }
